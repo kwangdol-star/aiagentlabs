@@ -1,5 +1,5 @@
 {
-  "record_count": 2866,
+  "record_count": 2867,
   "records": {
     "job:anthropic:4017331008": {
       "fields": {
@@ -8405,6 +8405,17 @@
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
     },
+    "job:databricks:5898477002": {
+      "fields": {
+        "employment_type": null,
+        "lab": "databricks",
+        "location": "Toronto, Canada",
+        "provider": "greenhouse",
+        "team": null,
+        "title": "Solutions Architect"
+      },
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
+    },
     "job:databricks:6049142002": {
       "fields": {
         "employment_type": null,
@@ -13704,17 +13715,6 @@
         "provider": "greenhouse",
         "team": null,
         "title": "Sr. Developer Advocate, Open Source — Omnigent"
-      },
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
-    },
-    "job:databricks:8717004002": {
-      "fields": {
-        "employment_type": null,
-        "lab": "databricks",
-        "location": "Bengaluru, India",
-        "provider": "greenhouse",
-        "team": null,
-        "title": "International Accounts Payable Manager "
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
     },
@@ -19182,6 +19182,17 @@
         "provider": "ashby",
         "team": null,
         "title": "Enterprise Solutions Engineer - Colombia"
+      },
+      "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
+    },
+    "job:elevenlabs:ec95ed66-4bf5-4821-bc69-96e0b1b54c16": {
+      "fields": {
+        "employment_type": "FullTime",
+        "lab": "elevenlabs",
+        "location": null,
+        "provider": "ashby",
+        "team": null,
+        "title": "B2B Marketing - France"
       },
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
     },
@@ -31529,5 +31540,5 @@
     }
   },
   "source_id": "ai-jobs-ledger",
-  "updated_at": "2026-11-28T03:36:22.103Z"
+  "updated_at": "2026-11-29T02:42:16.133Z"
 }
