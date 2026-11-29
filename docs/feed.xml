@@ -3,9 +3,169 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-11-28T03:36:22.103Z</updated>
+  <updated>2026-11-29T01:11:31.710Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:211bad094c57379ba6b080b602e03d4ef2220adb1a0492198058ac973f04499f</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-pro-latest · price_completion</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000005&quot;,&quot;before&quot;:&quot;0.000008&quot;,&quot;chain_hash&quot;:&quot;211bad094c57379ba6b080b602e03d4ef2220adb1a0492198058ac973f04499f&quot;,&quot;content_hash&quot;:&quot;8e68581c470e9210160c0fc6aad193dc8b5d456aac4c2ab0f088733bd96d060d&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-pro-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:d02ec70c5fd607b93e256ce1f5816dd7698682e7aae8a6155876b5858469c273</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-v4-flash-latest · price_completion</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000013596&quot;,&quot;before&quot;:&quot;0.000000132&quot;,&quot;chain_hash&quot;:&quot;d02ec70c5fd607b93e256ce1f5816dd7698682e7aae8a6155876b5858469c273&quot;,&quot;content_hash&quot;:&quot;cd0cd1af1c55bf90681fa753892f4704018c0c49f5e3135bbabdc2f525566ae1&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-v4-flash-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:4c1655f5b20c2ba506e4d76b735fd6008967145b47f79832d8a3a590062b9742</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-v4-flash-latest · price_prompt</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000004532&quot;,&quot;before&quot;:&quot;0.000000044&quot;,&quot;chain_hash&quot;:&quot;4c1655f5b20c2ba506e4d76b735fd6008967145b47f79832d8a3a590062b9742&quot;,&quot;content_hash&quot;:&quot;d71c9a048cd31afe307ecad1b4d7ef6aaca87541bb29c64424489f6ef4068b41&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-v4-flash-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:10cd3a0faa9244e4fc3ba6a71c206cb49e98c203b41244697635f2a82311912e</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~moonshotai/kimi-latest · price_completion</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000122894&quot;,&quot;before&quot;:&quot;0.0000106066&quot;,&quot;chain_hash&quot;:&quot;10cd3a0faa9244e4fc3ba6a71c206cb49e98c203b41244697635f2a82311912e&quot;,&quot;content_hash&quot;:&quot;6ff46aed990f6403a9553d441af3b77c79794c2ec0cfe6b0ea250c117a09a5b1&quot;,&quot;entity_id&quot;:&quot;model:~moonshotai/kimi-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:95edbe3da04ca7032864480bd98ba7a534b43af07d7a8a11b2aa6d8bf33da912</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~moonshotai/kimi-latest · price_prompt</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000001453&quot;,&quot;before&quot;:&quot;0.0000001824&quot;,&quot;chain_hash&quot;:&quot;95edbe3da04ca7032864480bd98ba7a534b43af07d7a8a11b2aa6d8bf33da912&quot;,&quot;content_hash&quot;:&quot;b11fbd353d6696af63dbb8a0fd2688c79fc65d28dbd7509df342668b63e6e09f&quot;,&quot;entity_id&quot;:&quot;model:~moonshotai/kimi-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:186b31efd4505681b648b4d99d30be864bec9d89359c702984a9e40c529fd4c0</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~unbiased/pareto-latest · context_length</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:262144,&quot;before&quot;:1048576,&quot;chain_hash&quot;:&quot;186b31efd4505681b648b4d99d30be864bec9d89359c702984a9e40c529fd4c0&quot;,&quot;content_hash&quot;:&quot;3147f009ffa70a1e561d6fbc08328914ea80f05ca953153fb59fd824f42f1e43&quot;,&quot;entity_id&quot;:&quot;model:~unbiased/pareto-latest&quot;,&quot;field&quot;:&quot;context_length&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:1d13b150bbf1fb4d61a424224a1bce4d6f40329b87c8291a858f863246a32937</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~unbiased/pareto-latest · price_completion</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;-1&quot;,&quot;before&quot;:&quot;0.0000032&quot;,&quot;chain_hash&quot;:&quot;1d13b150bbf1fb4d61a424224a1bce4d6f40329b87c8291a858f863246a32937&quot;,&quot;content_hash&quot;:&quot;d11d87a585697702dae4f83bacc963595da22ed7a45ff15140c6ba2929533de3&quot;,&quot;entity_id&quot;:&quot;model:~unbiased/pareto-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:678a380c8174ca7a05915bbc2b71928d6d9f33f7787e5a3abb0eef10c04939ef</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~unbiased/pareto-latest · price_prompt</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;-1&quot;,&quot;before&quot;:&quot;0.0000008&quot;,&quot;chain_hash&quot;:&quot;678a380c8174ca7a05915bbc2b71928d6d9f33f7787e5a3abb0eef10c04939ef&quot;,&quot;content_hash&quot;:&quot;695411f68ac1c29a341802ed4728838fe6ed689abca727c8fecd377a99bfd15b&quot;,&quot;entity_id&quot;:&quot;model:~unbiased/pareto-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:6ee523366b93140c6a44c9f0e9786a7ccf7b89184f1e67bfd1ed6e5db3e9a17c</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~z-ai/glm-flash-latest · price_completion</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000000815&quot;,&quot;before&quot;:&quot;0.0000000784&quot;,&quot;chain_hash&quot;:&quot;6ee523366b93140c6a44c9f0e9786a7ccf7b89184f1e67bfd1ed6e5db3e9a17c&quot;,&quot;content_hash&quot;:&quot;07ffe3fc108b0c7fb31ea49fec7d823211a6d77ddf29f95b8603c3044c282ece&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-flash-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:8641862d906b030c61760ea6b464b843a2abdfeb4ea156bfc23a232673503daf</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~z-ai/glm-flash-latest · price_prompt</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000000356&quot;,&quot;before&quot;:&quot;0.0000000399&quot;,&quot;chain_hash&quot;:&quot;8641862d906b030c61760ea6b464b843a2abdfeb4ea156bfc23a232673503daf&quot;,&quot;content_hash&quot;:&quot;269cdbcfa79abe6b7eedfa8d71fd3669158ae74de2dcdb1e0d8780056f2c6a13&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-flash-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:606c3c75cf52363c65446a30628507c990d9b91205794b609e9d5b48c17ae116</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:inclusionai/ling-3.2-flash:free</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;inclusionAI: Ling 3.2 Flash (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;606c3c75cf52363c65446a30628507c990d9b91205794b609e9d5b48c17ae116&quot;,&quot;content_hash&quot;:&quot;eb17c9060b0185008bce1fc3000561664ab98ee8fb13542ef860756b6bb2746a&quot;,&quot;entity_id&quot;:&quot;model:inclusionai/ling-3.2-flash:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:39b27e06bec071985f5bda5194579752b9a491b2e444532d15eb4073926653af</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:mistralai/mistral-medium-3</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:131072,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral: Mistral Medium 3&quot;,&quot;price_completion&quot;:&quot;0.0000022&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000044&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;39b27e06bec071985f5bda5194579752b9a491b2e444532d15eb4073926653af&quot;,&quot;content_hash&quot;:&quot;9882a65de6db980466844bb036749c6f045d01de556d1e8507b86bce942f315b&quot;,&quot;entity_id&quot;:&quot;model:mistralai/mistral-medium-3&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:90de6e78f7c4bd4b76b0cfc15e92cc371c5f5f6e2566403f05e21a6dac3ac958</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:mistralai/mistral-medium-3.1</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:131072,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral: Mistral Medium 3.1&quot;,&quot;price_completion&quot;:&quot;0.0000022&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000044&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;90de6e78f7c4bd4b76b0cfc15e92cc371c5f5f6e2566403f05e21a6dac3ac958&quot;,&quot;content_hash&quot;:&quot;deb656f91107b354b98a6db0f20d4252b21d312847bc8a3f3834850a6b00b7f4&quot;,&quot;entity_id&quot;:&quot;model:mistralai/mistral-medium-3.1&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:8dfed2320d0065b63e162f9b4e28b09a2461eddc990506accc9306e68ab6521d</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:moonshotai/kimi-k2-thinking</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;MoonshotAI: Kimi K2 Thinking&quot;,&quot;price_completion&quot;:&quot;0.0000025&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000006&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;8dfed2320d0065b63e162f9b4e28b09a2461eddc990506accc9306e68ab6521d&quot;,&quot;content_hash&quot;:&quot;7a0d7d943b692d66716c679b65d76cd3ad8673a21eb2c42be5194ebbbd5f6671&quot;,&quot;entity_id&quot;:&quot;model:moonshotai/kimi-k2-thinking&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:3d014aae5e581834304c91758b7db9684fdf5da3aa79c8683483e34fe7fefae9</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:qwen/qwen3-235b-a22b-thinking-2507</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:128000,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Qwen: Qwen3 235B A22B Thinking 2507&quot;,&quot;price_completion&quot;:&quot;0.0000035&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000045&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;3d014aae5e581834304c91758b7db9684fdf5da3aa79c8683483e34fe7fefae9&quot;,&quot;content_hash&quot;:&quot;6b4aae903f917fb77e795f1d70e452b4ad8620ec577045def653484aa74f47fe&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3-235b-a22b-thinking-2507&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:bc499c1539a5fa9b2b41d0efbcae1a19776884a7298e0ba9043c3b1c7f1f11e1</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:unbiased/pareto-26.10</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Pareto 26.10&quot;,&quot;price_completion&quot;:&quot;0.0000032&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000008&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;bc499c1539a5fa9b2b41d0efbcae1a19776884a7298e0ba9043c3b1c7f1f11e1&quot;,&quot;content_hash&quot;:&quot;afd8c388234c01b3e56a8579bb5a917f3cea7f2ddd04be7e07ce9b99913d356c&quot;,&quot;entity_id&quot;:&quot;model:unbiased/pareto-26.10&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:29144f8d7a61363d9cfca23c4d6d29247daaeeae39079675bc1916ef2352cb89</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:unbiased/pareto-26.10-preview</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Pareto 26.10 Preview&quot;,&quot;price_completion&quot;:&quot;0.0000032&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000008&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;29144f8d7a61363d9cfca23c4d6d29247daaeeae39079675bc1916ef2352cb89&quot;,&quot;content_hash&quot;:&quot;4771beb50f0334b8dfc8bc8d47d428351e2c9f37c61a13f6516842a5b453fc13&quot;,&quot;entity_id&quot;:&quot;model:unbiased/pareto-26.10-preview&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:a980684beec106eaed3c93df3adb30b58d8534e8d8838e5bafd3c67f56ee0f25</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:unbiased/pareto-26.9</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Pareto 26.9&quot;,&quot;price_completion&quot;:&quot;0.0000075&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000025&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;a980684beec106eaed3c93df3adb30b58d8534e8d8838e5bafd3c67f56ee0f25&quot;,&quot;content_hash&quot;:&quot;e1ef854bef09cfa84674fe412c8858bd4a317296b6194c33958c02a63c5435d4&quot;,&quot;entity_id&quot;:&quot;model:unbiased/pareto-26.9&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:f48e5bbcdd402e83d012fbaf1c278da63ac1360be672d1983612fe8534105a51</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:xiaomi/mimo-v2.5</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1000000,&quot;modality&quot;:&quot;text+image+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Xiaomi: MiMo-V2.5&quot;,&quot;price_completion&quot;:&quot;0.000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000004&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;f48e5bbcdd402e83d012fbaf1c278da63ac1360be672d1983612fe8534105a51&quot;,&quot;content_hash&quot;:&quot;ff9ffc1975bc68d7aea70e19768ba40a4e69e5a0471b6f13f9e990bcb5a7ce67&quot;,&quot;entity_id&quot;:&quot;model:xiaomi/mimo-v2.5&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-vendor-ledger:44dd72eeb8dc857a7afbf8a7f16318567b0a2da9438c31a59765b4900dfa06f9</id>
+    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:xiaomi/mimo-v2.5-pro</title>
+    <updated>2026-11-29T01:11:31.710Z</updated>
+    <category term="ai-vendor-ledger"/>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Xiaomi: MiMo-V2.5-Pro&quot;,&quot;price_completion&quot;:&quot;0.0000018&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000048&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;44dd72eeb8dc857a7afbf8a7f16318567b0a2da9438c31a59765b4900dfa06f9&quot;,&quot;content_hash&quot;:&quot;07eb57cf6897b618c5468b11eefd137c444298204807589cb699a25694dd153b&quot;,&quot;entity_id&quot;:&quot;model:xiaomi/mimo-v2.5-pro&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-29T01:11:31.710Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:109ece280210c4abd997ae6a95a511a77506c900309a4ae5ab9b5999b48531f6</id>
     <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:databricks:8964086002</title>
@@ -805,165 +965,5 @@
     <category term="bunyang-capsule"/>
     <link href="https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&amp;pblancNo=2026000597"/>
     <content type="text">{&quot;after&quot;:{&quot;BSNS_MBY_NM&quot;:&quot;전북개발공사&quot;,&quot;CNSTRCT_ENTRPS_NM&quot;:&quot;(주)태영건설&quot;,&quot;CNTRCT_CNCLS_BGNDE&quot;:&quot;2027-02-15&quot;,&quot;CNTRCT_CNCLS_ENDDE&quot;:&quot;2027-02-17&quot;,&quot;GNRL_RNK1_CRSPAREA_ENDDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_CRSPAREA_RCPTDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_ETC_AREA_ENDDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_ETC_AREA_RCPTDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_ETC_GG_ENDDE&quot;:null,&quot;GNRL_RNK1_ETC_GG_RCPTDE&quot;:null,&quot;GNRL_RNK2_CRSPAREA_ENDDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_CRSPAREA_RCPTDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_ETC_AREA_ENDDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_ETC_AREA_RCPTDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_ETC_GG_ENDDE&quot;:null,&quot;GNRL_RNK2_ETC_GG_RCPTDE&quot;:null,&quot;HMPG_ADRES&quot;:&quot;https://고창데시앙.com&quot;,&quot;HOUSE_DTL_SECD&quot;:&quot;03&quot;,&quot;HOUSE_DTL_SECD_NM&quot;:&quot;국민&quot;,&quot;HOUSE_MANAGE_NO&quot;:&quot;2026000597&quot;,&quot;HOUSE_NM&quot;:&quot;고창 데시앙 3블록(공공분양)&quot;,&quot;HOUSE_SECD&quot;:&quot;01&quot;,&quot;HOUSE_SECD_NM&quot;:&quot;APT&quot;,&quot;HSSPLY_ADRES&quot;:&quot;전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3&quot;,&quot;HSSPLY_ZIP&quot;:&quot;56448&quot;,&quot;IMPRMN_BSNS_AT&quot;:&quot;N&quot;,&quot;LRSCL_BLDLND_AT&quot;:&quot;N&quot;,&quot;MDAT_TRGET_AREA_SECD&quot;:&quot;N&quot;,&quot;MDHS_TELNO&quot;:&quot;0635628881&quot;,&quot;MVN_PREARNGE_YM&quot;:&quot;203002&quot;,&quot;NPLN_PRVOPR_PUBLIC_HOUSE_AT&quot;:&quot;N&quot;,&quot;NSPRC_NM&quot;:&quot;전북일보 &quot;,&quot;PARCPRC_ULS_AT&quot;:&quot;Y&quot;,&quot;PBLANC_NO&quot;:&quot;2026000597&quot;,&quot;PBLANC_URL&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&amp;pblancNo=2026000597&quot;,&quot;PRZWNER_PRESNATN_DE&quot;:&quot;2026-12-08&quot;,&quot;PUBLIC_HOUSE_EARTH_AT&quot;:&quot;N&quot;,&quot;PUBLIC_HOUSE_SPCLW_APPLC_AT&quot;:&quot;Y&quot;,&quot;RCEPT_BGNDE&quot;:&quot;2026-11-30&quot;,&quot;RCEPT_ENDDE&quot;:&quot;2026-12-02&quot;,&quot;RCRIT_PBLANC_DE&quot;:&quot;2026-11-20&quot;,&quot;RENT_SECD&quot;:&quot;0&quot;,&quot;RENT_SECD_NM&quot;:&quot;분양주택&quot;,&quot;SPECLT_RDN_EARTH_AT&quot;:&quot;N&quot;,&quot;SPSPLY_RCEPT_BGNDE&quot;:&quot;2026-11-30&quot;,&quot;SPSPLY_RCEPT_ENDDE&quot;:&quot;2026-11-30&quot;,&quot;SUBSCRPT_AREA_CODE&quot;:&quot;560&quot;,&quot;SUBSCRPT_AREA_CODE_NM&quot;:&quot;전북&quot;,&quot;TOT_SUPLY_HSHLDCO&quot;:531,&quot;_chronicle_window_date&quot;:&quot;2026-11-20&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b7b743df14864426cac610b794d9e6617de4839045b2331e81e13f40dbf724b8&quot;,&quot;content_hash&quot;:&quot;9b67d695e1a42837edf6690e0a9e58a78dd43a77c5d4792d2caf57cb5712798a&quot;,&quot;entity_id&quot;:&quot;apt:2026000597:2026000597&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T01:44:01.782Z&quot;,&quot;source_url&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&amp;pblancNo=2026000597&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:bunyang-capsule:1bb95db61dec387d63031e9ffc457054f7b46b46d5fa1fed6709aded734e79f4</id>
-    <title>[청약홈 APT 분양공고·주택형별 분양가 일간 박제] [신규] apt:2026000598:2026000598</title>
-    <updated>2026-11-22T01:44:01.782Z</updated>
-    <category term="bunyang-capsule"/>
-    <link href="https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&amp;pblancNo=2026000598"/>
-    <content type="text">{&quot;after&quot;:{&quot;BSNS_MBY_NM&quot;:&quot;전북개발공사&quot;,&quot;CNSTRCT_ENTRPS_NM&quot;:&quot;(주)태영건설&quot;,&quot;CNTRCT_CNCLS_BGNDE&quot;:&quot;2027-02-15&quot;,&quot;CNTRCT_CNCLS_ENDDE&quot;:&quot;2027-02-17&quot;,&quot;GNRL_RNK1_CRSPAREA_ENDDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_CRSPAREA_RCPTDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_ETC_AREA_ENDDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_ETC_AREA_RCPTDE&quot;:&quot;2026-12-01&quot;,&quot;GNRL_RNK1_ETC_GG_ENDDE&quot;:null,&quot;GNRL_RNK1_ETC_GG_RCPTDE&quot;:null,&quot;GNRL_RNK2_CRSPAREA_ENDDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_CRSPAREA_RCPTDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_ETC_AREA_ENDDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_ETC_AREA_RCPTDE&quot;:&quot;2026-12-02&quot;,&quot;GNRL_RNK2_ETC_GG_ENDDE&quot;:null,&quot;GNRL_RNK2_ETC_GG_RCPTDE&quot;:null,&quot;HMPG_ADRES&quot;:&quot;https://고창데시앙.com&quot;,&quot;HOUSE_DTL_SECD&quot;:&quot;03&quot;,&quot;HOUSE_DTL_SECD_NM&quot;:&quot;국민&quot;,&quot;HOUSE_MANAGE_NO&quot;:&quot;2026000598&quot;,&quot;HOUSE_NM&quot;:&quot;고창 데시앙 2블록(공공분양)&quot;,&quot;HOUSE_SECD&quot;:&quot;01&quot;,&quot;HOUSE_SECD_NM&quot;:&quot;APT&quot;,&quot;HSSPLY_ADRES&quot;:&quot;전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2&quot;,&quot;HSSPLY_ZIP&quot;:&quot;56443&quot;,&quot;IMPRMN_BSNS_AT&quot;:&quot;N&quot;,&quot;LRSCL_BLDLND_AT&quot;:&quot;N&quot;,&quot;MDAT_TRGET_AREA_SECD&quot;:&quot;N&quot;,&quot;MDHS_TELNO&quot;:&quot;0635628881&quot;,&quot;MVN_PREARNGE_YM&quot;:&quot;203002&quot;,&quot;NPLN_PRVOPR_PUBLIC_HOUSE_AT&quot;:&quot;N&quot;,&quot;NSPRC_NM&quot;:&quot;전북일보 &quot;,&quot;PARCPRC_ULS_AT&quot;:&quot;Y&quot;,&quot;PBLANC_NO&quot;:&quot;2026000598&quot;,&quot;PBLANC_URL&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&amp;pblancNo=2026000598&quot;,&quot;PRZWNER_PRESNATN_DE&quot;:&quot;2026-12-08&quot;,&quot;PUBLIC_HOUSE_EARTH_AT&quot;:&quot;N&quot;,&quot;PUBLIC_HOUSE_SPCLW_APPLC_AT&quot;:&quot;Y&quot;,&quot;RCEPT_BGNDE&quot;:&quot;2026-11-30&quot;,&quot;RCEPT_ENDDE&quot;:&quot;2026-12-02&quot;,&quot;RCRIT_PBLANC_DE&quot;:&quot;2026-11-20&quot;,&quot;RENT_SECD&quot;:&quot;0&quot;,&quot;RENT_SECD_NM&quot;:&quot;분양주택&quot;,&quot;SPECLT_RDN_EARTH_AT&quot;:&quot;N&quot;,&quot;SPSPLY_RCEPT_BGNDE&quot;:&quot;2026-11-30&quot;,&quot;SPSPLY_RCEPT_ENDDE&quot;:&quot;2026-11-30&quot;,&quot;SUBSCRPT_AREA_CODE&quot;:&quot;560&quot;,&quot;SUBSCRPT_AREA_CODE_NM&quot;:&quot;전북&quot;,&quot;TOT_SUPLY_HSHLDCO&quot;:180,&quot;_chronicle_window_date&quot;:&quot;2026-11-20&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1bb95db61dec387d63031e9ffc457054f7b46b46d5fa1fed6709aded734e79f4&quot;,&quot;content_hash&quot;:&quot;03ec4c3f5fdcd31ea44481c68065fdf30e1df5079e85be163c53cba35effba0f&quot;,&quot;entity_id&quot;:&quot;apt:2026000598:2026000598&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T01:44:01.782Z&quot;,&quot;source_url&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&amp;pblancNo=2026000598&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:bunyang-capsule:bc15790828beff7aa86b7e37202d0b285339e78b148b91b282b721e99895d9c0</id>
-    <title>[청약홈 APT 분양공고·주택형별 분양가 일간 박제] [신규] apt:2026820012:2026820012</title>
-    <updated>2026-11-22T01:44:01.782Z</updated>
-    <category term="bunyang-capsule"/>
-    <link href="https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820012&amp;pblancNo=2026820012"/>
-    <content type="text">{&quot;after&quot;:{&quot;BSNS_MBY_NM&quot;:&quot;한국토지주택공사 경기남부지역본부&quot;,&quot;CNSTRCT_ENTRPS_NM&quot;:&quot;이수건설 주식회사, 주식회사 오렌지이앤씨&quot;,&quot;CNTRCT_CNCLS_BGNDE&quot;:&quot;2027-02-16&quot;,&quot;CNTRCT_CNCLS_ENDDE&quot;:&quot;2027-02-18&quot;,&quot;GNRL_RNK1_CRSPAREA_ENDDE&quot;:&quot;2026-11-02&quot;,&quot;GNRL_RNK1_CRSPAREA_RCPTDE&quot;:&quot;2026-11-02&quot;,&quot;GNRL_RNK1_ETC_AREA_ENDDE&quot;:&quot;2026-11-02&quot;,&quot;GNRL_RNK1_ETC_AREA_RCPTDE&quot;:&quot;2026-11-02&quot;,&quot;GNRL_RNK1_ETC_GG_ENDDE&quot;:null,&quot;GNRL_RNK1_ETC_GG_RCPTDE&quot;:null,&quot;GNRL_RNK2_CRSPAREA_ENDDE&quot;:&quot;2026-11-03&quot;,&quot;GNRL_RNK2_CRSPAREA_RCPTDE&quot;:&quot;2026-11-03&quot;,&quot;GNRL_RNK2_ETC_AREA_ENDDE&quot;:&quot;2026-11-03&quot;,&quot;GNRL_RNK2_ETC_AREA_RCPTDE&quot;:&quot;2026-11-03&quot;,&quot;GNRL_RNK2_ETC_GG_ENDDE&quot;:null,&quot;GNRL_RNK2_ETC_GG_RCPTDE&quot;:null,&quot;HMPG_ADRES&quot;:&quot;https://apply.lh.or.kr/&quot;,&quot;HOUSE_DTL_SECD&quot;:&quot;03&quot;,&quot;HOUSE_DTL_SECD_NM&quot;:&quot;국민&quot;,&quot;HOUSE_MANAGE_NO&quot;:&quot;2026820012&quot;,&quot;HOUSE_NM&quot;:&quot;시흥하중지구 A1블록 신혼희망타운(공공분양) 추가입주자모집공고&quot;,&quot;HOUSE_SECD&quot;:&quot;10&quot;,&quot;HOUSE_SECD_NM&quot;:&quot;신혼희망타운&quot;,&quot;HSSPLY_ADRES&quot;:&quot;경기도 시흥시 하중동 일원 시흥하중 공공주택지구 내 A1블록&quot;,&quot;HSSPLY_ZIP&quot;:&quot;14976&quot;,&quot;IMPRMN_BSNS_AT&quot;:&quot;N&quot;,&quot;LRSCL_BLDLND_AT&quot;:&quot;N&quot;,&quot;MDAT_TRGET_AREA_SECD&quot;:&quot;N&quot;,&quot;MDHS_TELNO&quot;:&quot;03180777970&quot;,&quot;MVN_PREARNGE_YM&quot;:&quot;202903&quot;,&quot;NPLN_PRVOPR_PUBLIC_HOUSE_AT&quot;:&quot;N&quot;,&quot;NSPRC_NM&quot;:null,&quot;PARCPRC_ULS_AT&quot;:&quot;Y&quot;,&quot;PBLANC_NO&quot;:&quot;2026820012&quot;,&quot;PBLANC_URL&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820012&amp;pblancNo=2026820012&quot;,&quot;PRZWNER_PRESNATN_DE&quot;:&quot;2026-11-12&quot;,&quot;PUBLIC_HOUSE_EARTH_AT&quot;:&quot;Y&quot;,&quot;PUBLIC_HOUSE_SPCLW_APPLC_AT&quot;:&quot;Y&quot;,&quot;RCEPT_BGNDE&quot;:&quot;2026-11-02&quot;,&quot;RCEPT_ENDDE&quot;:&quot;2026-11-03&quot;,&quot;RCRIT_PBLANC_DE&quot;:&quot;2026-10-23&quot;,&quot;RENT_SECD&quot;:&quot;0&quot;,&quot;RENT_SECD_NM&quot;:&quot;분양주택&quot;,&quot;SPECLT_RDN_EARTH_AT&quot;:&quot;N&quot;,&quot;SPSPLY_RCEPT_BGNDE&quot;:null,&quot;SPSPLY_RCEPT_ENDDE&quot;:null,&quot;SUBSCRPT_AREA_CODE&quot;:&quot;410&quot;,&quot;SUBSCRPT_AREA_CODE_NM&quot;:&quot;경기&quot;,&quot;TOT_SUPLY_HSHLDCO&quot;:175,&quot;_chronicle_window_date&quot;:&quot;2026-10-23&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;bc15790828beff7aa86b7e37202d0b285339e78b148b91b282b721e99895d9c0&quot;,&quot;content_hash&quot;:&quot;6ce190fd1a7ed655538a038de307fdf56cb813f1e7756b7002f575cde2568fb1&quot;,&quot;entity_id&quot;:&quot;apt:2026820012:2026820012&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T01:44:01.782Z&quot;,&quot;source_url&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820012&amp;pblancNo=2026820012&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:bunyang-capsule:fdac520124588cd396f9eae3729dcea2c560f0d849dde08a0207108addcfffca</id>
-    <title>[청약홈 APT 분양공고·주택형별 분양가 일간 박제] [신규] apt:2026820013:2026820013</title>
-    <updated>2026-11-22T01:44:01.782Z</updated>
-    <category term="bunyang-capsule"/>
-    <link href="https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820013&amp;pblancNo=2026820013"/>
-    <content type="text">{&quot;after&quot;:{&quot;BSNS_MBY_NM&quot;:&quot;한국토지주택공사 경기남부지역본부&quot;,&quot;CNSTRCT_ENTRPS_NM&quot;:&quot;동문건설(주), 남진건설 주식회사, 아라이앤씨 주식회사&quot;,&quot;CNTRCT_CNCLS_BGNDE&quot;:&quot;2027-03-30&quot;,&quot;CNTRCT_CNCLS_ENDDE&quot;:&quot;2027-04-02&quot;,&quot;GNRL_RNK1_CRSPAREA_ENDDE&quot;:&quot;2026-11-23&quot;,&quot;GNRL_RNK1_CRSPAREA_RCPTDE&quot;:&quot;2026-11-16&quot;,&quot;GNRL_RNK1_ETC_AREA_ENDDE&quot;:&quot;2026-11-23&quot;,&quot;GNRL_RNK1_ETC_AREA_RCPTDE&quot;:&quot;2026-11-16&quot;,&quot;GNRL_RNK1_ETC_GG_ENDDE&quot;:&quot;2026-11-23&quot;,&quot;GNRL_RNK1_ETC_GG_RCPTDE&quot;:&quot;2026-11-16&quot;,&quot;GNRL_RNK2_CRSPAREA_ENDDE&quot;:&quot;2026-11-24&quot;,&quot;GNRL_RNK2_CRSPAREA_RCPTDE&quot;:&quot;2026-11-24&quot;,&quot;GNRL_RNK2_ETC_AREA_ENDDE&quot;:&quot;2026-11-24&quot;,&quot;GNRL_RNK2_ETC_AREA_RCPTDE&quot;:&quot;2026-11-24&quot;,&quot;GNRL_RNK2_ETC_GG_ENDDE&quot;:&quot;2026-11-24&quot;,&quot;GNRL_RNK2_ETC_GG_RCPTDE&quot;:&quot;2026-11-24&quot;,&quot;HMPG_ADRES&quot;:&quot;https://apply.lh.or.kr/&quot;,&quot;HOUSE_DTL_SECD&quot;:&quot;03&quot;,&quot;HOUSE_DTL_SECD_NM&quot;:&quot;국민&quot;,&quot;HOUSE_MANAGE_NO&quot;:&quot;2026820013&quot;,&quot;HOUSE_NM&quot;:&quot;안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)&quot;,&quot;HOUSE_SECD&quot;:&quot;10&quot;,&quot;HOUSE_SECD_NM&quot;:&quot;신혼희망타운&quot;,&quot;HSSPLY_ADRES&quot;:&quot;경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-6블록&quot;,&quot;HSSPLY_ZIP&quot;:&quot;15398&quot;,&quot;IMPRMN_BSNS_AT&quot;:&quot;N&quot;,&quot;LRSCL_BLDLND_AT&quot;:&quot;Y&quot;,&quot;MDAT_TRGET_AREA_SECD&quot;:&quot;N&quot;,&quot;MDHS_TELNO&quot;:&quot;0312970311&quot;,&quot;MVN_PREARNGE_YM&quot;:&quot;202911&quot;,&quot;NPLN_PRVOPR_PUBLIC_HOUSE_AT&quot;:&quot;N&quot;,&quot;NSPRC_NM&quot;:&quot;중부일보 &quot;,&quot;PARCPRC_ULS_AT&quot;:&quot;Y&quot;,&quot;PBLANC_NO&quot;:&quot;2026820013&quot;,&quot;PBLANC_URL&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820013&amp;pblancNo=2026820013&quot;,&quot;PRZWNER_PRESNATN_DE&quot;:&quot;2026-12-04&quot;,&quot;PUBLIC_HOUSE_EARTH_AT&quot;:&quot;Y&quot;,&quot;PUBLIC_HOUSE_SPCLW_APPLC_AT&quot;:&quot;Y&quot;,&quot;RCEPT_BGNDE&quot;:&quot;2026-11-16&quot;,&quot;RCEPT_ENDDE&quot;:&quot;2026-11-24&quot;,&quot;RCRIT_PBLANC_DE&quot;:&quot;2026-10-30&quot;,&quot;RENT_SECD&quot;:&quot;0&quot;,&quot;RENT_SECD_NM&quot;:&quot;분양주택&quot;,&quot;SPECLT_RDN_EARTH_AT&quot;:&quot;N&quot;,&quot;SPSPLY_RCEPT_BGNDE&quot;:null,&quot;SPSPLY_RCEPT_ENDDE&quot;:null,&quot;SUBSCRPT_AREA_CODE&quot;:&quot;410&quot;,&quot;SUBSCRPT_AREA_CODE_NM&quot;:&quot;경기&quot;,&quot;TOT_SUPLY_HSHLDCO&quot;:251,&quot;_chronicle_window_date&quot;:&quot;2026-10-30&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;fdac520124588cd396f9eae3729dcea2c560f0d849dde08a0207108addcfffca&quot;,&quot;content_hash&quot;:&quot;ac248604519b197e438ea07ac8f5348855927825321310e9a1a59673d3b0242c&quot;,&quot;entity_id&quot;:&quot;apt:2026820013:2026820013&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T01:44:01.782Z&quot;,&quot;source_url&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820013&amp;pblancNo=2026820013&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:bunyang-capsule:900d2794318259d6e034095f814a0bbec64a5e2afcf48ba786a0ee193a3b6231</id>
-    <title>[청약홈 APT 분양공고·주택형별 분양가 일간 박제] [신규] apt:2026820014:2026820014</title>
-    <updated>2026-11-22T01:44:01.782Z</updated>
-    <category term="bunyang-capsule"/>
-    <link href="https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820014&amp;pblancNo=2026820014"/>
-    <content type="text">{&quot;after&quot;:{&quot;BSNS_MBY_NM&quot;:&quot;한국토지주택공사 경기북부지역본부&quot;,&quot;CNSTRCT_ENTRPS_NM&quot;:&quot;계룡건설산업(주), 미래이앤시(주), (주)오스코&quot;,&quot;CNTRCT_CNCLS_BGNDE&quot;:&quot;2027-02-01&quot;,&quot;CNTRCT_CNCLS_ENDDE&quot;:&quot;2027-02-02&quot;,&quot;GNRL_RNK1_CRSPAREA_ENDDE&quot;:&quot;2026-11-11&quot;,&quot;GNRL_RNK1_CRSPAREA_RCPTDE&quot;:&quot;2026-11-11&quot;,&quot;GNRL_RNK1_ETC_AREA_ENDDE&quot;:&quot;2026-11-11&quot;,&quot;GNRL_RNK1_ETC_AREA_RCPTDE&quot;:&quot;2026-11-11&quot;,&quot;GNRL_RNK1_ETC_GG_ENDDE&quot;:&quot;2026-11-11&quot;,&quot;GNRL_RNK1_ETC_GG_RCPTDE&quot;:&quot;2026-11-11&quot;,&quot;GNRL_RNK2_CRSPAREA_ENDDE&quot;:&quot;2026-11-12&quot;,&quot;GNRL_RNK2_CRSPAREA_RCPTDE&quot;:&quot;2026-11-12&quot;,&quot;GNRL_RNK2_ETC_AREA_ENDDE&quot;:&quot;2026-11-12&quot;,&quot;GNRL_RNK2_ETC_AREA_RCPTDE&quot;:&quot;2026-11-12&quot;,&quot;GNRL_RNK2_ETC_GG_ENDDE&quot;:&quot;2026-11-12&quot;,&quot;GNRL_RNK2_ETC_GG_RCPTDE&quot;:&quot;2026-11-12&quot;,&quot;HMPG_ADRES&quot;:&quot;https://apply.lh.or.kr&quot;,&quot;HOUSE_DTL_SECD&quot;:&quot;03&quot;,&quot;HOUSE_DTL_SECD_NM&quot;:&quot;국민&quot;,&quot;HOUSE_MANAGE_NO&quot;:&quot;2026820014&quot;,&quot;HOUSE_NM&quot;:&quot;남양주왕숙 A-2블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고&quot;,&quot;HOUSE_SECD&quot;:&quot;10&quot;,&quot;HOUSE_SECD_NM&quot;:&quot;신혼희망타운&quot;,&quot;HSSPLY_ADRES&quot;:&quot;경기도 남양주시 진접읍, 진건읍, 퇴계원읍 일원, 남양주왕숙 공공주택지구 내 A-2블록&quot;,&quot;HSSPLY_ZIP&quot;:&quot;12067&quot;,&quot;IMPRMN_BSNS_AT&quot;:&quot;N&quot;,&quot;LRSCL_BLDLND_AT&quot;:&quot;Y&quot;,&quot;MDAT_TRGET_AREA_SECD&quot;:&quot;N&quot;,&quot;MDHS_TELNO&quot;:&quot;16001004&quot;,&quot;MVN_PREARNGE_YM&quot;:&quot;202808&quot;,&quot;NPLN_PRVOPR_PUBLIC_HOUSE_AT&quot;:&quot;N&quot;,&quot;NSPRC_NM&quot;:null,&quot;PARCPRC_ULS_AT&quot;:&quot;Y&quot;,&quot;PBLANC_NO&quot;:&quot;2026820014&quot;,&quot;PBLANC_URL&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820014&amp;pblancNo=2026820014&quot;,&quot;PRZWNER_PRESNATN_DE&quot;:&quot;2026-11-19&quot;,&quot;PUBLIC_HOUSE_EARTH_AT&quot;:&quot;Y&quot;,&quot;PUBLIC_HOUSE_SPCLW_APPLC_AT&quot;:&quot;Y&quot;,&quot;RCEPT_BGNDE&quot;:&quot;2026-11-11&quot;,&quot;RCEPT_ENDDE&quot;:&quot;2026-11-12&quot;,&quot;RCRIT_PBLANC_DE&quot;:&quot;2026-11-03&quot;,&quot;RENT_SECD&quot;:&quot;0&quot;,&quot;RENT_SECD_NM&quot;:&quot;분양주택&quot;,&quot;SPECLT_RDN_EARTH_AT&quot;:&quot;N&quot;,&quot;SPSPLY_RCEPT_BGNDE&quot;:null,&quot;SPSPLY_RCEPT_ENDDE&quot;:null,&quot;SUBSCRPT_AREA_CODE&quot;:&quot;410&quot;,&quot;SUBSCRPT_AREA_CODE_NM&quot;:&quot;경기&quot;,&quot;TOT_SUPLY_HSHLDCO&quot;:32,&quot;_chronicle_window_date&quot;:&quot;2026-11-03&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;900d2794318259d6e034095f814a0bbec64a5e2afcf48ba786a0ee193a3b6231&quot;,&quot;content_hash&quot;:&quot;09b84f15d4f2944f1382e93067e64d4d3697b7494e0577a068fa4012a0aae452&quot;,&quot;entity_id&quot;:&quot;apt:2026820014:2026820014&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T01:44:01.782Z&quot;,&quot;source_url&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820014&amp;pblancNo=2026820014&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:bunyang-capsule:e10ed3e38fedd912817ee0d7eeb5ab53e56847f390646e447bb5b180c5f63f62</id>
-    <title>[청약홈 APT 분양공고·주택형별 분양가 일간 박제] [신규] apt:2026820015:2026820015</title>
-    <updated>2026-11-22T01:44:01.782Z</updated>
-    <category term="bunyang-capsule"/>
-    <link href="https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&amp;pblancNo=2026820015"/>
-    <content type="text">{&quot;after&quot;:{&quot;BSNS_MBY_NM&quot;:&quot;한국토지주택공사경기남부지역본부&quot;,&quot;CNSTRCT_ENTRPS_NM&quot;:&quot;금호건설 주식회사&quot;,&quot;CNTRCT_CNCLS_BGNDE&quot;:&quot;2027-03-11&quot;,&quot;CNTRCT_CNCLS_ENDDE&quot;:&quot;2027-03-14&quot;,&quot;GNRL_RNK1_CRSPAREA_ENDDE&quot;:&quot;2026-11-26&quot;,&quot;GNRL_RNK1_CRSPAREA_RCPTDE&quot;:&quot;2026-11-16&quot;,&quot;GNRL_RNK1_ETC_AREA_ENDDE&quot;:&quot;2026-11-26&quot;,&quot;GNRL_RNK1_ETC_AREA_RCPTDE&quot;:&quot;2026-11-16&quot;,&quot;GNRL_RNK1_ETC_GG_ENDDE&quot;:&quot;2026-11-26&quot;,&quot;GNRL_RNK1_ETC_GG_RCPTDE&quot;:&quot;2026-11-16&quot;,&quot;GNRL_RNK2_CRSPAREA_ENDDE&quot;:&quot;2026-11-27&quot;,&quot;GNRL_RNK2_CRSPAREA_RCPTDE&quot;:&quot;2026-11-27&quot;,&quot;GNRL_RNK2_ETC_AREA_ENDDE&quot;:&quot;2026-11-27&quot;,&quot;GNRL_RNK2_ETC_AREA_RCPTDE&quot;:&quot;2026-11-27&quot;,&quot;GNRL_RNK2_ETC_GG_ENDDE&quot;:&quot;2026-11-27&quot;,&quot;GNRL_RNK2_ETC_GG_RCPTDE&quot;:&quot;2026-11-27&quot;,&quot;HMPG_ADRES&quot;:&quot;https://apply.lh.or.kr&quot;,&quot;HOUSE_DTL_SECD&quot;:&quot;03&quot;,&quot;HOUSE_DTL_SECD_NM&quot;:&quot;국민&quot;,&quot;HOUSE_MANAGE_NO&quot;:&quot;2026820015&quot;,&quot;HOUSE_NM&quot;:&quot;시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)&quot;,&quot;HOUSE_SECD&quot;:&quot;10&quot;,&quot;HOUSE_SECD_NM&quot;:&quot;신혼희망타운&quot;,&quot;HSSPLY_ADRES&quot;:&quot;경기도 시흥시 거모지구 내 A-6블록&quot;,&quot;HSSPLY_ZIP&quot;:&quot;15070&quot;,&quot;IMPRMN_BSNS_AT&quot;:&quot;N&quot;,&quot;LRSCL_BLDLND_AT&quot;:&quot;Y&quot;,&quot;MDAT_TRGET_AREA_SECD&quot;:&quot;N&quot;,&quot;MDHS_TELNO&quot;:&quot;16615596&quot;,&quot;MVN_PREARNGE_YM&quot;:&quot;202909&quot;,&quot;NPLN_PRVOPR_PUBLIC_HOUSE_AT&quot;:&quot;N&quot;,&quot;NSPRC_NM&quot;:&quot;경향신문&quot;,&quot;PARCPRC_ULS_AT&quot;:&quot;Y&quot;,&quot;PBLANC_NO&quot;:&quot;2026820015&quot;,&quot;PBLANC_URL&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&amp;pblancNo=2026820015&quot;,&quot;PRZWNER_PRESNATN_DE&quot;:&quot;2026-12-08&quot;,&quot;PUBLIC_HOUSE_EARTH_AT&quot;:&quot;Y&quot;,&quot;PUBLIC_HOUSE_SPCLW_APPLC_AT&quot;:&quot;Y&quot;,&quot;RCEPT_BGNDE&quot;:&quot;2026-11-16&quot;,&quot;RCEPT_ENDDE&quot;:&quot;2026-11-27&quot;,&quot;RCRIT_PBLANC_DE&quot;:&quot;2026-11-06&quot;,&quot;RENT_SECD&quot;:&quot;0&quot;,&quot;RENT_SECD_NM&quot;:&quot;분양주택&quot;,&quot;SPECLT_RDN_EARTH_AT&quot;:&quot;N&quot;,&quot;SPSPLY_RCEPT_BGNDE&quot;:null,&quot;SPSPLY_RCEPT_ENDDE&quot;:null,&quot;SUBSCRPT_AREA_CODE&quot;:&quot;410&quot;,&quot;SUBSCRPT_AREA_CODE_NM&quot;:&quot;경기&quot;,&quot;TOT_SUPLY_HSHLDCO&quot;:480,&quot;_chronicle_window_date&quot;:&quot;2026-11-06&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;e10ed3e38fedd912817ee0d7eeb5ab53e56847f390646e447bb5b180c5f63f62&quot;,&quot;content_hash&quot;:&quot;ac041cf0450514fb30e91eb6d71a69f1f66deda26e89370c75eb688eb6f33ae8&quot;,&quot;entity_id&quot;:&quot;apt:2026820015:2026820015&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T01:44:01.782Z&quot;,&quot;source_url&quot;:&quot;https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&amp;pblancNo=2026820015&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:af52ecb8147e3f01523207b16b726d45da7a1c9bac006bade6286e8a09e90da5</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:z-ai/glm-5.3-prime · price_completion</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.00000528&quot;,&quot;before&quot;:&quot;0.0000088&quot;,&quot;chain_hash&quot;:&quot;af52ecb8147e3f01523207b16b726d45da7a1c9bac006bade6286e8a09e90da5&quot;,&quot;content_hash&quot;:&quot;3b28a6fc623f96a19bbdd2b3a887c6435597292fdf2bb3845c624ed3bc4d6975&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.3-prime&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:905b655b6bb9ec6fc86e8880670475152fbe3a0352826765d42606baab49179e</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:z-ai/glm-5.3-prime · price_prompt</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.00000168&quot;,&quot;before&quot;:&quot;0.0000028&quot;,&quot;chain_hash&quot;:&quot;905b655b6bb9ec6fc86e8880670475152fbe3a0352826765d42606baab49179e&quot;,&quot;content_hash&quot;:&quot;7c9394a588c0789b5fbf66b934183f6c876af1e7051b41eba87b2541a1987af4&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.3-prime&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:d74f87d2b603cbf7f5727c706d1e4a36b22ed5c7e16a3f22431dd3729c5df57b</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:z-ai/glm-5.3:batch · price_completion</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000001249&quot;,&quot;before&quot;:&quot;0.000002&quot;,&quot;chain_hash&quot;:&quot;d74f87d2b603cbf7f5727c706d1e4a36b22ed5c7e16a3f22431dd3729c5df57b&quot;,&quot;content_hash&quot;:&quot;15649276fc86b290d7d385e4a6aa03fa8c41b3169d75921ebc889644539429de&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.3:batch&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:4de3fd1dab1529f83ef33e8585ab35848bd0ce5f3147a2dccc68a7aa3748bb0a</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:z-ai/glm-5.3:batch · price_prompt</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.00000028&quot;,&quot;before&quot;:&quot;0.00000045&quot;,&quot;chain_hash&quot;:&quot;4de3fd1dab1529f83ef33e8585ab35848bd0ce5f3147a2dccc68a7aa3748bb0a&quot;,&quot;content_hash&quot;:&quot;efdcb098dac4e1bb0fc3f504902a8f347adba9cd07867d80434773370c37fe4b&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.3:batch&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:06500f62927bd71cf7babf8c005fa92a62e0e58e3889703cf1b7305a4fbb2c75</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-flash-latest · price_prompt</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000000036&quot;,&quot;before&quot;:&quot;0.000000038&quot;,&quot;chain_hash&quot;:&quot;06500f62927bd71cf7babf8c005fa92a62e0e58e3889703cf1b7305a4fbb2c75&quot;,&quot;content_hash&quot;:&quot;4e595af5182bcde53fb69b9e88a313ba52cc31a2d76f784f5edc2366fd07a6ed&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-flash-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:a8e3764432697ce0ec73d3975299a646f85d42afcc4a48086ce49f7297da54ec</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-v4-flash-latest · price_completion</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000000132&quot;,&quot;before&quot;:&quot;0.0000003&quot;,&quot;chain_hash&quot;:&quot;a8e3764432697ce0ec73d3975299a646f85d42afcc4a48086ce49f7297da54ec&quot;,&quot;content_hash&quot;:&quot;a9d834c4486da4690df38eaa75a48e5e3952c3e4d2992499a24cb6ef258588c8&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-v4-flash-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:a7e16dbbb06b620f82ef2264cbbb73ce46f5737f0ed8a1a30123fde9b6dff4ed</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-v4-flash-latest · price_prompt</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000000044&quot;,&quot;before&quot;:&quot;0.0000000434&quot;,&quot;chain_hash&quot;:&quot;a7e16dbbb06b620f82ef2264cbbb73ce46f5737f0ed8a1a30123fde9b6dff4ed&quot;,&quot;content_hash&quot;:&quot;e05acb3c08210542367a73014c9805d274bc8ae473b8e8e80050bed49a9ef73c&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-v4-flash-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:f76b8d1a076ee8b9608bed9e774f7201bf4278fc5dd64a9783a76b00a6afe6f0</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~moonshotai/kimi-latest · price_completion</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.0000106066&quot;,&quot;before&quot;:&quot;0.0000110055&quot;,&quot;chain_hash&quot;:&quot;f76b8d1a076ee8b9608bed9e774f7201bf4278fc5dd64a9783a76b00a6afe6f0&quot;,&quot;content_hash&quot;:&quot;5d8439e67d154db8478d7c43e1085300c04b4e9de8300f184e9510b4a91fe93a&quot;,&quot;entity_id&quot;:&quot;model:~moonshotai/kimi-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:677b5242f23dd69c1caa3c0d7928bcbaff4f02f9b228379b656c85d14b73faad</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~openai/gpt-astra-latest · price_completion</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.00004&quot;,&quot;before&quot;:&quot;0.00005&quot;,&quot;chain_hash&quot;:&quot;677b5242f23dd69c1caa3c0d7928bcbaff4f02f9b228379b656c85d14b73faad&quot;,&quot;content_hash&quot;:&quot;80c64d134b7ad2f7415b010843985b9de47a0af167a6258841c32a817e155c1c&quot;,&quot;entity_id&quot;:&quot;model:~openai/gpt-astra-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:dc04424be84dbfecdf0b84830c56e7d64b5ed7309042f2a2d633fd1bbfab8d10</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~openai/gpt-astra-latest · price_prompt</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000008&quot;,&quot;before&quot;:&quot;0.00001&quot;,&quot;chain_hash&quot;:&quot;dc04424be84dbfecdf0b84830c56e7d64b5ed7309042f2a2d633fd1bbfab8d10&quot;,&quot;content_hash&quot;:&quot;10554d683eba01c63341cf4bea3c0bfdf0640bc228a2aa0ddb0f65c67e02ab8c&quot;,&quot;entity_id&quot;:&quot;model:~openai/gpt-astra-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:d179295a8b647d298f38ba5a715c1930fd9ae70aa53469d6e4928c1a96c50123</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:cohere/north-mini-code:free</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:256000,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Cohere: North Mini Code (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;d179295a8b647d298f38ba5a715c1930fd9ae70aa53469d6e4928c1a96c50123&quot;,&quot;content_hash&quot;:&quot;4ede98c0c2c45b7a2d527e6283dec4fac4d5e274b066388fcbc8d0145d07113b&quot;,&quot;entity_id&quot;:&quot;model:cohere/north-mini-code:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:41dd197867cd293bf7a931c9a2fac67064efa74f4b963dbd93d27ba3fd099dd5</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:dots-studio/dots-3-note-preview:free</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:512000,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Dots Studio: Dots3-Note Preview (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;41dd197867cd293bf7a931c9a2fac67064efa74f4b963dbd93d27ba3fd099dd5&quot;,&quot;content_hash&quot;:&quot;2d9996a8b2c96f65cfaed899a5f357c89b01503cff7676024e84eabbcbb2830d&quot;,&quot;entity_id&quot;:&quot;model:dots-studio/dots-3-note-preview:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:3b00c17acd5b2f27949c20b41f4023adef57af680869afae987e1f9f5371a3e1</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:meituan/longcat-2.0</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048756,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Meituan: LongCat 2.0&quot;,&quot;price_completion&quot;:&quot;0.0000012&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;3b00c17acd5b2f27949c20b41f4023adef57af680869afae987e1f9f5371a3e1&quot;,&quot;content_hash&quot;:&quot;952e90f6de4a002844e07a476bfa05355005a205d02d2c5b14452b33c8d17753&quot;,&quot;entity_id&quot;:&quot;model:meituan/longcat-2.0&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:547a93b74ad1d8f78e6c875797c8ca54d38811a019c0c55f8ce51a5b08662e30</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:meta-llama/llama-3.2-1b-instruct</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:60000,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Meta: Llama 3.2 1B Instruct&quot;,&quot;price_completion&quot;:&quot;0.000000201&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000027&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;547a93b74ad1d8f78e6c875797c8ca54d38811a019c0c55f8ce51a5b08662e30&quot;,&quot;content_hash&quot;:&quot;e671a98eeefc5b5a8b4319b3e2da74f7ffb692ca0099b3a6a2144d67501feaf0&quot;,&quot;entity_id&quot;:&quot;model:meta-llama/llama-3.2-1b-instruct&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-vendor-ledger:8c0b5beb248d3228d6fd4c36a07093314eede42d1108f24846fa9a3405e276cd</id>
-    <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [삭제] model:qwen/qwen3-vl-30b-a3b-thinking</title>
-    <updated>2026-11-22T00:18:12.898Z</updated>
-    <category term="ai-vendor-ledger"/>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Qwen: Qwen3 VL 30B A3B Thinking&quot;,&quot;price_completion&quot;:&quot;0.000001&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000029&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;8c0b5beb248d3228d6fd4c36a07093314eede42d1108f24846fa9a3405e276cd&quot;,&quot;content_hash&quot;:&quot;cd9e8555001f50ce507556bfc7efd8a70c763862638ca3840e7c693264f4b6d6&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3-vl-30b-a3b-thinking&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-11-22T00:18:12.898Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
 </feed>
