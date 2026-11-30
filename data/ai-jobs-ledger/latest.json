@@ -1,5 +1,5 @@
 {
-  "record_count": 2867,
+  "record_count": 2865,
   "records": {
     "job:anthropic:4017331008": {
       "fields": {
@@ -7129,6 +7129,17 @@
       },
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/cohere"
     },
+    "job:cohere:1f084b11-4176-487b-ad1a-6c9e5c258f3f": {
+      "fields": {
+        "employment_type": "FullTime",
+        "lab": "cohere",
+        "location": null,
+        "provider": "ashby",
+        "team": null,
+        "title": "Government Affairs Lead – Germany (Berlin‑Based)"
+      },
+      "source_url": "https://api.ashbyhq.com/posting-api/job-board/cohere"
+    },
     "job:cohere:1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4": {
       "fields": {
         "employment_type": "FullTime",
@@ -9931,17 +9942,6 @@
         "provider": "greenhouse",
         "team": null,
         "title": "Senior Customer Enablement AI Programs Manager"
-      },
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
-    },
-    "job:databricks:8194916002": {
-      "fields": {
-        "employment_type": null,
-        "lab": "databricks",
-        "location": "Tokyo, Japan",
-        "provider": "greenhouse",
-        "team": null,
-        "title": "Emerging Enterprise Account Executive"
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
     },
@@ -14235,17 +14235,6 @@
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
     },
-    "job:databricks:8758263002": {
-      "fields": {
-        "employment_type": null,
-        "lab": "databricks",
-        "location": "Tokyo, Japan",
-        "provider": "greenhouse",
-        "team": null,
-        "title": "Account Executive, Commercial - Hunter"
-      },
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
-    },
     "job:databricks:8760165002": {
       "fields": {
         "employment_type": null,
@@ -15100,7 +15089,7 @@
         "location": "Bengaluru, India",
         "provider": "greenhouse",
         "team": null,
-        "title": "Software Engineer, Infrastructure"
+        "title": "Software Engineer (Infrastructure)"
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
     },
@@ -17619,7 +17608,7 @@
         "location": "Tokyo, Japan",
         "provider": "greenhouse",
         "team": null,
-        "title": "GTM Recruiter"
+        "title": "GTM Recruiter (Contract)"
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"
     },
@@ -18558,17 +18547,6 @@
       },
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
     },
-    "job:elevenlabs:71cf2fcc-ec19-45dd-b6c6-439f702779bb": {
-      "fields": {
-        "employment_type": "FullTime",
-        "lab": "elevenlabs",
-        "location": null,
-        "provider": "ashby",
-        "team": null,
-        "title": "Account Manager - Poland "
-      },
-      "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
-    },
     "job:elevenlabs:71fe2339-de89-41f6-afd3-e1daa05e7fa1": {
       "fields": {
         "employment_type": "FullTime",
@@ -18808,17 +18786,6 @@
         "provider": "ashby",
         "team": null,
         "title": "IT Engineer"
-      },
-      "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
-    },
-    "job:elevenlabs:9d731858-01bf-4d42-89e5-5912ae94cf55": {
-      "fields": {
-        "employment_type": "FullTime",
-        "lab": "elevenlabs",
-        "location": null,
-        "provider": "ashby",
-        "team": null,
-        "title": "Revenue Accountant"
       },
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
     },
@@ -25389,6 +25356,17 @@
       },
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/openai"
     },
+    "job:openai:9d54a8e7-295c-4827-b1f4-aaeb5abb5476": {
+      "fields": {
+        "employment_type": "FullTime",
+        "lab": "openai",
+        "location": null,
+        "provider": "ashby",
+        "team": null,
+        "title": "Creative Director, Digital Platforms"
+      },
+      "source_url": "https://api.ashbyhq.com/posting-api/job-board/openai"
+    },
     "job:openai:9ddb1bd1-3ee0-4350-88f7-3710057b8c93": {
       "fields": {
         "employment_type": "FullTime",
@@ -30944,17 +30922,6 @@
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/togetherai/jobs"
     },
-    "job:together-ai:5160139007": {
-      "fields": {
-        "employment_type": null,
-        "lab": "together-ai",
-        "location": "San Francisco",
-        "provider": "greenhouse",
-        "team": null,
-        "title": "Data Center Operations Coordinator"
-      },
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/togetherai/jobs"
-    },
     "job:together-ai:5178712007": {
       "fields": {
         "employment_type": null,
@@ -31537,8 +31504,19 @@
         "title": "Partner Solutions Architect"
       },
       "source_url": "https://boards-api.greenhouse.io/v1/boards/togetherai/jobs"
+    },
+    "job:together-ai:5309022007": {
+      "fields": {
+        "employment_type": null,
+        "lab": "together-ai",
+        "location": "San Francisco",
+        "provider": "greenhouse",
+        "team": null,
+        "title": "GTM Data Analytics Engineer "
+      },
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/togetherai/jobs"
     }
   },
   "source_id": "ai-jobs-ledger",
-  "updated_at": "2026-11-29T02:42:16.133Z"
+  "updated_at": "2026-11-30T03:01:26.973Z"
 }
