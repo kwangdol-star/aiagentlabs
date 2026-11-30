@@ -1,82 +1,102 @@
-# Chronicle 다이제스트 — 2026-11-23
+# Chronicle 다이제스트 — 2026-11-30
 
-> 최근 30일(2026-10-24~) 관측. 시간해자 아카이브의 축적물 요약.
+> 최근 30일(2026-10-31~) 관측. 시간해자 아카이브의 축적물 요약.
 
 ## 한눈에
-- 소스 **12개** · 추적 엔티티 **127,993** · 원장 총 이벤트 **247,765** · 체인 총 길이 **247,765**
-- 이번 기간: 소멸 **1777** · 수정 **39984** · 신규 **34,043**
+- 소스 **12개** · 추적 엔티티 **128,763** · 원장 총 이벤트 **250,078** · 체인 총 길이 **250,078**
+- 이번 기간: 소멸 **1683** · 수정 **39214** · 신규 **33,804**
 - **3중 공증**: 해시체인 12/12 소스 봉인 · git 히스토리 · TSA 외부앵커 **12/12** 머리 고정
 
 ## 사라진 것 — 소멸 (지금 찍은 자만 소유)
-- `mcp-census` **server:ai.cybernative/image-upscaler-8mp** — 0.1.13 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/apprise-rmcp** — 0.1.3 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/arcane-rmcp** — 0.4.2 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/cortex-rmcp** — 3.9.1 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/gotify-rmcp** — 0.1.3 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/synapse-rmcp** — 0.5.4 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/tailscale-rmcp** — 0.1.3 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/unifi-rmcp** — 0.2.4 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/unraid-rmcp** — 0.2.3 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/yarr-mcp** — 1.1.1 _(2026-11-23)_
-- `mcp-census` **server:ai.dinglebear/ytdl-rmcp** — 1.0.2 _(2026-11-23)_
-- `mcp-census` **server:ai.draconic/market-intelligence** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.re-agents/mcp** — 0.1.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/caliper** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/compass** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/ledger** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/napkin** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/prism** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/workbench** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:ai.zerowidth/zerowidth** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:app.apunt/aranes** — 1.0.0 _(2026-11-23)_
-- `mcp-census` **server:com.639cloud/shell** — 0.3.0 _(2026-11-23)_
-- `mcp-census` **server:com.ascent-partners/opencode-workbench** — 5.0.1 _(2026-11-23)_
-- `mcp-census` **server:com.autocarena/auctions** — 1.1.0 _(2026-11-23)_
-- `mcp-census` **server:com.dtmframe/dtmframe** — 0.1.2 _(2026-11-23)_
-- …외 1752건 더 (원장 changes.jsonl에 전량 보존)
+- `ai-jobs-ledger` **job:databricks:8717004002** — International Accounts Payable Manager  _(2026-11-29)_
+- `ai-vendor-ledger` **model:inclusionai/ling-3.2-flash:free** — inclusionAI: Ling 3.2 Flash (free) _(2026-11-29)_
+- `ai-vendor-ledger` **model:mistralai/mistral-medium-3** — Mistral: Mistral Medium 3 _(2026-11-29)_
+- `ai-vendor-ledger` **model:mistralai/mistral-medium-3.1** — Mistral: Mistral Medium 3.1 _(2026-11-29)_
+- `ai-vendor-ledger` **model:moonshotai/kimi-k2-thinking** — MoonshotAI: Kimi K2 Thinking _(2026-11-29)_
+- `ai-vendor-ledger` **model:qwen/qwen3-235b-a22b-thinking-2507** — Qwen: Qwen3 235B A22B Thinking 2507 _(2026-11-29)_
+- `ai-vendor-ledger` **model:unbiased/pareto-26.10** — Pareto 26.10 _(2026-11-29)_
+- `ai-vendor-ledger` **model:unbiased/pareto-26.10-preview** — Pareto 26.10 Preview _(2026-11-29)_
+- `ai-vendor-ledger` **model:unbiased/pareto-26.9** — Pareto 26.9 _(2026-11-29)_
+- `ai-vendor-ledger` **model:xiaomi/mimo-v2.5** — Xiaomi: MiMo-V2.5 _(2026-11-29)_
+- `ai-vendor-ledger` **model:xiaomi/mimo-v2.5-pro** — Xiaomi: MiMo-V2.5-Pro _(2026-11-29)_
+- `ai-jobs-ledger` **job:cohere:2dc422bb-6759-4867-afb6-dc074af9ae58** — Senior Accountant _(2026-11-28)_
+- `ai-jobs-ledger` **job:cohere:74373c60-3ce9-48fd-ae8d-5235fa24c682** — Talent Coordinator _(2026-11-28)_
+- `ai-jobs-ledger` **job:cohere:a3a69960-3c85-4b11-b9b7-d4056d406c2e** — Business Operations Lead _(2026-11-28)_
+- `ai-jobs-ledger` **job:databricks:7934782002** — Senior Software Engineer - Ingestion _(2026-11-28)_
+- `ai-jobs-ledger` **job:databricks:8593107002** — Staff Software Engineer - Multi Cloud Efficiency _(2026-11-28)_
+- `ai-jobs-ledger` **job:databricks:8602402002** — Senior Software Engineer - Multi Cloud Efficiency _(2026-11-28)_
+- `ai-jobs-ledger` **job:databricks:8604591002** — Senior Payroll Accountant _(2026-11-28)_
+- `ai-jobs-ledger` **job:databricks:8923866002** — Sr. Product Designer  _(2026-11-28)_
+- `ai-jobs-ledger` **job:elevenlabs:084978b8-b63d-4c61-8a15-362da4348ef4** — B2B Marketing - Nordics _(2026-11-28)_
+- `ai-jobs-ledger` **job:elevenlabs:27e92957-374f-409a-b787-166b10e0f042** — Hyperscaler & Systems Integrator Partner Manager (North America) _(2026-11-28)_
+- `ai-jobs-ledger` **job:elevenlabs:aac94946-449f-4822-8299-2c0c19cf6a7d** — Sales Development - ANZ _(2026-11-28)_
+- `ai-jobs-ledger` **job:elevenlabs:e5cca48b-1f34-48fe-9ebf-3c6ff526f9ba** — Commercial Counsel - India _(2026-11-28)_
+- `ai-jobs-ledger` **job:openai:3b85fc17-403b-4ca0-81e3-21c2aec9c052** — Account Director, Startups | New Business - UK&I _(2026-11-28)_
+- `deal-audit-ledger` **deal:11140:20261021:충무로5가:36-2:충무로엘크루메크로시티2차:22.75:18:22000** — {"LAWD_CD":"11140","_chronicle_window_date":"2026-10-21","aptDong":"","aptNm":"충무로엘크루메크로시티2차","aptSeq":"11140-1261","bonbun":"0036","bubun":… _(2026-11-27)_
+- …외 1658건 더 (원장 changes.jsonl에 전량 보존)
 
 ## 바뀐 것 — 조용한 수정
-- `mcp-census` **server:ai.a1lane/a1lane** · version: 1.9.0 → 1.10.0 _(2026-11-23)_
-- `mcp-census` **server:ai.achromat/mcp-server** · version: 0.1.5 → 0.1.7 _(2026-11-23)_
-- `mcp-census` **server:ai.agent-bev/bev-door** · version: 0.2.8 → 0.2.9 _(2026-11-23)_
-- `mcp-census` **server:ai.agentgates/mcp** · status: active → deprecated _(2026-11-23)_
-- `mcp-census` **server:ai.agilex.service/docs** · version: 1.8.0 → 1.9.2 _(2026-11-23)_
-- `mcp-census` **server:ai.aistlabs/aistlabs** · version: 1.64.0 → 1.75.0 _(2026-11-23)_
-- `mcp-census` **server:ai.ankimcp/anki-mcp-server-addon** · version: 0.41.1 → 0.41.2 _(2026-11-23)_
-- `mcp-census` **server:ai.anyforge/anyforge** · version: 3.18.0 → 3.24.0 _(2026-11-23)_
-- `mcp-census` **server:ai.anywhereintelligence/switchboard** · version: 1.1.104 → 1.1.107 _(2026-11-23)_
-- `mcp-census` **server:ai.aquex/stage1** · version: 0.7.0 → 0.8.0 _(2026-11-23)_
-- `mcp-census` **server:ai.arcangel/trademark-search** · description_sha256: 3f0b456b0062d88a4686eea73a40e91e91159b56152f3268de33c75f9d01c77d → ca433b0426571f3b411015a911ec8c4d1879eb81fd94591fea92b91d1afddf09 _(2026-11-23)_
-- `mcp-census` **server:ai.arcangel/trademark-search** · version: 0.3.0 → 0.4.0 _(2026-11-23)_
-- `mcp-census` **server:ai.autonomad/travel** · version: 1.6.6 → 1.6.7 _(2026-11-23)_
-- `mcp-census` **server:ai.bassethound/bassethound** · version: 0.9.3 → 0.11.0 _(2026-11-23)_
-- `mcp-census` **server:ai.bittuitive.api/bittuitive** · description_sha256: bd0f72d13afa480d50495008f4295199f93ad4691f15ecfcf3a3b3fe5f7458e2 → 5087082f45ec03cf1f79b2b864f94fbda3a3f05f3af9cbcb0e203dd7b32f02ff _(2026-11-23)_
-- `mcp-census` **server:ai.bittuitive.api/bittuitive** · version: 1.2.0 → 1.3.2 _(2026-11-23)_
-- `mcp-census` **server:ai.bloopo/bloopo** · description_sha256: 3dcba497fc89c2eeb10878899612fe870e38c22653ba15537f137e882c33e375 → 5508fadd84df6a286b05a85ef8811ad46084a8f005c0a7fb267971d2f39cd0d1 _(2026-11-23)_
-- `mcp-census` **server:ai.bloopo/bloopo** · version: 0.1.1 → 0.1.2 _(2026-11-23)_
-- `mcp-census` **server:ai.bluenexus/universal-mcp** · version: 2.0.0 → 2.1.0 _(2026-11-23)_
-- `mcp-census` **server:ai.bolthub/mcp** · status: active → deprecated _(2026-11-23)_
-- `mcp-census` **server:ai.bowmark/bowmark** · version: 8.224.0 → 8.235.0 _(2026-11-23)_
-- `mcp-census` **server:ai.brainmemory/brain** · version: 0.5.1 → 0.6.2 _(2026-11-23)_
-- `mcp-census` **server:ai.buildwithorbit/orbit** · repository_url: ∅ → https://github.com/postmanlabs/orbit-mcp-server _(2026-11-23)_
-- `mcp-census` **server:ai.buildwithorbit/orbit** · version: 1.0.0 → 1.1.7 _(2026-11-23)_
-- `mcp-census` **server:ai.buzzsearch/mcp** · version: 1.1.6 → 1.1.7 _(2026-11-23)_
-- …외 39959건 더 (원장 changes.jsonl에 전량 보존)
+- `consent-census` **probe:daum.net:llms-txt** · body_bytes: 652091 → 660314 _(2026-11-30)_
+- `consent-census` **probe:daum.net:llms-txt** · body_sha256: 3ca1c68d1db57ee287bbeb5d02035b9e9b7aa54d4ed26983c14102ff3d465840 → 711b66f8b877b4521a9090ebd10068c2eab514c93558741a637919d371984457 _(2026-11-30)_
+- `consent-census` **probe:substack.com:llms-txt** · body: ∅ → # Substack
+
+> Substack is a media platform where writers, podcasters, video crea… _(2026-11-30)_
+- `consent-census` **probe:substack.com:llms-txt** · body_bytes: ∅ → 18944 _(2026-11-30)_
+- `consent-census` **probe:substack.com:llms-txt** · body_sha256: ∅ → d302c2e5695f2734caf89509935094a2210d93d90adf9033e0c49c523ebc0db1 _(2026-11-30)_
+- `consent-census` **probe:substack.com:llms-txt** · content_type: ∅ → text/plain; charset=utf-8 _(2026-11-30)_
+- `consent-census` **probe:substack.com:llms-txt** · status: 403 → 200 _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · body: ∅ → User-agent: BLEXBot
+Disallow: /
+
+User-agent: Twitterbot
+Disallow:
+
+
+
+User-agent:… _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · body_bytes: ∅ → 585 _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · body_sha256: ∅ → e468186aecca926921a597e3b593f101d82741e04874f7f723007d47adb3b1e8 _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:Amazonbot: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:Applebot-Extended: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:Bytespider: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:CCBot: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:ChatGPT-User: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:ClaudeBot: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:GPTBot: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:Google-Extended: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:OAI-SearchBot: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:PerplexityBot: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:anthropic-ai: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · bot:meta-externalagent: ∅ → absent _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · content_type: ∅ → text/plain; charset=utf-8 _(2026-11-30)_
+- `consent-census` **probe:substack.com:robots-txt** · status: 403 → 200 _(2026-11-30)_
+- `consent-census` **probe:yna.co.kr:robots-txt** · body: User-agent: *
+Allow:/
+
+Disallow: /*?*cp=
+Disallow: /view/AEN*
+Disallow: /vi… → User-agent: *
+Allow:/
+
+Disallow: /*?*cp=
+Disallow: /view/AEN*
+Disallow: /vi… _(2026-11-30)_
+- …외 39189건 더 (원장 changes.jsonl에 전량 보존)
 
 ## 소스별 현황
 | 소스 | 엔티티 | 체인 | 최신 | 앵커 | 신규 | 소멸 | 수정 |
 | --- | ---: | ---: | --- | :---: | ---: | ---: | ---: |
 | agent-commerce-census | 96 | 96 | 2026-07-13 | ⚓ | 0 | 0 | 0 |
-| ai-jobs-ledger | 2,869 | 12,392 | 2026-11-22 | ⚓ | 1,002 | 1031 | 223 |
-| ai-vendor-ledger | 476 | 2,179 | 2026-11-22 | ⚓ | 66 | 61 | 343 |
+| ai-jobs-ledger | 2,867 | 12,721 | 2026-11-29 | ⚓ | 900 | 953 | 218 |
+| ai-vendor-ledger | 476 | 2,270 | 2026-11-29 | ⚓ | 71 | 62 | 352 |
 | bunyang-capsule | 2,011 | 2,012 | 2026-11-22 | ⚓ | 272 | 0 | 0 |
-| commitments-watch | 9 | 143 | 2026-11-17 | ⚓ | 0 | 0 | 34 |
+| commitments-watch | 10 | 148 | 2026-11-24 | ⚓ | 1 | 0 | 30 |
 | compute-price-index | 227 | 227 | 2026-07-10 | ⚓ | 0 | 0 | 0 |
-| consent-census | 67 | 1,109 | 2026-11-23 | ⚓ | 0 | 0 | 337 |
+| consent-census | 67 | 1,314 | 2026-11-30 | ⚓ | 0 | 0 | 478 |
 | datago-watch | 1 | 1 | 2026-07-11 | ⚓ | 0 | 0 | 0 |
-| deal-audit-ledger | 51,959 | 103,277 | 2026-11-22 | ⚓ | 4,085 | 171 | 8829 |
+| deal-audit-ledger | 52,730 | 104,960 | 2026-11-27 | ⚓ | 3,942 | 154 | 7918 |
 | forecast-graders | 6 | 76 | 2026-11-19 | ⚓ | 0 | 0 | 7 |
 | llm-korea-capsule | 44 | 44 | 2026-07-13 | ⚓ | 0 | 0 | 0 |
 | mcp-census | 70,228 | 126,209 | 2026-11-23 | ⚓ | 28,618 | 514 | 30211 |
 
-_생성 2026-11-23T01:55:52.237Z · 무결성 검증은 `npm run verify`, 재현은 각 소스 snapshots/ 원본._
+_생성 2026-11-30T02:53:23.218Z · 무결성 검증은 `npm run verify`, 재현은 각 소스 snapshots/ 원본._
