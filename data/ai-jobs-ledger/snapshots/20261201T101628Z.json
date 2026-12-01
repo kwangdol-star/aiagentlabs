@@ -1,0 +1,41 @@
+{
+  "observed_at": "2026-12-01T10:16:28.673Z",
+  "raw": {
+    "anthropic": {
+      "board": "anthropic",
+      "count": 630,
+      "provider": "greenhouse"
+    },
+    "cohere": {
+      "board": "cohere",
+      "count": 118,
+      "provider": "ashby"
+    },
+    "databricks": {
+      "board": "databricks",
+      "count": 880,
+      "provider": "greenhouse"
+    },
+    "elevenlabs": {
+      "board": "elevenlabs",
+      "count": 106,
+      "provider": "ashby"
+    },
+    "openai": {
+      "board": "openai",
+      "count": 862,
+      "provider": "ashby"
+    },
+    "scale-ai": {
+      "board": "scaleai",
+      "count": 157,
+      "provider": "greenhouse"
+    },
+    "together-ai": {
+      "board": "togetherai",
+      "count": 81,
+      "provider": "greenhouse"
+    }
+  },
+  "source_id": "ai-jobs-ledger"
+}
