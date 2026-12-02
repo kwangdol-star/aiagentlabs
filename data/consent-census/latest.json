@@ -153,9 +153,9 @@
     },
     "probe:chosun.com:robots-txt": {
       "fields": {
-        "body": "User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /english/nsearch\nDisallow: /*outputType=native\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml",
-        "body_bytes": 535,
-        "body_sha256": "42de90c958fb5e3653a1c4950dda8719d73cf32c0678539492d24c63bdb58733",
+        "body": "User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /english/nsearch\nDisallow: /*outputType=native\nDisallow: /*outputType=amp\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml",
+        "body_bytes": 562,
+        "body_sha256": "a66d4adf97bfb3d90b8269696517e09bb72352a7e87fea946ef58997bc7b5e56",
         "bot:Amazonbot": "absent",
         "bot:Applebot-Extended": "absent",
         "bot:Bytespider": "absent",
@@ -203,8 +203,8 @@
     },
     "probe:daum.net:llms-txt": {
       "fields": {
-        "body_bytes": 644897,
-        "body_sha256": "70d987e2ad8a0763d1a900fd8559d2e8af4e6a704a5b59d176c4f664d86e935e",
+        "body_bytes": 642886,
+        "body_sha256": "ec9ee91581c69f4cda04131e8bb7570540c9631310c73eb67bb63b87a7148b8f",
         "content_type": "text/html",
         "status": 200
       },
@@ -936,5 +936,5 @@
     }
   },
   "source_id": "consent-census",
-  "updated_at": "2026-12-01T09:36:28.912Z"
+  "updated_at": "2026-12-02T16:23:19.784Z"
 }
