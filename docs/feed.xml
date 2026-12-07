@@ -3,9 +3,57 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-07T02:04:24.852Z</updated>
+  <updated>2026-12-07T02:57:21.575Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:133c646d9992e5c2b570a475c1b83a9d9b8c2dddbf45487cbfd1622833907634</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [변경] job:databricks:8927839002 · title</title>
+    <updated>2026-12-07T02:57:21.575Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:&quot;Sr. Solutions Architect, CustomerLake&quot;,&quot;before&quot;:&quot;Sr. Solutions Architect&quot;,&quot;chain_hash&quot;:&quot;133c646d9992e5c2b570a475c1b83a9d9b8c2dddbf45487cbfd1622833907634&quot;,&quot;content_hash&quot;:&quot;cd1a573cb05d1a407c4019b3364c8a413dfac99fbbd526a123ebdc39b6a0121c&quot;,&quot;entity_id&quot;:&quot;job:databricks:8927839002&quot;,&quot;field&quot;:&quot;title&quot;,&quot;observed_at&quot;:&quot;2026-12-07T02:57:21.575Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:b9845047d80f0dbe36e89f37c57ca5e34384170e5e6b2eba4df4b0b0466a88ea</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:databricks:8967979002</title>
+    <updated>2026-12-07T02:57:21.575Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;United States&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Specialist Solutions Architect - Data Engineering (Digital Native Business)&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b9845047d80f0dbe36e89f37c57ca5e34384170e5e6b2eba4df4b0b0466a88ea&quot;,&quot;content_hash&quot;:&quot;cf159dadd1de38dbbfdd559bb66a14dab46322d8d954f1075f32de1da5181bf8&quot;,&quot;entity_id&quot;:&quot;job:databricks:8967979002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-07T02:57:21.575Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:a9a0bb8773cbba70a5dee857e4df0167d329f75cd8b557348e5c0337f66652b6</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:anthropic:5412944008</title>
+    <updated>2026-12-07T02:57:21.575Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;anthropic&quot;,&quot;location&quot;:&quot;San Francisco, CA&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Research Manager, Biological Safety&quot;},&quot;chain_hash&quot;:&quot;a9a0bb8773cbba70a5dee857e4df0167d329f75cd8b557348e5c0337f66652b6&quot;,&quot;content_hash&quot;:&quot;1a34293807e95aaa2c1507618b166445f6b04478312681cbdcedeb3a96e2c823&quot;,&quot;entity_id&quot;:&quot;job:anthropic:5412944008&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-07T02:57:21.575Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/anthropic/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:61590d5638481a8ecd3e4d9e9bc8e27cd897369158dcf69fb353b1ee3def4ac6</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:cohere:4e3694ee-d051-497f-bb3b-8cff3d7f578f</title>
+    <updated>2026-12-07T02:57:21.575Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://api.ashbyhq.com/posting-api/job-board/cohere"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;cohere&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Legal Counsel, Corporate Governance &amp; Regulatory&quot;},&quot;chain_hash&quot;:&quot;61590d5638481a8ecd3e4d9e9bc8e27cd897369158dcf69fb353b1ee3def4ac6&quot;,&quot;content_hash&quot;:&quot;0cf13acd066fddfddfed6e3fc2da8a073ec6360ed61fdbff24a5d467183202d6&quot;,&quot;entity_id&quot;:&quot;job:cohere:4e3694ee-d051-497f-bb3b-8cff3d7f578f&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-07T02:57:21.575Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/cohere&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:6758130d1bfea11b1de4e6086612597b93ae3ff67767a2bf161afc163b8cfae0</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8717004002</title>
+    <updated>2026-12-07T02:57:21.575Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Bengaluru, India&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;International Accounts Payable Manager &quot;},&quot;chain_hash&quot;:&quot;6758130d1bfea11b1de4e6086612597b93ae3ff67767a2bf161afc163b8cfae0&quot;,&quot;content_hash&quot;:&quot;eac6829de7852a294b1d2c5f0c1245b6bed4a9fef9d02736f301a70cdc0b160a&quot;,&quot;entity_id&quot;:&quot;job:databricks:8717004002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-07T02:57:21.575Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:a4cc13493f830dc1c875a9d32e57ec02e8ef9b7f16fc88368da4350e648b9ced</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:openai:c2016d32-1994-471d-8900-1b49259c647c</title>
+    <updated>2026-12-07T02:57:21.575Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;AI Deployment Manager&quot;},&quot;chain_hash&quot;:&quot;a4cc13493f830dc1c875a9d32e57ec02e8ef9b7f16fc88368da4350e648b9ced&quot;,&quot;content_hash&quot;:&quot;b8ecb9c407b61daacc09153bfcecbe982279447f28fc598ec634423c5b3706d6&quot;,&quot;entity_id&quot;:&quot;job:openai:c2016d32-1994-471d-8900-1b49259c647c&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-07T02:57:21.575Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:5450541127e6ecdecb2196d6960f26c30edcd9b78a96538cc0ff23681645024b</id>
     <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
@@ -397,54 +445,6 @@
     <category term="ai-vendor-ledger"/>
     <link href="https://openrouter.ai/api/v1/models"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Z.ai: GLM 5.2 (batch)&quot;,&quot;price_completion&quot;:&quot;0.000000989&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000322&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;80338226f5419536035136cc300b07ed8e19c2c2b648f1705cca845d1ff0884e&quot;,&quot;content_hash&quot;:&quot;f10e08c4c44778561312e5ff8623f298b6e5cfcd31bb131c29fa930f519fd34d&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.2:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:652aec5f387bdbc061af3e0c9c030b3cae8dddac5d996b924f921cde8947bea1</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:elevenlabs:f0d1e869-4874-45af-9bc3-81479d88565b</title>
-    <updated>2026-12-05T03:10:59.100Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/elevenlabs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;elevenlabs&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Account Executive  - Southeast Asia &quot;},&quot;chain_hash&quot;:&quot;652aec5f387bdbc061af3e0c9c030b3cae8dddac5d996b924f921cde8947bea1&quot;,&quot;content_hash&quot;:&quot;bdcc9552b974e4b7473b780f21054554fa771cabcac15124b1ff6bdc4d0744a3&quot;,&quot;entity_id&quot;:&quot;job:elevenlabs:f0d1e869-4874-45af-9bc3-81479d88565b&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-05T03:10:59.100Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/elevenlabs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:b262efe7b283beda4e397953c679e3aa307a6ff2c78fbb91ff81c8e846992f11</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:openai:320f6132-7a72-425e-8045-4fd59f99f31c</title>
-    <updated>2026-12-05T03:10:59.100Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Partnerships Lead, Southern Europe&quot;},&quot;chain_hash&quot;:&quot;b262efe7b283beda4e397953c679e3aa307a6ff2c78fbb91ff81c8e846992f11&quot;,&quot;content_hash&quot;:&quot;8b6e8a876a6d9601997bb3c1f098c6a79263e8cb919be69bf8b2a9f76dee822f&quot;,&quot;entity_id&quot;:&quot;job:openai:320f6132-7a72-425e-8045-4fd59f99f31c&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-05T03:10:59.100Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:7ba1c10638a23e52c4bf55f625465601a93ec08e75caaacbf8480c5d28345d46</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:openai:34d31401-4bf5-4c2b-9759-4e6dc51c9fd8</title>
-    <updated>2026-12-05T03:10:59.100Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Partner Programs: Services Lead&quot;},&quot;chain_hash&quot;:&quot;7ba1c10638a23e52c4bf55f625465601a93ec08e75caaacbf8480c5d28345d46&quot;,&quot;content_hash&quot;:&quot;6ef052c5d1692afe0ff0b24d4e645f8f6aa8a5a235ce9b9ac522956b110b9316&quot;,&quot;entity_id&quot;:&quot;job:openai:34d31401-4bf5-4c2b-9759-4e6dc51c9fd8&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-05T03:10:59.100Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:3bb413b2c3b864e86a2efd25c3830e773193246e87f1769612dc56e6a1cfd391</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:openai:62032f94-87e8-45b8-968c-db9b8893e907</title>
-    <updated>2026-12-05T03:10:59.100Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Integrated Marketing Manager&quot;},&quot;chain_hash&quot;:&quot;3bb413b2c3b864e86a2efd25c3830e773193246e87f1769612dc56e6a1cfd391&quot;,&quot;content_hash&quot;:&quot;1452f6f10c0e0f2915c099f8093444b92e2716a2ebd9363c7e1a21cb78d389c1&quot;,&quot;entity_id&quot;:&quot;job:openai:62032f94-87e8-45b8-968c-db9b8893e907&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-05T03:10:59.100Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:ccd705fb0466740b1d59f79590ff6b4ceef6ca2b05b1c2939eea6d03ea96a3c4</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:openai:6e9ac42a-c42a-46e0-98fe-ba00c9cb5455</title>
-    <updated>2026-12-05T03:10:59.100Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;B2B Partnerships Lead, Partner Growth&quot;},&quot;chain_hash&quot;:&quot;ccd705fb0466740b1d59f79590ff6b4ceef6ca2b05b1c2939eea6d03ea96a3c4&quot;,&quot;content_hash&quot;:&quot;cf35675e9fbe326169eb4a923c4ea3aad4bbbcf8d61d814cbb5f9c4eae401913&quot;,&quot;entity_id&quot;:&quot;job:openai:6e9ac42a-c42a-46e0-98fe-ba00c9cb5455&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-05T03:10:59.100Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:3a0242d6ab78adc14a08090e30162a8b07066459fd3d4bafcc91ddfa9d98a56b</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:openai:83ac3381-99c0-46a0-897c-abcd8699b466</title>
-    <updated>2026-12-05T03:10:59.100Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;VC Partnerships Manager&quot;},&quot;chain_hash&quot;:&quot;3a0242d6ab78adc14a08090e30162a8b07066459fd3d4bafcc91ddfa9d98a56b&quot;,&quot;content_hash&quot;:&quot;89c0293f0fecb409edbcdcddf56693ebda70717bbb611fd23e88b0b364acbf92&quot;,&quot;entity_id&quot;:&quot;job:openai:83ac3381-99c0-46a0-897c-abcd8699b466&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-05T03:10:59.100Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:13bb4c722cc3d95089c23e9e8d9301f01c110c96d02e83c3eca392498809ab0b</id>
