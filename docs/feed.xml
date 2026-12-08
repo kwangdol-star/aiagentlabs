@@ -3,9 +3,49 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-08T06:38:53.297Z</updated>
+  <updated>2026-12-08T06:57:16.210Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:0c56bfceffff7be244b32d61561a61c6d5e74b19f09b37a64d4aed9696199142</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-08T06:57:16.210Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:646829,&quot;before&quot;:649219,&quot;chain_hash&quot;:&quot;0c56bfceffff7be244b32d61561a61c6d5e74b19f09b37a64d4aed9696199142&quot;,&quot;content_hash&quot;:&quot;789279ef4079bd2496d257834d1dcd2f0099235eac10bbc063628f9ba42b652a&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-08T06:57:16.210Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:7ebf3207984bc86b50b47b1b6c307285e67d6fad30282bd51e579230e6175ee3</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-08T06:57:16.210Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;b8085d7ea6e0105874e62f05e0d35397750fd0b80fd31951e57dc8cafa777838&quot;,&quot;before&quot;:&quot;d7de8f8e847ce98f0ba25b1065a831904c259a04b74f80744e81bc7077e2b327&quot;,&quot;chain_hash&quot;:&quot;7ebf3207984bc86b50b47b1b6c307285e67d6fad30282bd51e579230e6175ee3&quot;,&quot;content_hash&quot;:&quot;ffbdf75ef27e4489eedd6797559e4bc222c756148c6c0b0eae37d617578c25a7&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-08T06:57:16.210Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:96993d8523d895cbc42da75b1ce59aa8cd31dc0f726f45b4d68a97754895a589</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:wired.com:robots-txt · body</title>
+    <updated>2026-12-08T06:57:16.210Z</updated>
+    <category term="consent-census"/>
+    <link href="https://wired.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;Sitemap: https://www.wired.com/sitemap.xml\nSitemap: https://www.wired.com/tagpages-sitemap.xml\nSitemap: https://www.wired.com/contributors-sitemap.xml\nSitemap: https://www.wired.com/bundles-sitemap.xml\nSitemap: https://www.wired.com/branded-sitemap.xml\nSitemap: https://www.wired.com/feed/google-latest-news/sitemap-google-news\nSitemap: https://www.wired.com/feed/rss\n\nUser-agent: *\nDisallow: /*?\nAllow: /*?page\nAllow: /*.xml?\nAllow: /*.js\nAllow: /*.css\nAllow: /*.ico\nAllow: /verso/static\nAllow: /*.svg\nAllow: /*.png\nAllow: /*.jpg\nAllow: /*.jpeg\nAllow: /*rss?\nAllow: /*?id=\nDisallow: /auth/\nDisallow: /account/\nDisallow: /user/\nDisallow: /user-context\nDisallow: /preview/\nDisallow: /search\nDisallow: /product/\nDisallow: /cdn-cgi/\nDisallow: /services.min.js\nDisallow: /com.condenast/yv8\nDisallow: /reject-all\nDisallow: */c_limit/\nDisallow: /uk\n\n###\nAllow: /v2/offers/wira\nAllow: /*?*utm_medium=social\nAllow: /*?*utm_medium=syndication\nAllow: /*?ref=\nAllow: /story/madison-square-garden-jim-dolan-surveillance-machine/?src\nDisallow: */testing-products-\nDisallow: /uk/\n###\n\nUser-agent: AmazonAdBot\nUser-agent: FacebookExternalHit\nUser-agent: Google-InspectionTool\nUser-agent: LinkedInBot\nUser-agent: Pinterestbot\nUser-agent: redditbot\nUser-agent: Snap URL Preview Service\nUser-agent: Storebot-Google\nUser-agent: TikTokSpider\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: archive.org_bot\nUser-agent: Bravebot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: factset_spyderbot\nUser-agent: FirecrawlAgent\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: heritrix\nUser-agent: ia_archiver\nUser-agent: ia_archiver-web.archive.org\nUser-agent: LinkupBot\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-User\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: Scrapy\nUser-agent: Shap-User\nUser-agent: ShapBot\nUser-agent: Timpibot\nUser-agent: Yisouspider\nUser-agent: YouBot\nUser-agent: Webzio\nUser-agent: Webzio-Extended\nDisallow: /&quot;,&quot;before&quot;:&quot;Sitemap: https://www.wired.com/sitemap.xml\nSitemap: https://www.wired.com/tagpages-sitemap.xml\nSitemap: https://www.wired.com/contributors-sitemap.xml\nSitemap: https://www.wired.com/bundles-sitemap.xml\nSitemap: https://www.wired.com/branded-sitemap.xml\nSitemap: https://www.wired.com/feed/google-latest-news/sitemap-google-news\nSitemap: https://www.wired.com/feed/rss\n\nUser-agent: *\nDisallow: /*?\nAllow: /*?page\nAllow: /*.xml?\nAllow: /*.js\nAllow: /*.css\nAllow: /*.ico\nAllow: /verso/static\nAllow: /*.svg\nAllow: /*.png\nAllow: /*.jpg\nAllow: /*.jpeg\nAllow: /*rss?\nAllow: /*?id=\nDisallow: /auth/\nDisallow: /account/\nDisallow: /user/\nDisallow: /user-context\nDisallow: /preview/\nDisallow: /search\nDisallow: /product/\nDisallow: /cdn-cgi/\nDisallow: /services.min.js\nDisallow: /com.condenast/yv8\nDisallow: /reject-all\nDisallow: */c_limit/\nDisallow: /uk\n\n###\nAllow: /v2/offers/wira\nAllow: /*?*utm_medium=social\nAllow: /*?*utm_medium=syndication\nAllow: /*?ref=\nAllow: /story/madison-square-garden-jim-dolan-surveillance-machine/?src\nDisallow: */testing-products-\nDisallow: /uk/\n###\n\nUser-agent: AmazonAdBot\nUser-agent: FacebookExternalHit\nUser-agent: Google-InspectionTool\nUser-agent: LinkedInBot\nUser-agent: Pinterestbot\nUser-agent: Storebot-Google\nUser-agent: TikTokSpider\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: archive.org_bot\nUser-agent: Bravebot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: factset_spyderbot\nUser-agent: FirecrawlAgent\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: heritrix\nUser-agent: ia_archiver\nUser-agent: ia_archiver-web.archive.org\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-User\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: Scrapy\nUser-agent: Shap-User\nUser-agent: ShapBot\nUser-agent: Timpibot\nUser-agent: Yisouspider\nUser-agent: YouBot\nUser-agent: Webzio\nUser-agent: Webzio-Extended\nDisallow: /&quot;,&quot;chain_hash&quot;:&quot;96993d8523d895cbc42da75b1ce59aa8cd31dc0f726f45b4d68a97754895a589&quot;,&quot;content_hash&quot;:&quot;44deb08a529f8fd5c8d7f375f6bb7caea22b65eba0238fa4f47762ef59e4c2ac&quot;,&quot;entity_id&quot;:&quot;probe:wired.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-08T06:57:16.210Z&quot;,&quot;source_url&quot;:&quot;https://wired.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:765d4a479193f5057a29fa80c7195bbc0a177a0e3389b60fbb9def40b2ae0caf</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:wired.com:robots-txt · body_bytes</title>
+    <updated>2026-12-08T06:57:16.210Z</updated>
+    <category term="consent-census"/>
+    <link href="https://wired.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:2419,&quot;before&quot;:2338,&quot;chain_hash&quot;:&quot;765d4a479193f5057a29fa80c7195bbc0a177a0e3389b60fbb9def40b2ae0caf&quot;,&quot;content_hash&quot;:&quot;73c83944efacd9523ccab38d138532a0f04b65ad08f0b39773c6274eb63f229b&quot;,&quot;entity_id&quot;:&quot;probe:wired.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-08T06:57:16.210Z&quot;,&quot;source_url&quot;:&quot;https://wired.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:dbab78df9dbe896dcb062ab559d9ce4d154131ed5eff3d92a7698aac8f041478</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:wired.com:robots-txt · body_sha256</title>
+    <updated>2026-12-08T06:57:16.210Z</updated>
+    <category term="consent-census"/>
+    <link href="https://wired.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;fa9baba0759038b58d4519b627c5bceda5faae7d3081232bac8fbe1c5a9c8b3a&quot;,&quot;before&quot;:&quot;42c1e1a6a1282cc285de37fbfbfbb88693c7aa60cbc86c8219d27050d24fc20c&quot;,&quot;chain_hash&quot;:&quot;dbab78df9dbe896dcb062ab559d9ce4d154131ed5eff3d92a7698aac8f041478&quot;,&quot;content_hash&quot;:&quot;1129f7d6b193efa0b1017e98344f7a9107c88d4786ebe5f205e8a95e74c1ab58&quot;,&quot;entity_id&quot;:&quot;probe:wired.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-08T06:57:16.210Z&quot;,&quot;source_url&quot;:&quot;https://wired.com/robots.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:commitments-watch:de1c463e3dcf6fff20d3ef4dcc5f914fec80b5710f9205802e2baf98686a97f9</id>
     <title>[기업 약속 diff — AI 사용정책·원칙·안전 프레임워크] [변경] commitment:aws:responsible-ai · text</title>
@@ -687,14 +727,6 @@
     <content type="text">{&quot;after&quot;:&quot;0a100e3618da1689670851ff1e9c6a51b64564548e28ae9df204f3b2bae0386b&quot;,&quot;before&quot;:&quot;a97451da5881032527367d7d7bcca237b4f1a47dea250f7cfd6b90245c50a274&quot;,&quot;chain_hash&quot;:&quot;5f85c9ca979ee3e1dc837d484cc8bb5982a99ea736c0fea2b442ffbf2ebffa0b&quot;,&quot;content_hash&quot;:&quot;c74169a4dfd5c933f0fb203f08889a130eace14270a9e3fdf9112608a121e8d3&quot;,&quot;entity_id&quot;:&quot;probe:theatlantic.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-03T20:45:25.461Z&quot;,&quot;source_url&quot;:&quot;https://theatlantic.com/robots.txt&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:agg:consent-census:60f660d022a9c6fb1e186d1148e6309c00b6857c0065a19c45947218723ecc4c</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:chosun.com:robots-txt · body</title>
-    <updated>2026-12-02T16:23:19.784Z</updated>
-    <category term="consent-census"/>
-    <link href="https://chosun.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /english/nsearch\nDisallow: /*outputType=native\nDisallow: /*outputType=amp\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml&quot;,&quot;before&quot;:&quot;User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /english/nsearch\nDisallow: /*outputType=native\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml&quot;,&quot;chain_hash&quot;:&quot;60f660d022a9c6fb1e186d1148e6309c00b6857c0065a19c45947218723ecc4c&quot;,&quot;content_hash&quot;:&quot;d7bb9b8da4a8919120e6ccab1ca41ab9a156504e96ea2fc31847a95a38b2e865&quot;,&quot;entity_id&quot;:&quot;probe:chosun.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-02T16:23:19.784Z&quot;,&quot;source_url&quot;:&quot;https://chosun.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
     <id>urn:chronicle:agg:consent-census:48035bf4651faa14fafd3d6b84656f3df36fea4e4c611b3fa74a70e6d90af878</id>
     <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:chosun.com:robots-txt · body_bytes</title>
     <updated>2026-12-02T16:23:19.784Z</updated>
@@ -725,38 +757,6 @@
     <category term="consent-census"/>
     <link href="https://daum.net/llms.txt"/>
     <content type="text">{&quot;after&quot;:&quot;ec9ee91581c69f4cda04131e8bb7570540c9631310c73eb67bb63b87a7148b8f&quot;,&quot;before&quot;:&quot;70d987e2ad8a0763d1a900fd8559d2e8af4e6a704a5b59d176c4f664d86e935e&quot;,&quot;chain_hash&quot;:&quot;c090b7e7d9b64d29b5d289ce0fa7562c58e10e5e1fa484e9999ab0fec1216b33&quot;,&quot;content_hash&quot;:&quot;7be467356d3581fe15d7169da243a707b9ab458a0c8f8ff762443fb9bc4cb69f&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-02T16:23:19.784Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:4b7e9737b6458a22fd96e9e54bbb31a8affe237604e9035deb875db70a9c9205</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:anthropic-ai</title>
-    <updated>2026-12-01T09:36:28.912Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;4b7e9737b6458a22fd96e9e54bbb31a8affe237604e9035deb875db70a9c9205&quot;,&quot;content_hash&quot;:&quot;46d69992aaec92b8d561d9f696b430d5cb166d5664cbfa3dd04b1d3a49a627ad&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-01T09:36:28.912Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:43f4e344f2a31b22744869e79722ce79161f4d628cb00aa0a5d7e04c52eed136</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:meta-externalagent</title>
-    <updated>2026-12-01T09:36:28.912Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;43f4e344f2a31b22744869e79722ce79161f4d628cb00aa0a5d7e04c52eed136&quot;,&quot;content_hash&quot;:&quot;134f099bae83519d181853a4fa07cdcae3cedea919453123fa42b341b5ac5727&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-01T09:36:28.912Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:493a76327b52bef2636a8216c73416f89db700c328a923927990583ced3cf58d</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · content_type</title>
-    <updated>2026-12-01T09:36:28.912Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;chain_hash&quot;:&quot;493a76327b52bef2636a8216c73416f89db700c328a923927990583ced3cf58d&quot;,&quot;content_hash&quot;:&quot;6a35a8d48c2eef7c829caf4693b1664d3cbdb40018adfa9c087d934139ee3185&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-01T09:36:28.912Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:c2b3d296dc133ad405ff9efbf845446d767a5a836d7810839bb16502106e4f3b</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · status</title>
-    <updated>2026-12-01T09:36:28.912Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:403,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;c2b3d296dc133ad405ff9efbf845446d767a5a836d7810839bb16502106e4f3b&quot;,&quot;content_hash&quot;:&quot;348d64862fa4ee90624a64628a83c0150de4c456bd42a2f496e1d2fe6f898cdb&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-01T09:36:28.912Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:commitments-watch:feb6a9211ccdbfc9b57554461036a119623c4b3e89550f78f5c8903a5dc8f11c</id>
