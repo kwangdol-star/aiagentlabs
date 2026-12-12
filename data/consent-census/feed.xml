@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:consent-census</id>
   <title>Agent-Web 동의 센서스 — robots.txt·llms.txt</title>
-  <updated>2026-12-11T10:35:05.850Z</updated>
+  <updated>2026-12-12T10:46:19.884Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:consent-census:09d6064d5a5368f2add729b5ea242939e84ff2601b0b2eb0ff52857dbb59228c</id>
+    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-12T10:46:19.884Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;d96fc7469dec5efea541396b656cf97c41c92f6940a76fb196dc3e9c708eecc3&quot;,&quot;before&quot;:&quot;8d626499358567cc1c71f051e3fc24924d89ad0ff69aeaa3f74f6b78a4049ffd&quot;,&quot;chain_hash&quot;:&quot;09d6064d5a5368f2add729b5ea242939e84ff2601b0b2eb0ff52857dbb59228c&quot;,&quot;content_hash&quot;:&quot;0d0079e6db03f875422ae8ec15d1e76cafea3b8efb3d55d95ddb84f1a77778c0&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-12T10:46:19.884Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:6856d1a0b751c2eb2f9574ea18f38cd852cd245eaabaf953029cad8758dd3784</id>
+    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-12T10:46:19.884Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:653498,&quot;before&quot;:649327,&quot;chain_hash&quot;:&quot;6856d1a0b751c2eb2f9574ea18f38cd852cd245eaabaf953029cad8758dd3784&quot;,&quot;content_hash&quot;:&quot;ee25b83b248cacd7742a2f303d95b079d69927cb66d41432d3d6c2e0077e59c0&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-12T10:46:19.884Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:consent-census:6ec908aa45ea71eed5bacafa043d562c0643be5afc3bb3e541df7304bc8630d3</id>
     <title>[변경] probe:vox.com:robots-txt · body_sha256</title>
@@ -339,19 +353,5 @@
     <updated>2026-12-10T09:04:23.859Z</updated>
     <link href="https://substack.com/robots.txt"/>
     <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b7de0c7a0b16a470a35e817989a1bc83bd4aedcd6f18ec720536c300edc72217&quot;,&quot;content_hash&quot;:&quot;c71b5ad3460557ad03bc47cd7bd7f10fd616c8e8aac91ab720de30ad2110cce7&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-10T09:04:23.859Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:5e1932175f59aaf4e4391d01f215d21e03097eea7a7dc40cc960cd4933fcb3d2</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:anthropic-ai</title>
-    <updated>2026-12-10T09:04:23.859Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;5e1932175f59aaf4e4391d01f215d21e03097eea7a7dc40cc960cd4933fcb3d2&quot;,&quot;content_hash&quot;:&quot;8d5fed22c22f4da337d84080b56b25e0b45141306d594f0f97d5e4faf3143c86&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-10T09:04:23.859Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:de84a09578464b8c91ce08b21e449b9ea87156f155c9b7bb0f4be64e0ab2ddea</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:PerplexityBot</title>
-    <updated>2026-12-10T09:04:23.859Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;de84a09578464b8c91ce08b21e449b9ea87156f155c9b7bb0f4be64e0ab2ddea&quot;,&quot;content_hash&quot;:&quot;f022d425f9049f9bbfb70a3878886894d2979421b7d6660090f7a775df3cd7bf&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-10T09:04:23.859Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
   </entry>
 </feed>
