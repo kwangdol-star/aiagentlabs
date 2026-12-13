@@ -2,356 +2,356 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:ai-vendor-ledger</id>
   <title>AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)</title>
-  <updated>2026-12-06T01:37:57.671Z</updated>
+  <updated>2026-12-13T08:30:14.174Z</updated>
   <author><name>chronicle</name></author>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:80338226f5419536035136cc300b07ed8e19c2c2b648f1705cca845d1ff0884e</id>
-    <title>[삭제] model:z-ai/glm-5.2:batch</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:f6d5f0164fd92178cd516de516fc662acedd5d9fa9021668e3c0a78019f3594d</id>
+    <title>[삭제] model:tencent/hy4-preview</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Z.ai: GLM 5.2 (batch)&quot;,&quot;price_completion&quot;:&quot;0.000000989&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000322&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;80338226f5419536035136cc300b07ed8e19c2c2b648f1705cca845d1ff0884e&quot;,&quot;content_hash&quot;:&quot;f10e08c4c44778561312e5ff8623f298b6e5cfcd31bb131c29fa930f519fd34d&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.2:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Tencent: Hy4 preview&quot;,&quot;price_completion&quot;:&quot;0.000002501&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000834&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;f6d5f0164fd92178cd516de516fc662acedd5d9fa9021668e3c0a78019f3594d&quot;,&quot;content_hash&quot;:&quot;30e94e82308677664ffbc8c374c4a57bf01bd5d9b94c38c0009edad510d78d58&quot;,&quot;entity_id&quot;:&quot;model:tencent/hy4-preview&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:93e19b6bfa47664b2c4aea716637f3e2e9b6c61e195f92b1845a1d14159efce4</id>
-    <title>[삭제] model:upstage/solar-mini4</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:2c3e12e9086ad038442ecf13468fbce2c745b2295b0a31d0973e127ce8a4284f</id>
+    <title>[삭제] model:tencent/hy3</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:524288,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Upstage: Solar Mini 4&quot;,&quot;price_completion&quot;:&quot;0.0000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000005&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;93e19b6bfa47664b2c4aea716637f3e2e9b6c61e195f92b1845a1d14159efce4&quot;,&quot;content_hash&quot;:&quot;21b3b1bd0a2cda367771ff9c40f8da7178243ff085756820e1828c7ae4206db4&quot;,&quot;entity_id&quot;:&quot;model:upstage/solar-mini4&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Tencent: Hy3&quot;,&quot;price_completion&quot;:&quot;0.000000528&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000132&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;2c3e12e9086ad038442ecf13468fbce2c745b2295b0a31d0973e127ce8a4284f&quot;,&quot;content_hash&quot;:&quot;b1a63e355b9bd96c8e9a18c5b66aa6449007227896a712388dfab7ba3c83bc69&quot;,&quot;entity_id&quot;:&quot;model:tencent/hy3&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:2a6aec4a69c24c871853a2f68f548cd647f11d49413697d503a731b4fae4ba39</id>
-    <title>[삭제] model:undi95/remm-slerp-l2-13b</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:b453ae95a9d9b3760cc88eb1cbd25512314c0c46fcb400b732e33db74147c0e1</id>
+    <title>[삭제] model:stealth/tinsel-alpha</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:6144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;ReMM SLERP 13B&quot;,&quot;price_completion&quot;:&quot;0.0000005&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;2a6aec4a69c24c871853a2f68f548cd647f11d49413697d503a731b4fae4ba39&quot;,&quot;content_hash&quot;:&quot;7a3363993229282ba789b5bdbab04c483fd1658346be1b024885a0b1b88a3e7e&quot;,&quot;entity_id&quot;:&quot;model:undi95/remm-slerp-l2-13b&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+file+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Tinsel Alpha&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;b453ae95a9d9b3760cc88eb1cbd25512314c0c46fcb400b732e33db74147c0e1&quot;,&quot;content_hash&quot;:&quot;a4abc5ca933e4830821cb7e74a6a8017c85cefa6022c816ea236fb84cf9bbe73&quot;,&quot;entity_id&quot;:&quot;model:stealth/tinsel-alpha&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:a5736b659014691d15ac73619e3a2cb28121032528419ab4defe19448ece3d2b</id>
-    <title>[삭제] model:stepfun/step-5-preview</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:d867850b6253eb73700420d8ce44c27f14ca377776210e655c2619a10c85dc29</id>
+    <title>[삭제] model:particle-ai/particle-1:free</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1000000,&quot;modality&quot;:&quot;text+image+video-&gt;text&quot;,&quot;name&quot;:&quot;StepFun: Step 5 Preview&quot;,&quot;price_completion&quot;:&quot;0.0000027&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000001&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;a5736b659014691d15ac73619e3a2cb28121032528419ab4defe19448ece3d2b&quot;,&quot;content_hash&quot;:&quot;20dd80a920297422806c0d01ef577283cd043e85824e842c80b1e72f67c10af1&quot;,&quot;entity_id&quot;:&quot;model:stepfun/step-5-preview&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Particle AI: Particle-1 (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;d867850b6253eb73700420d8ce44c27f14ca377776210e655c2619a10c85dc29&quot;,&quot;content_hash&quot;:&quot;9adf8e9641ce3fe35bd9527da6a80c237580f29bc6a7f7e7bf90d0e19ff84cfd&quot;,&quot;entity_id&quot;:&quot;model:particle-ai/particle-1:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:a73aff033ff7b168a738c1c9c1a6822a96a2ad620c193bdb29680ae8222d0aca</id>
-    <title>[삭제] model:sao10k/l3.1-euryale-70b</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:13c72ee8cc2351d02b2fbaebff08248d56e81a5cf82a1561f8f0f4dac84197c9</id>
+    <title>[삭제] model:openai/o3:batch</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:131072,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Sao10K: Llama 3.1 Euryale 70B v2.2&quot;,&quot;price_completion&quot;:&quot;0.00000085&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000085&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;a73aff033ff7b168a738c1c9c1a6822a96a2ad620c193bdb29680ae8222d0aca&quot;,&quot;content_hash&quot;:&quot;7bce989fbbabbbf690a53ecc499220395ca9af7450f4aac7896f804173dcebe9&quot;,&quot;entity_id&quot;:&quot;model:sao10k/l3.1-euryale-70b&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:200000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: o3 (batch)&quot;,&quot;price_completion&quot;:&quot;0.000004&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000001&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;13c72ee8cc2351d02b2fbaebff08248d56e81a5cf82a1561f8f0f4dac84197c9&quot;,&quot;content_hash&quot;:&quot;8479c408c9bb3254c85747ac1bedb77a06cc3db73244577ff7fc428f30a1a2c6&quot;,&quot;entity_id&quot;:&quot;model:openai/o3:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:1c911640e20a73e428a8703f339de3ef9226b419623e8c1dd88bee31dffef6eb</id>
-    <title>[삭제] model:recursive/flint-v1.0:free</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:963d305fd3910c1cd30e49eba5f2d927ec8f886fd8e2d9feecebdd8100507cc7</id>
+    <title>[삭제] model:openai/o3-pro</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Recursive: Flint (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;1c911640e20a73e428a8703f339de3ef9226b419623e8c1dd88bee31dffef6eb&quot;,&quot;content_hash&quot;:&quot;e5a7dd324ace72cf00e6d112c24cb66cc5981807bed2d6f39f4a77757942e4a8&quot;,&quot;entity_id&quot;:&quot;model:recursive/flint-v1.0:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:200000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: o3 Pro&quot;,&quot;price_completion&quot;:&quot;0.00008&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;963d305fd3910c1cd30e49eba5f2d927ec8f886fd8e2d9feecebdd8100507cc7&quot;,&quot;content_hash&quot;:&quot;72799c7c72f37314b3a009faeb46d3a6125ff670c73a15d87d6c7ef06d3f389c&quot;,&quot;entity_id&quot;:&quot;model:openai/o3-pro&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:4ca7bbc498c42448589a08061209cebbc9917d5de1a22600d700d9295e68bd31</id>
-    <title>[삭제] model:openai/o4-mini:batch</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:a251e3e28a3d406f1ee1420930bce09a900f15ae901af4ff9a5c256ad7ea7b4d</id>
+    <title>[삭제] model:openai/o3</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:200000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: o4 Mini (batch)&quot;,&quot;price_completion&quot;:&quot;0.0000022&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000055&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;4ca7bbc498c42448589a08061209cebbc9917d5de1a22600d700d9295e68bd31&quot;,&quot;content_hash&quot;:&quot;ac2cc17bfbb27ba5ab80255310481074e72dc73effe0bb172f818138b3d72de6&quot;,&quot;entity_id&quot;:&quot;model:openai/o4-mini:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:200000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: o3&quot;,&quot;price_completion&quot;:&quot;0.000008&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;a251e3e28a3d406f1ee1420930bce09a900f15ae901af4ff9a5c256ad7ea7b4d&quot;,&quot;content_hash&quot;:&quot;738bb3918dd6adeec5e7cc1c113632918dc8da164da2fb615cc1afd29e90e844&quot;,&quot;entity_id&quot;:&quot;model:openai/o3&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:de8b4d3de54929410cee2fec1e21b894649d52a35edd2879140e0e7887b63df4</id>
-    <title>[삭제] model:openai/o3-mini:batch</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:5cc4ab5e6fb3c744b5161ffb8942b6749c2a0e43b6d6c16b951f9aea8addf8c2</id>
+    <title>[삭제] model:openai/gpt-5:batch</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:200000,&quot;modality&quot;:&quot;text+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: o3 Mini (batch)&quot;,&quot;price_completion&quot;:&quot;0.0000022&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000055&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;de8b4d3de54929410cee2fec1e21b894649d52a35edd2879140e0e7887b63df4&quot;,&quot;content_hash&quot;:&quot;295babfc46d33a53546be19e73ba2e7ae0e2694088b82dad218fde04606fbe25&quot;,&quot;entity_id&quot;:&quot;model:openai/o3-mini:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 (batch)&quot;,&quot;price_completion&quot;:&quot;0.000005&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000625&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;5cc4ab5e6fb3c744b5161ffb8942b6749c2a0e43b6d6c16b951f9aea8addf8c2&quot;,&quot;content_hash&quot;:&quot;e7df7a13e5cbfb8df3b65be028b16b9f97c04f07c1fcc65ce722b1bfe7cd47cd&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:066a94efcc28058be3927613f1dc0f14289de0af774a64dcf09473aef9f73c67</id>
-    <title>[삭제] model:openai/gpt-5-image-mini</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:5a7507031c9b66d431b45325563ed8d6a050078821b6a2213174f091a2ce4580</id>
+    <title>[삭제] model:openai/gpt-5-pro:batch</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text+image&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 Image Mini&quot;,&quot;price_completion&quot;:&quot;0.000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000025&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;066a94efcc28058be3927613f1dc0f14289de0af774a64dcf09473aef9f73c67&quot;,&quot;content_hash&quot;:&quot;10768fc3d355d8e4c653dc9704a473d1a4428c19ada9482494efc23907a9cf3e&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5-image-mini&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 Pro (batch)&quot;,&quot;price_completion&quot;:&quot;0.00006&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000075&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;5a7507031c9b66d431b45325563ed8d6a050078821b6a2213174f091a2ce4580&quot;,&quot;content_hash&quot;:&quot;2844cd17940e2d256520d5e25b30aba99afb49dbdf4305ebad6ca6e01a692bc6&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5-pro:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:acb82fbffe0f0c2b735871802412e6df2d5a07a5279bbee5581c91e8e19a4e2e</id>
-    <title>[삭제] model:openai/gpt-4.1-nano:batch</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:84599f8bc21f8fe692d619338ff7dd0eb334be49c33cd8087e95c5098831ca68</id>
+    <title>[삭제] model:openai/gpt-5-pro</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1047576,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-4.1 Nano (batch)&quot;,&quot;price_completion&quot;:&quot;0.0000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000005&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;acb82fbffe0f0c2b735871802412e6df2d5a07a5279bbee5581c91e8e19a4e2e&quot;,&quot;content_hash&quot;:&quot;c6bc53f31a2963a4ca954a2ffbaea5f263949a0bb72357d9372c74b93e704b10&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-4.1-nano:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 Pro&quot;,&quot;price_completion&quot;:&quot;0.00012&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000015&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;84599f8bc21f8fe692d619338ff7dd0eb334be49c33cd8087e95c5098831ca68&quot;,&quot;content_hash&quot;:&quot;b8b91647822cd34f3c77755b3c788e353fa65dd1c2e2ec1bf01ed70651e8675d&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5-pro&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:8c5508732050f2a265b99da5846a5eadb71dd30ff3d5766a75822d4219476b2e</id>
-    <title>[삭제] model:openai/gpt-4-turbo:batch</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:357e8eaadd9f397a50d5449b6d9e6885a4c98bbdba8f39c76ea3d65db94dae5b</id>
+    <title>[삭제] model:openai/gpt-5-nano:batch</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:128000,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-4 Turbo (batch)&quot;,&quot;price_completion&quot;:&quot;0.000015&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000005&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;8c5508732050f2a265b99da5846a5eadb71dd30ff3d5766a75822d4219476b2e&quot;,&quot;content_hash&quot;:&quot;661402c9a4634dd291865a7667d22594ef99820acf5824c6c2858086039f72fb&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-4-turbo:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 Nano (batch)&quot;,&quot;price_completion&quot;:&quot;0.0000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000025&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;357e8eaadd9f397a50d5449b6d9e6885a4c98bbdba8f39c76ea3d65db94dae5b&quot;,&quot;content_hash&quot;:&quot;0f090e5ff7dda1d2eb6825bba610f420bd9ed10a07c5841dfa87e83cd3e75327&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5-nano:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:92c86efa0aedc2e7f84126588fdf8cddefa97023d6d2124113db47d507d195f1</id>
-    <title>[삭제] model:openai/gpt-4</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:cdd71d8ba949e3d1aa762602960b45ce7e5a9a1fbe550c41ff12d88465d43fa0</id>
+    <title>[삭제] model:openai/gpt-5-mini:batch</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:8191,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-4&quot;,&quot;price_completion&quot;:&quot;0.00006&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;92c86efa0aedc2e7f84126588fdf8cddefa97023d6d2124113db47d507d195f1&quot;,&quot;content_hash&quot;:&quot;5d3b2c3afebf26e965de0f618f0de559fef8b419f24d76a9f3375b94fe546c36&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-4&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 Mini (batch)&quot;,&quot;price_completion&quot;:&quot;0.000001&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000125&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;cdd71d8ba949e3d1aa762602960b45ce7e5a9a1fbe550c41ff12d88465d43fa0&quot;,&quot;content_hash&quot;:&quot;a6a015429d6c80a8740366e2942e7e734be8bd417125e8c72b9a5b0f8981a9d2&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5-mini:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:41908061e5b722fe31f17a05d84ce507e5accb90799d7231ce377bf33a4b5373</id>
-    <title>[삭제] model:openai/gpt-3.5-turbo-16k</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:df812774c8127548c426638a5f02aaa237a0c80dd972eec751df6d364afe0434</id>
+    <title>[삭제] model:openai/gpt-5-image</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:16385,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-3.5 Turbo 16k&quot;,&quot;price_completion&quot;:&quot;0.000004&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;41908061e5b722fe31f17a05d84ce507e5accb90799d7231ce377bf33a4b5373&quot;,&quot;content_hash&quot;:&quot;7fd3771ff647ae17c9931bc6e54fde19bd70077490ad5b06f76cca39f9aaf37d&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-3.5-turbo-16k&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:400000,&quot;modality&quot;:&quot;text+image+file-&gt;text+image&quot;,&quot;name&quot;:&quot;OpenAI: GPT-5 Image&quot;,&quot;price_completion&quot;:&quot;0.00001&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00001&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;df812774c8127548c426638a5f02aaa237a0c80dd972eec751df6d364afe0434&quot;,&quot;content_hash&quot;:&quot;e2cc38bac7bfd5a6120e47f3571a4925dffb07f2f7018f2214d589d7f6e97ad8&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-5-image&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:ddc1909571e21205f0920793283934db5313cfac25af5bd584f73431f5717531</id>
-    <title>[삭제] model:openai/gpt-3.5-turbo-0613</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:45cdd0fa28be02780be48f92433d368f9c5ca55cb08c4ddf692760cc6feb02f4</id>
+    <title>[삭제] model:baidu/ernie-5.5-flash-preview:free</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:4095,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;OpenAI: GPT-3.5 Turbo (older v0613)&quot;,&quot;price_completion&quot;:&quot;0.000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000001&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;ddc1909571e21205f0920793283934db5313cfac25af5bd584f73431f5717531&quot;,&quot;content_hash&quot;:&quot;3c7bf6be7c2d5778ac78678cf71bf33c6fdf45d4dc8a60c7686e22f2f79a5887&quot;,&quot;entity_id&quot;:&quot;model:openai/gpt-3.5-turbo-0613&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1024000,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Baidu: ERNIE-5.5-Flash-Preview (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;45cdd0fa28be02780be48f92433d368f9c5ca55cb08c4ddf692760cc6feb02f4&quot;,&quot;content_hash&quot;:&quot;791bb38d26081f15981d7ae4ac1783ece07f0e6cb307ec1065991d03204eeb5f&quot;,&quot;entity_id&quot;:&quot;model:baidu/ernie-5.5-flash-preview:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:9e1b47c9d7304d69dd23a6a7afbaabc575716ece1b139c991b2f3f676e665a85</id>
-    <title>[삭제] model:nvidia/nemotron-3.5-content-safety</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:cb8455e7eee2a3e0ff053a3e0894bb12c0cce199fc67d552986dde03268d4057</id>
+    <title>[삭제] model:amazon/nova-premier-v1</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:131072,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;NVIDIA: Nemotron 3.5 Content Safety&quot;,&quot;price_completion&quot;:&quot;0.0000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;9e1b47c9d7304d69dd23a6a7afbaabc575716ece1b139c991b2f3f676e665a85&quot;,&quot;content_hash&quot;:&quot;bdb29e945ad554db8b48b927f1dea3be0dd09b26a7bbb6b4f1c990abe22c8941&quot;,&quot;entity_id&quot;:&quot;model:nvidia/nemotron-3.5-content-safety&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1000000,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Amazon: Nova Premier 1.0&quot;,&quot;price_completion&quot;:&quot;0.0000125&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000025&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;cb8455e7eee2a3e0ff053a3e0894bb12c0cce199fc67d552986dde03268d4057&quot;,&quot;content_hash&quot;:&quot;fe18c1ab9c1b168e969e58fc84cc84ec3073b6c8e68012ecc5bc09e2401079b6&quot;,&quot;entity_id&quot;:&quot;model:amazon/nova-premier-v1&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:5f1761e4d8e20b84beac3f691a16a16bf157d09c7b3a06c540441dc32611b4b6</id>
-    <title>[삭제] model:nex-agi/nex-n2.6</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:535c2c053be59608332b03a5da236fda42f4940f62b5235f369c4a8ed67d78c9</id>
+    <title>[변경] model:~z-ai/glm-flash-latest · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Nex AGI: Nex-N2.6&quot;,&quot;price_completion&quot;:&quot;0.0000004&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000012&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;5f1761e4d8e20b84beac3f691a16a16bf157d09c7b3a06c540441dc32611b4b6&quot;,&quot;content_hash&quot;:&quot;78aa35244bedfaa659dbd87f4039d3520b5a1912edee1c85fe32c78e7125983f&quot;,&quot;entity_id&quot;:&quot;model:nex-agi/nex-n2.6&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:&quot;0.0000000784&quot;,&quot;before&quot;:&quot;0.0000000815&quot;,&quot;chain_hash&quot;:&quot;535c2c053be59608332b03a5da236fda42f4940f62b5235f369c4a8ed67d78c9&quot;,&quot;content_hash&quot;:&quot;4d7a21c1ce548c4e5e5b3430ed00615104aea3aca8a99c8b6aa913ae6a89f0ef&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-flash-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:90df42e314398efaf3f12f27ea39dbcdaddc8e0694fc15c00213e5f5aeb28885</id>
-    <title>[삭제] model:nex-agi/nex-n2.5-pro</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:6d3eb963cca954c79ebc3d93c2cddb000c3844833990c16975837cabc2b0152a</id>
+    <title>[변경] model:~openai/gpt-astra-latest · modality</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Nex AGI: Nex-N2.5-Pro&quot;,&quot;price_completion&quot;:&quot;0.00000025&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000075&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;90df42e314398efaf3f12f27ea39dbcdaddc8e0694fc15c00213e5f5aeb28885&quot;,&quot;content_hash&quot;:&quot;1c210b07bf91bb476f9ae83d0c08232735b910b2c98a44f83a34998c985cf9a5&quot;,&quot;entity_id&quot;:&quot;model:nex-agi/nex-n2.5-pro&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:&quot;text+image+file+audio-&gt;text&quot;,&quot;before&quot;:&quot;text+image+file-&gt;text&quot;,&quot;chain_hash&quot;:&quot;6d3eb963cca954c79ebc3d93c2cddb000c3844833990c16975837cabc2b0152a&quot;,&quot;content_hash&quot;:&quot;233bbbc119e1a2059916da1efa1c9a1d3cb2b65c0bd7b7bce727009da3d75ef7&quot;,&quot;entity_id&quot;:&quot;model:~openai/gpt-astra-latest&quot;,&quot;field&quot;:&quot;modality&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:132c220137a5fbdb02b69f8e8da433aaa3848bff100cd7d41b32460be1d5b2a8</id>
-    <title>[삭제] model:nex-agi/nex-n2.5-mini</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:da477b911c0c336c2848ec3685b853ae495b218065eee247f05fa95059cbb5db</id>
+    <title>[변경] model:~moonshotai/kimi-latest · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Nex AGI: Nex-N2.5-Mini&quot;,&quot;price_completion&quot;:&quot;0.0000001&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000025&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;132c220137a5fbdb02b69f8e8da433aaa3848bff100cd7d41b32460be1d5b2a8&quot;,&quot;content_hash&quot;:&quot;6350fa532dbf0500a4a283c2420953fbc9d0a1f239af5e101cfead4ab7b337c2&quot;,&quot;entity_id&quot;:&quot;model:nex-agi/nex-n2.5-mini&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:&quot;0.000000192&quot;,&quot;before&quot;:&quot;0.0000001453&quot;,&quot;chain_hash&quot;:&quot;da477b911c0c336c2848ec3685b853ae495b218065eee247f05fa95059cbb5db&quot;,&quot;content_hash&quot;:&quot;fa32ebfffaaf004a60678e92f4072548254ebe212894834d2889223051ded6ac&quot;,&quot;entity_id&quot;:&quot;model:~moonshotai/kimi-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:d6471377eb4be9ad763d628d1af7e16dd6c3fd171fa19c3cdc2219f2507eb247</id>
-    <title>[삭제] model:moonshotai/kimi-k2-0905</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <id>urn:chronicle:ai-vendor-ledger:850f4fe8337cd90eedfc1efa9b5cf5f71a0c378dd4ee4e0021a1a1c08dca4792</id>
+    <title>[변경] model:~moonshotai/kimi-latest · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;MoonshotAI: Kimi K2 0905&quot;,&quot;price_completion&quot;:&quot;0.0000025&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000006&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;d6471377eb4be9ad763d628d1af7e16dd6c3fd171fa19c3cdc2219f2507eb247&quot;,&quot;content_hash&quot;:&quot;d23e5a5a9c2a8813557aa659d55d14b246a665c3f74722a33b5af881bf9ffbbf&quot;,&quot;entity_id&quot;:&quot;model:moonshotai/kimi-k2-0905&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:&quot;0.0000159&quot;,&quot;before&quot;:&quot;0.0000122894&quot;,&quot;chain_hash&quot;:&quot;850f4fe8337cd90eedfc1efa9b5cf5f71a0c378dd4ee4e0021a1a1c08dca4792&quot;,&quot;content_hash&quot;:&quot;f1ab31e230d5b73ee2c41aa4168330437b47093dee20efd81010f0708eb949dd&quot;,&quot;entity_id&quot;:&quot;model:~moonshotai/kimi-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:6be78ee9d854eb86510213abfad0c0b2d89cbb06a8a043a4daeb40e49c4064f4</id>
-    <title>[삭제] model:moonshotai/kimi-k2</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:131072,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;MoonshotAI: Kimi K2 0711&quot;,&quot;price_completion&quot;:&quot;0.0000023&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000057&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;6be78ee9d854eb86510213abfad0c0b2d89cbb06a8a043a4daeb40e49c4064f4&quot;,&quot;content_hash&quot;:&quot;edafd4ab57737c54e380b0f3b51926ab66d2683bf6195314530da3061ced21f7&quot;,&quot;entity_id&quot;:&quot;model:moonshotai/kimi-k2&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:aea9b2d296d6ee4e0708b2641f133ab3cd269d5ffc30797de04f077cea771fd9</id>
-    <title>[삭제] model:moondream/moondream3.1-9b-a2b</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:32000,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Moondream: Moondream 3.1&quot;,&quot;price_completion&quot;:&quot;0.0000025&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;aea9b2d296d6ee4e0708b2641f133ab3cd269d5ffc30797de04f077cea771fd9&quot;,&quot;content_hash&quot;:&quot;2a48c0bf2c40fac3b96fc1d18b56918f0fcea55f6b99ad3ffa97a52348e21bac&quot;,&quot;entity_id&quot;:&quot;model:moondream/moondream3.1-9b-a2b&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:84fdbd185bda3f87d5999475bfc091fbac445c836855da5aaae299d48ec49299</id>
-    <title>[삭제] model:moondream/moondream3-preview</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:32000,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Moondream: Moondream 3 Preview&quot;,&quot;price_completion&quot;:&quot;0.0000025&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;84fdbd185bda3f87d5999475bfc091fbac445c836855da5aaae299d48ec49299&quot;,&quot;content_hash&quot;:&quot;b2353ee0c7f995d2dcd9a97efe46eefe92ba5b15033fb94b5900532dc463a080&quot;,&quot;entity_id&quot;:&quot;model:moondream/moondream3-preview&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:13da903b2d675d0e439f95152f0b322d5b688fadbacac6906ad03df9520df280</id>
-    <title>[삭제] model:mistralai/mixtral-8x22b-instruct</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:65536,&quot;modality&quot;:&quot;text+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral: Mixtral 8x22B Instruct&quot;,&quot;price_completion&quot;:&quot;0.000006&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;13da903b2d675d0e439f95152f0b322d5b688fadbacac6906ad03df9520df280&quot;,&quot;content_hash&quot;:&quot;c7182686163b36628cebc382de970c1b111f22ec6d3f558560e9f9465e522ae4&quot;,&quot;entity_id&quot;:&quot;model:mistralai/mixtral-8x22b-instruct&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:a28499a376c29979be2d9bf9e9189b4943d4387e362eff9813fc2dc3b10d3fed</id>
-    <title>[삭제] model:mistralai/mistral-saba</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:32768,&quot;modality&quot;:&quot;text+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral: Saba&quot;,&quot;price_completion&quot;:&quot;0.0000006&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;a28499a376c29979be2d9bf9e9189b4943d4387e362eff9813fc2dc3b10d3fed&quot;,&quot;content_hash&quot;:&quot;5264808a8f403d4265868ecd80d8c11e296cfbf0959ea615d05be1d831309523&quot;,&quot;entity_id&quot;:&quot;model:mistralai/mistral-saba&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:2d4223f605ee20faf1701f2a44399c0ee680b099c95ae4b1202f23e2941e3342</id>
-    <title>[삭제] model:mistralai/mistral-large-2407</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:131072,&quot;modality&quot;:&quot;text+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral Large 2407&quot;,&quot;price_completion&quot;:&quot;0.000006&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;2d4223f605ee20faf1701f2a44399c0ee680b099c95ae4b1202f23e2941e3342&quot;,&quot;content_hash&quot;:&quot;328f23184755dd67310c4adffde236b2351a6de51f25e898490294f8dfd1cadc&quot;,&quot;entity_id&quot;:&quot;model:mistralai/mistral-large-2407&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:4f242a50d305ef68636c3c324a564f3516eeed020624aa09bae219d05e7313f7</id>
-    <title>[삭제] model:mistralai/mistral-large</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:128000,&quot;modality&quot;:&quot;text+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral Large&quot;,&quot;price_completion&quot;:&quot;0.000006&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000002&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;4f242a50d305ef68636c3c324a564f3516eeed020624aa09bae219d05e7313f7&quot;,&quot;content_hash&quot;:&quot;a64c63558974986ebd1c238423c32eaa091060fe33840cca34c0470d7dde7047&quot;,&quot;entity_id&quot;:&quot;model:mistralai/mistral-large&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:aba4770ccddad965d438342ba1b8ca4581c7dc2f6f469e89b1455705cc5605f7</id>
-    <title>[삭제] model:mistralai/devstral-2512</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+file-&gt;text&quot;,&quot;name&quot;:&quot;Mistral: Devstral 2 2512&quot;,&quot;price_completion&quot;:&quot;0.000002&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000004&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;aba4770ccddad965d438342ba1b8ca4581c7dc2f6f469e89b1455705cc5605f7&quot;,&quot;content_hash&quot;:&quot;c11891c94df50865d01608e5e8ae55144a3f1b134c08b9ab78a45a868b0d75a3&quot;,&quot;entity_id&quot;:&quot;model:mistralai/devstral-2512&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:7636a0967491ea37535be9254d9964e414d7e957865b32b17ac0bbfdbd70eacc</id>
-    <title>[삭제] model:mancer/weaver</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:8000,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Mancer: Weaver (alpha)&quot;,&quot;price_completion&quot;:&quot;0.0000005&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;7636a0967491ea37535be9254d9964e414d7e957865b32b17ac0bbfdbd70eacc&quot;,&quot;content_hash&quot;:&quot;26d58a10cbfd5be00b61fdbbfda6129d55be94297e929e3f46e5d222d148460b&quot;,&quot;entity_id&quot;:&quot;model:mancer/weaver&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:63e1a9e64ce1a9b7443264f28b8793810780286a82e75bde3ac09be18501c29b</id>
-    <title>[삭제] model:inclusionai/ling-3.2-flash</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;inclusionAI: Ling 3.2 Flash&quot;,&quot;price_completion&quot;:&quot;0.0000009&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;63e1a9e64ce1a9b7443264f28b8793810780286a82e75bde3ac09be18501c29b&quot;,&quot;content_hash&quot;:&quot;19469df14b0d3aece581e10dd7e59c75c59c758ef7d36ab806dfc542df638825&quot;,&quot;entity_id&quot;:&quot;model:inclusionai/ling-3.2-flash&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:23f5e62b5ebe37dcf1d49e6949f8a30ac13c2a1fadf377754d92e50c2046f8fd</id>
-    <title>[삭제] model:inclusionai/ling-3.0-tiny</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;inclusionAI: Ling 3.0 Tiny&quot;,&quot;price_completion&quot;:&quot;0.000000045&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000015&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;23f5e62b5ebe37dcf1d49e6949f8a30ac13c2a1fadf377754d92e50c2046f8fd&quot;,&quot;content_hash&quot;:&quot;c9976d9b9f07762bd0cafdd2456b5ce96ba3a260dbeede380537832b38a6b1b9&quot;,&quot;entity_id&quot;:&quot;model:inclusionai/ling-3.0-tiny&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:bdc8c1ddb5a31e0197a04153a1a12e7939b5e914dae683054cfb99205f33a563</id>
-    <title>[삭제] model:google/gemini-2.5-pro</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+file+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Google: Gemini 2.5 Pro&quot;,&quot;price_completion&quot;:&quot;0.00001&quot;,&quot;price_image&quot;:&quot;0.00000125&quot;,&quot;price_prompt&quot;:&quot;0.00000125&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;bdc8c1ddb5a31e0197a04153a1a12e7939b5e914dae683054cfb99205f33a563&quot;,&quot;content_hash&quot;:&quot;dec780d2782bde6ef2f37bfedf3e33a2b6066a9ad78d41ce2db0459f14b25069&quot;,&quot;entity_id&quot;:&quot;model:google/gemini-2.5-pro&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:83e21c0e3f989eb803b84d25f604e57fee9af6c675e54ee943707e5cd793ae0f</id>
-    <title>[삭제] model:google/gemini-2.5-flash</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+file+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Google: Gemini 2.5 Flash&quot;,&quot;price_completion&quot;:&quot;0.0000025&quot;,&quot;price_image&quot;:&quot;0.0000003&quot;,&quot;price_prompt&quot;:&quot;0.0000003&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;83e21c0e3f989eb803b84d25f604e57fee9af6c675e54ee943707e5cd793ae0f&quot;,&quot;content_hash&quot;:&quot;e8e5d29ca38d4b8198e93879bbe7b6d4e6e1cc938befbf2a64e54e8b59d756ad&quot;,&quot;entity_id&quot;:&quot;model:google/gemini-2.5-flash&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:39adff92f0664466c833f55e21ba2add31e920697da8786888a2e156a0af74c7</id>
-    <title>[삭제] model:anthropic/claude-sonnet-4.5:batch</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1000000,&quot;modality&quot;:&quot;text+image+file-&gt;text&quot;,&quot;name&quot;:&quot;Anthropic: Claude Sonnet 4.5 (batch)&quot;,&quot;price_completion&quot;:&quot;0.0000075&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000015&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;39adff92f0664466c833f55e21ba2add31e920697da8786888a2e156a0af74c7&quot;,&quot;content_hash&quot;:&quot;bcb0ed6714728c8e843224e377224ebd23a5cd8807897563d745ef668f531b4e&quot;,&quot;entity_id&quot;:&quot;model:anthropic/claude-sonnet-4.5:batch&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:38032a7675b23495b90e1350339be316d870143f8f6ede22ec198957f03405b1</id>
-    <title>[삭제] model:anthracite-org/magnum-v4-72b</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:32768,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Magnum v4 72B&quot;,&quot;price_completion&quot;:&quot;0.000005&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000025&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;38032a7675b23495b90e1350339be316d870143f8f6ede22ec198957f03405b1&quot;,&quot;content_hash&quot;:&quot;ac997c89df6dd70ddb2392ce3b1ec15f7f9082209c97ad9f8cc90044198948b7&quot;,&quot;entity_id&quot;:&quot;model:anthracite-org/magnum-v4-72b&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:d1e23ed9fd0b02bdae5a98652166f8afdd8ced8e96831a1cbaaeb747ad9c6af3</id>
-    <title>[변경] model:~z-ai/glm-latest · price_prompt</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.0000012&quot;,&quot;before&quot;:&quot;0.0000000699&quot;,&quot;chain_hash&quot;:&quot;d1e23ed9fd0b02bdae5a98652166f8afdd8ced8e96831a1cbaaeb747ad9c6af3&quot;,&quot;content_hash&quot;:&quot;626fe2b2ee42874f588dd5fd3cbb75660bb7d22f73f01f046b74cc53e9a7a4b2&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:9c389ad7cae38049eba3d93d45c3f2da9eaab914512f10b68daef756838fe6bf</id>
-    <title>[변경] model:~z-ai/glm-latest · price_completion</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000004&quot;,&quot;before&quot;:&quot;0.0000014&quot;,&quot;chain_hash&quot;:&quot;9c389ad7cae38049eba3d93d45c3f2da9eaab914512f10b68daef756838fe6bf&quot;,&quot;content_hash&quot;:&quot;9069630735c048a13f5b8aebbe3f47904a57346b42fb32490661d3a6d5dd46fa&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:ead93ca14c1a23a6425772174fce725be966bc2dbf2eccb95aa1c630fcc43e77</id>
-    <title>[변경] model:~z-ai/glm-latest · modality</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;text+image+video-&gt;text&quot;,&quot;before&quot;:&quot;text-&gt;text&quot;,&quot;chain_hash&quot;:&quot;ead93ca14c1a23a6425772174fce725be966bc2dbf2eccb95aa1c630fcc43e77&quot;,&quot;content_hash&quot;:&quot;dd084d217bbbc0f3c4c531f06ee35b0cb6447ba698696fbf0273f4fa96c08c82&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-latest&quot;,&quot;field&quot;:&quot;modality&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:15b925198a417c4971ec4338e459d7e26621a364eb7f7cd675b1b770fdbba5fa</id>
-    <title>[신규] model:~z-ai/glm-flash-latest:tee</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+video-&gt;text&quot;,&quot;name&quot;:&quot;Z.ai: GLM Flash Latest (TEE)&quot;,&quot;price_completion&quot;:&quot;0.0000005&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000008&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;15b925198a417c4971ec4338e459d7e26621a364eb7f7cd675b1b770fdbba5fa&quot;,&quot;content_hash&quot;:&quot;f8c2376b9cca38511d8e0142ac07fa81c762eac69f816eaae2e7c1b5d6a613f2&quot;,&quot;entity_id&quot;:&quot;model:~z-ai/glm-flash-latest:tee&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:ac2c75010c852b4c8af1a38fc9a78315bd31ba124f0b88067d9c6dda5ae19f75</id>
-    <title>[신규] model:~recursive/flint-latest:free</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Recursive: Flint Latest (free)&quot;,&quot;price_completion&quot;:&quot;0&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;ac2c75010c852b4c8af1a38fc9a78315bd31ba124f0b88067d9c6dda5ae19f75&quot;,&quot;content_hash&quot;:&quot;f6530813867205ff431a1cc83f420fe7d416c186c7c05b0792a2ae9381b3a2c0&quot;,&quot;entity_id&quot;:&quot;model:~recursive/flint-latest:free&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:42166bec188e2f4fb34da090ad4d5bebf8c7c18752b8b7ba9c9bcde67858bdba</id>
-    <title>[신규] model:~moonshotai/kimi-pro-latest</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+video-&gt;text&quot;,&quot;name&quot;:&quot;MoonshotAI: Kimi Pro Latest&quot;,&quot;price_completion&quot;:&quot;0.0000081523&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000002403&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;42166bec188e2f4fb34da090ad4d5bebf8c7c18752b8b7ba9c9bcde67858bdba&quot;,&quot;content_hash&quot;:&quot;b03a2befcac378c46ebc242088cb6a2fcf0421810374416112784b1c88e98179&quot;,&quot;entity_id&quot;:&quot;model:~moonshotai/kimi-pro-latest&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:37bdbaa22f2edd3d811484b0f7091f89c9caba87c2885cc00753e95778c11728</id>
-    <title>[변경] model:~google/gemini-pro-latest · price_prompt</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000004&quot;,&quot;before&quot;:&quot;0.000002&quot;,&quot;chain_hash&quot;:&quot;37bdbaa22f2edd3d811484b0f7091f89c9caba87c2885cc00753e95778c11728&quot;,&quot;content_hash&quot;:&quot;68e643ac1b7d8258aaef1f09fbd2c821585d6dbb3ecfcaf97478ab9a5bfa5f1b&quot;,&quot;entity_id&quot;:&quot;model:~google/gemini-pro-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:9e4e8afd34db999a803aadf86bc8673936a4b390a60c3b4b3098f3428dac3af5</id>
-    <title>[변경] model:~google/gemini-pro-latest · price_image</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.000004&quot;,&quot;before&quot;:&quot;0.000002&quot;,&quot;chain_hash&quot;:&quot;9e4e8afd34db999a803aadf86bc8673936a4b390a60c3b4b3098f3428dac3af5&quot;,&quot;content_hash&quot;:&quot;1a7ebc23ddb02899901cc49091358a3c0f71941694d3b5ede5fa885c55e8812e&quot;,&quot;entity_id&quot;:&quot;model:~google/gemini-pro-latest&quot;,&quot;field&quot;:&quot;price_image&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:5cb356122830a703c3a3ca571c47ade5b2f17c14c4677e41bb2bf5bcc1e5a997</id>
-    <title>[변경] model:~google/gemini-pro-latest · price_completion</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.00002&quot;,&quot;before&quot;:&quot;0.00001&quot;,&quot;chain_hash&quot;:&quot;5cb356122830a703c3a3ca571c47ade5b2f17c14c4677e41bb2bf5bcc1e5a997&quot;,&quot;content_hash&quot;:&quot;cada315ef52b32dc839b0dadafa375d9e854be24f7df36feb6aa01b33774a0f9&quot;,&quot;entity_id&quot;:&quot;model:~google/gemini-pro-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:8a65a1541d0af68caf6de28972330aa46297f346947ca6d923e89140ea3eb409</id>
-    <title>[신규] model:~google/gemini-neon-latest</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+file+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Google: Gemini Neon Latest&quot;,&quot;price_completion&quot;:&quot;0.000015&quot;,&quot;price_image&quot;:&quot;0.000003&quot;,&quot;price_prompt&quot;:&quot;0.000003&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;8a65a1541d0af68caf6de28972330aa46297f346947ca6d923e89140ea3eb409&quot;,&quot;content_hash&quot;:&quot;4bf5d57b12245ccece0df431e5aae287162f4f20bdf865c29025a6e685f666aa&quot;,&quot;entity_id&quot;:&quot;model:~google/gemini-neon-latest&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:7178a992086e73a156d8e65670a2156f508ed0b7869118918b81c02ff08fb7f1</id>
-    <title>[신규] model:~google/gemini-hydrogen-latest</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+file+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Google: Gemini Hydrogen Latest&quot;,&quot;price_completion&quot;:&quot;0.0000075&quot;,&quot;price_image&quot;:&quot;0.0000015&quot;,&quot;price_prompt&quot;:&quot;0.0000015&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;7178a992086e73a156d8e65670a2156f508ed0b7869118918b81c02ff08fb7f1&quot;,&quot;content_hash&quot;:&quot;5cbd56e1a1c17713a5b0addea2edcec8f3001e0ca92fd5cb3909b1b837119fdb&quot;,&quot;entity_id&quot;:&quot;model:~google/gemini-hydrogen-latest&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:fedfd2252e34f471014b0bcfc68387df893bb1777d0aa15e1aa75defe1a762f7</id>
-    <title>[신규] model:~google/gemini-carbon-latest</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+file+audio+video-&gt;text&quot;,&quot;name&quot;:&quot;Google: Gemini Carbon Latest&quot;,&quot;price_completion&quot;:&quot;0.00002&quot;,&quot;price_image&quot;:&quot;0.000004&quot;,&quot;price_prompt&quot;:&quot;0.000004&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;fedfd2252e34f471014b0bcfc68387df893bb1777d0aa15e1aa75defe1a762f7&quot;,&quot;content_hash&quot;:&quot;9f2ebed918d67e03b9a7e669c66cab6ccd10ee3d496e499ca45b20a1443fa4bb&quot;,&quot;entity_id&quot;:&quot;model:~google/gemini-carbon-latest&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:5650789dd96284ce889e3a2520d607ce440383b7ea4005257add9e6aa4b7012b</id>
-    <title>[변경] model:~deepseek/deepseek-v4-flash-latest · price_prompt</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.0000000458&quot;,&quot;before&quot;:&quot;0.00000004532&quot;,&quot;chain_hash&quot;:&quot;5650789dd96284ce889e3a2520d607ce440383b7ea4005257add9e6aa4b7012b&quot;,&quot;content_hash&quot;:&quot;f3509975b30b2160c9e6bf2f6e0b9eeb6b8a796663eed4acd03384a10df0e3a6&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-v4-flash-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:1e2e4ffb23708a1f3b12cec7c1751352ca56305a5b092e65012ff0cddd0ff29f</id>
-    <title>[변경] model:~deepseek/deepseek-v4-flash-latest · price_completion</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
-    <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.00000027&quot;,&quot;before&quot;:&quot;0.00000013596&quot;,&quot;chain_hash&quot;:&quot;1e2e4ffb23708a1f3b12cec7c1751352ca56305a5b092e65012ff0cddd0ff29f&quot;,&quot;content_hash&quot;:&quot;aa3283b02d5553e9abf5efd1d9aeff8c2a0c039a89c93d3d0f2bcde642342397&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-v4-flash-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-vendor-ledger:293a6febd7a369f14375f73e29d32dd888d8cbedcbafef10d473eb6398384ac5</id>
+    <id>urn:chronicle:ai-vendor-ledger:3ae0f7aaec3afb2d299d112b961240a4f19979fcd120a78590e20f34b86e8e0b</id>
     <title>[변경] model:~deepseek/deepseek-pro-latest · price_prompt</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.0000001307&quot;,&quot;before&quot;:&quot;0.0000000999&quot;,&quot;chain_hash&quot;:&quot;293a6febd7a369f14375f73e29d32dd888d8cbedcbafef10d473eb6398384ac5&quot;,&quot;content_hash&quot;:&quot;01905392e02cf79ef1a095f3fe60e749dfdd5be41ccf5a8392099ca11d65f11a&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-pro-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:&quot;0.00000054912&quot;,&quot;before&quot;:&quot;0.0000001307&quot;,&quot;chain_hash&quot;:&quot;3ae0f7aaec3afb2d299d112b961240a4f19979fcd120a78590e20f34b86e8e0b&quot;,&quot;content_hash&quot;:&quot;04a8158bbc4d764e6a70041a2097acdbafbbec693985186793705d4ca779f604&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-pro-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
   <entry>
-    <id>urn:chronicle:ai-vendor-ledger:1ea73b211112a2307cf50dec131c716d05332874936f4449ff122d8af9dbdec1</id>
+    <id>urn:chronicle:ai-vendor-ledger:c3190341e4f4366a9a8afc7232fd5f616d0891e62a24f98a6a766342c3aef91a</id>
     <title>[변경] model:~deepseek/deepseek-pro-latest · price_completion</title>
-    <updated>2026-12-06T01:37:57.671Z</updated>
+    <updated>2026-12-13T08:30:14.174Z</updated>
     <link href="https://openrouter.ai/api/v1/models"/>
-    <content type="text">{&quot;after&quot;:&quot;0.0000044&quot;,&quot;before&quot;:&quot;0.000005&quot;,&quot;chain_hash&quot;:&quot;1ea73b211112a2307cf50dec131c716d05332874936f4449ff122d8af9dbdec1&quot;,&quot;content_hash&quot;:&quot;54631eb332e3782334859844a544b5d7ef3335f1147262427ca4ce6aedbcf8a9&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-pro-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-06T01:37:57.671Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+    <content type="text">{&quot;after&quot;:&quot;0.00000164736&quot;,&quot;before&quot;:&quot;0.0000044&quot;,&quot;chain_hash&quot;:&quot;c3190341e4f4366a9a8afc7232fd5f616d0891e62a24f98a6a766342c3aef91a&quot;,&quot;content_hash&quot;:&quot;f33f5676142878add0ff7fd518dc3f247017af4f61d75f8e621fd926004a89e9&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-pro-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:3879f1901949663605593138a861674d433c51f334ecd203ae90147bf5a89f26</id>
+    <title>[변경] model:~deepseek/deepseek-flash-latest · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000000026&quot;,&quot;before&quot;:&quot;0.00000002&quot;,&quot;chain_hash&quot;:&quot;3879f1901949663605593138a861674d433c51f334ecd203ae90147bf5a89f26&quot;,&quot;content_hash&quot;:&quot;b38423a3f5e50675035aa619f42a1eba27971f4fa63093d38317a8609fc40852&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-flash-latest&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:1669c1a37cb3afe7aabdcb09bf8ccc932cb668ef0ff7b357195e3607061b8efd</id>
+    <title>[변경] model:~deepseek/deepseek-flash-latest · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000026&quot;,&quot;before&quot;:&quot;0.0000002&quot;,&quot;chain_hash&quot;:&quot;1669c1a37cb3afe7aabdcb09bf8ccc932cb668ef0ff7b357195e3607061b8efd&quot;,&quot;content_hash&quot;:&quot;ffa67e6b1b3a7316ff6c9637e88b47d5f54f28bf959c708fdbdeaea679a95a4f&quot;,&quot;entity_id&quot;:&quot;model:~deepseek/deepseek-flash-latest&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:e970b21a94ff7e972e1b5ba95ef3d065ae5b890a5b26de34013bb6c15ed71f72</id>
+    <title>[변경] model:z-ai/glm-5.3-flash · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000000074&quot;,&quot;before&quot;:&quot;0.00000015&quot;,&quot;chain_hash&quot;:&quot;e970b21a94ff7e972e1b5ba95ef3d065ae5b890a5b26de34013bb6c15ed71f72&quot;,&quot;content_hash&quot;:&quot;3d476cea9f22300559c7a4b55119a3e252b7d47334899e1bbf9e831caebb9d87&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.3-flash&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:b10d9ceb7516ac2fc894c021f86b1f60cd1d1b502de3939b953fcbabed149d25</id>
+    <title>[변경] model:z-ai/glm-5.3-flash · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000024&quot;,&quot;before&quot;:&quot;0.0000005&quot;,&quot;chain_hash&quot;:&quot;b10d9ceb7516ac2fc894c021f86b1f60cd1d1b502de3939b953fcbabed149d25&quot;,&quot;content_hash&quot;:&quot;4903050133cecd091ba128fd343422eab2f7655083c85149fae6d48a66c28e48&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.3-flash&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:4e6dc32eff492399499df0d60011da15d4a6adba93d94deffa667c017cef2678</id>
+    <title>[변경] model:z-ai/glm-5.2 · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000062&quot;,&quot;before&quot;:&quot;0.000000007&quot;,&quot;chain_hash&quot;:&quot;4e6dc32eff492399499df0d60011da15d4a6adba93d94deffa667c017cef2678&quot;,&quot;content_hash&quot;:&quot;cc7ba07e90fb109dd5602e13b3aad47c973c81182a39dc48e2654555a8adc6bb&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.2&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:8ca4c64b797d786393d75938733abec70269656eacd296248c716a38330b5fbe</id>
+    <title>[변경] model:z-ai/glm-5.2 · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000242&quot;,&quot;before&quot;:&quot;0.0000058&quot;,&quot;chain_hash&quot;:&quot;8ca4c64b797d786393d75938733abec70269656eacd296248c716a38330b5fbe&quot;,&quot;content_hash&quot;:&quot;bc7d9c40f35da43078e122ed7d1afad4c25f950f5ef9fc66a1173038d1f65725&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.2&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:25929f9715f8826bb283bd7a7a66293dc64fe4198713c1c752dddd662a7c9f23</id>
+    <title>[신규] model:z-ai/glm-5.1:tee</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:202752,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Z.ai: GLM 5.1 (TEE)&quot;,&quot;price_completion&quot;:&quot;0.00000295&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000094&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;25929f9715f8826bb283bd7a7a66293dc64fe4198713c1c752dddd662a7c9f23&quot;,&quot;content_hash&quot;:&quot;62895e2479978deb8fb70c10787e39454a50809402628296960d6a142e404ef0&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.1:tee&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:929a918dd2c5fd92f8d940f6479bfbf619e1e45277e024396b9b79e392ad7bc2</id>
+    <title>[변경] model:z-ai/glm-5.1 · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000009394&quot;,&quot;before&quot;:&quot;0.0000014&quot;,&quot;chain_hash&quot;:&quot;929a918dd2c5fd92f8d940f6479bfbf619e1e45277e024396b9b79e392ad7bc2&quot;,&quot;content_hash&quot;:&quot;5e16ab612094b2d58645eb16f907b373a1c93815a2147d4c05c58331eea14326&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.1&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:5e4f600121328b2e4829e83e546eae7627e95e5dd2467d0a07ea3bf5c05ba0bb</id>
+    <title>[변경] model:z-ai/glm-5.1 · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000029524&quot;,&quot;before&quot;:&quot;0.0000044&quot;,&quot;chain_hash&quot;:&quot;5e4f600121328b2e4829e83e546eae7627e95e5dd2467d0a07ea3bf5c05ba0bb&quot;,&quot;content_hash&quot;:&quot;4299899f720b7f31c0095a08ace9657146a5a4c51a3c2975789705d7a077f0ce&quot;,&quot;entity_id&quot;:&quot;model:z-ai/glm-5.1&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:b692e205c30c1226dc43d24cdb177b04c4a94d271f3810000a4b89ed5cdc7f27</id>
+    <title>[변경] model:xiaomi/mimo-v2.6-flash-mopd · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000005&quot;,&quot;before&quot;:&quot;0.00000025&quot;,&quot;chain_hash&quot;:&quot;b692e205c30c1226dc43d24cdb177b04c4a94d271f3810000a4b89ed5cdc7f27&quot;,&quot;content_hash&quot;:&quot;7d03422840f71916adae64a578550fa9cb0fc4a0657b5766de2cea1830e006ce&quot;,&quot;entity_id&quot;:&quot;model:xiaomi/mimo-v2.6-flash-mopd&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:34f8d326e9e3943a729628b844c90e9d57e93a887ef047e5419a742e793635de</id>
+    <title>[변경] model:xiaomi/mimo-v2.6-flash-mopd · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000001&quot;,&quot;before&quot;:&quot;0.0000005&quot;,&quot;chain_hash&quot;:&quot;34f8d326e9e3943a729628b844c90e9d57e93a887ef047e5419a742e793635de&quot;,&quot;content_hash&quot;:&quot;33b5e31e48962afe4524e43bf113315921074b4179472f66f6d14f38026429f6&quot;,&quot;entity_id&quot;:&quot;model:xiaomi/mimo-v2.6-flash-mopd&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:1e266f68e178699b2648a80c3640f842b2fa2e7c3ecf3949314d5ed52fbbb0ab</id>
+    <title>[변경] model:thinkingmachines/inkling-2-small · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000003&quot;,&quot;before&quot;:&quot;0.00000015&quot;,&quot;chain_hash&quot;:&quot;1e266f68e178699b2648a80c3640f842b2fa2e7c3ecf3949314d5ed52fbbb0ab&quot;,&quot;content_hash&quot;:&quot;86a7da0d1d14621fc45eebb032239fa1d55ee787720fb5d5ffaf5eba4e050011&quot;,&quot;entity_id&quot;:&quot;model:thinkingmachines/inkling-2-small&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:566624d17bf4cfd30db7b2c2f35740cefa66850313e47f0f5b978e76d307bb5e</id>
+    <title>[변경] model:thinkingmachines/inkling-2-small · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000001&quot;,&quot;before&quot;:&quot;0.0000005&quot;,&quot;chain_hash&quot;:&quot;566624d17bf4cfd30db7b2c2f35740cefa66850313e47f0f5b978e76d307bb5e&quot;,&quot;content_hash&quot;:&quot;18771ab1ccceaa07716973a1222b9068b1be7e95d9b7d3e026e5bf3c44103123&quot;,&quot;entity_id&quot;:&quot;model:thinkingmachines/inkling-2-small&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:c7b9b002a8e1bb8da81e27ba930563b5cd3d53cd10869f782b12ff4318575cf5</id>
+    <title>[신규] model:thinkingmachines/inkling-2-mini:tee</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image-&gt;text&quot;,&quot;name&quot;:&quot;Thinking Machines: Inkling 2 Mini (TEE)&quot;,&quot;price_completion&quot;:&quot;0.0000000965&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.0000000241&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;c7b9b002a8e1bb8da81e27ba930563b5cd3d53cd10869f782b12ff4318575cf5&quot;,&quot;content_hash&quot;:&quot;91ba331e87415b081245c4c19be02b13c10e7875d03f651a02a46a28c78b07f8&quot;,&quot;entity_id&quot;:&quot;model:thinkingmachines/inkling-2-mini:tee&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:e004baf5eed482d0156fa0e4f16a99e40e133f3c3450e9a9818efa4926737fe3</id>
+    <title>[변경] model:thinkingmachines/inkling · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000012&quot;,&quot;before&quot;:&quot;0.000001&quot;,&quot;chain_hash&quot;:&quot;e004baf5eed482d0156fa0e4f16a99e40e133f3c3450e9a9818efa4926737fe3&quot;,&quot;content_hash&quot;:&quot;f54eddd17c99860f234c595297047874e3ef30be632f23f9ddeff5a2a28b16c0&quot;,&quot;entity_id&quot;:&quot;model:thinkingmachines/inkling&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:f23c0010f4049589ce1e408407aa7f07a4b73a1324e2d5df29cd9153f8d43f64</id>
+    <title>[변경] model:thinkingmachines/inkling · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000005&quot;,&quot;before&quot;:&quot;0.00000405&quot;,&quot;chain_hash&quot;:&quot;f23c0010f4049589ce1e408407aa7f07a4b73a1324e2d5df29cd9153f8d43f64&quot;,&quot;content_hash&quot;:&quot;e1448e150b86c6c0f6f944391ca3069a76a5c578d3104e65bcfa3761db31ece6&quot;,&quot;entity_id&quot;:&quot;model:thinkingmachines/inkling&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:36b20c4e19e4ca567accc65c81e6078979b48d6dbda039c8decaef8b966a8762</id>
+    <title>[변경] model:tencent/hy4 · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000000417&quot;,&quot;before&quot;:&quot;0.000000834&quot;,&quot;chain_hash&quot;:&quot;36b20c4e19e4ca567accc65c81e6078979b48d6dbda039c8decaef8b966a8762&quot;,&quot;content_hash&quot;:&quot;60887812d580e3e4620ae69f43fd0ecd84d47a1da63e40fe8479afc03a7838d9&quot;,&quot;entity_id&quot;:&quot;model:tencent/hy4&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:2f61439417621ad1540cdd2c1e13be89c4f4a6b5ac4ff7ee5022da333bba7eea</id>
+    <title>[변경] model:tencent/hy4 · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000012505&quot;,&quot;before&quot;:&quot;0.000002501&quot;,&quot;chain_hash&quot;:&quot;2f61439417621ad1540cdd2c1e13be89c4f4a6b5ac4ff7ee5022da333bba7eea&quot;,&quot;content_hash&quot;:&quot;6229b0906d26a8bc2a9313020aff56372b75b48556a190e0378172dcc1998384&quot;,&quot;entity_id&quot;:&quot;model:tencent/hy4&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:f2f1ddf456cd173036e1e79fec966c3c530d6c4c8567582d15776c96f978fea5</id>
+    <title>[신규] model:qwen/qwen4-35b-a3b:tee</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text+image+video-&gt;text&quot;,&quot;name&quot;:&quot;Qwen: Qwen4 35B A3B (TEE)&quot;,&quot;price_completion&quot;:&quot;0.000000175&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000029&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;f2f1ddf456cd173036e1e79fec966c3c530d6c4c8567582d15776c96f978fea5&quot;,&quot;content_hash&quot;:&quot;af693ea1b523976fd940a5f388f09468254c807f383391d18f0e7e368e791ecd&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen4-35b-a3b:tee&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:46acc2423a4c79ddc459bc53838393596d67ea19a1a23bb6476b8352f0423bc4</id>
+    <title>[변경] model:qwen/qwen4-35b-a3b · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000000024&quot;,&quot;before&quot;:&quot;0.00000006&quot;,&quot;chain_hash&quot;:&quot;46acc2423a4c79ddc459bc53838393596d67ea19a1a23bb6476b8352f0423bc4&quot;,&quot;content_hash&quot;:&quot;aece85bbc88d88388b48919104ea0923eedee832fdeb15961708992572b3e134&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen4-35b-a3b&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:1a2aae29550005f3514a9bf9f884e735787680114ab52fa2738f7cc28df85b76</id>
+    <title>[변경] model:qwen/qwen4-35b-a3b · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000000144&quot;,&quot;before&quot;:&quot;0.00000036&quot;,&quot;chain_hash&quot;:&quot;1a2aae29550005f3514a9bf9f884e735787680114ab52fa2738f7cc28df85b76&quot;,&quot;content_hash&quot;:&quot;7a44b62851c13b8650812b74ba149fb7440b20396e3fb1584f3b7d2462bd4e05&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen4-35b-a3b&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:0075a328d9eb4c58da40f9c9ebd9752d7f42999edcc798899531fc0ff8ad0729</id>
+    <title>[신규] model:qwen/qwen3.8-27b:tee</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image+video-&gt;text&quot;,&quot;name&quot;:&quot;Qwen: Qwen3.8 27B (TEE)&quot;,&quot;price_completion&quot;:&quot;0.00000125&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.00000006&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;0075a328d9eb4c58da40f9c9ebd9752d7f42999edcc798899531fc0ff8ad0729&quot;,&quot;content_hash&quot;:&quot;cd188cc2ab904f946216221a965767e3209a50a0145f957d3a6db10321992761&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.8-27b:tee&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:e4c54076188f748337a54a1352b8f0dede1eb194190182b60f1ae13d0c6ca06a</id>
+    <title>[변경] model:qwen/qwen3.7-plus · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000002208&quot;,&quot;before&quot;:&quot;0.00000032&quot;,&quot;chain_hash&quot;:&quot;e4c54076188f748337a54a1352b8f0dede1eb194190182b60f1ae13d0c6ca06a&quot;,&quot;content_hash&quot;:&quot;a1545a9ead98b24700f1a7a54d55b7a45e52af025f855e98a5a37103d1983813&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.7-plus&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:f819b2b552083d907b8f5cf2ed5f6f96245724cbce16fc2b257ec948a0cb3eb6</id>
+    <title>[변경] model:qwen/qwen3.7-plus · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000008808&quot;,&quot;before&quot;:&quot;0.00000128&quot;,&quot;chain_hash&quot;:&quot;f819b2b552083d907b8f5cf2ed5f6f96245724cbce16fc2b257ec948a0cb3eb6&quot;,&quot;content_hash&quot;:&quot;cb7a6fed49c442599f9f779759cf2ef7dbf47cb1bd6c7c6a01386b1e88c83c9f&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.7-plus&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:446aff7424a87fd2fa658695a95ff6f28d399b2a883d4468537483935dbcec83</id>
+    <title>[변경] model:qwen/qwen3.6-35b-a3b · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000012&quot;,&quot;before&quot;:&quot;0.000000116&quot;,&quot;chain_hash&quot;:&quot;446aff7424a87fd2fa658695a95ff6f28d399b2a883d4468537483935dbcec83&quot;,&quot;content_hash&quot;:&quot;a476a2b5e37b127e323eab42155497d49899e9cd928fb962587ea6bb78bfd616&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.6-35b-a3b&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:79dfab8455e12d925bb021695dd618b5b5365180e5574e1416115d43f238c9eb</id>
+    <title>[변경] model:qwen/qwen3.6-35b-a3b · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.0000009&quot;,&quot;before&quot;:&quot;0.000000867&quot;,&quot;chain_hash&quot;:&quot;79dfab8455e12d925bb021695dd618b5b5365180e5574e1416115d43f238c9eb&quot;,&quot;content_hash&quot;:&quot;3ac53258bb662ad910395821d99283249983ed0ccd9152c2299c59adf29c8ff1&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.6-35b-a3b&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:71f054b9a2e9b8354bed8e19f643e8649a587d6fb4adeace571cdc2e3649a2c0</id>
+    <title>[신규] model:qwen/qwen3.6-27b:tee</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:{&quot;context_length&quot;:262144,&quot;modality&quot;:&quot;text+image+video-&gt;text&quot;,&quot;name&quot;:&quot;Qwen: Qwen3.6 27B (TEE)&quot;,&quot;price_completion&quot;:&quot;0.00000243&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000249&quot;,&quot;price_request&quot;:null},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;71f054b9a2e9b8354bed8e19f643e8649a587d6fb4adeace571cdc2e3649a2c0&quot;,&quot;content_hash&quot;:&quot;b492c6a5bd1e9bbc1ba1adeead7c5e4d0e9c87640254fe0e9fada381f7615e98&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.6-27b:tee&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:3423685b152f597798bcc9bce0897b2f2eecb3272664548766e15ffc1dcf8be3</id>
+    <title>[변경] model:qwen/qwen3.6-27b · price_prompt</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.000000249&quot;,&quot;before&quot;:&quot;0.00000025&quot;,&quot;chain_hash&quot;:&quot;3423685b152f597798bcc9bce0897b2f2eecb3272664548766e15ffc1dcf8be3&quot;,&quot;content_hash&quot;:&quot;d34605ebbb103be32addc0b5fe8a33d7409c87159a9a8c3ec9b174118ce85751&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.6-27b&quot;,&quot;field&quot;:&quot;price_prompt&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-vendor-ledger:36193dfb08d6e4270bfdc7ed8e7bf7053a843ae3e9c6b3939356cba8a19eb6b2</id>
+    <title>[변경] model:qwen/qwen3.6-27b · price_completion</title>
+    <updated>2026-12-13T08:30:14.174Z</updated>
+    <link href="https://openrouter.ai/api/v1/models"/>
+    <content type="text">{&quot;after&quot;:&quot;0.00000243&quot;,&quot;before&quot;:&quot;0.000002&quot;,&quot;chain_hash&quot;:&quot;36193dfb08d6e4270bfdc7ed8e7bf7053a843ae3e9c6b3939356cba8a19eb6b2&quot;,&quot;content_hash&quot;:&quot;e7b955baad43e8f3aa636a77ae904e4cf75bb8ad1bd3cc8b61cb09095f6c9660&quot;,&quot;entity_id&quot;:&quot;model:qwen/qwen3.6-27b&quot;,&quot;field&quot;:&quot;price_completion&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
-  "record_count": 464,
+  "record_count": 466,
   "records": {
     "model:aion-labs/aion-2.0": {
       "fields": {
@@ -85,6 +85,18 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
+    "model:amazon/ergo-1.0:tee": {
+      "fields": {
+        "context_length": 1048576,
+        "modality": "text->text",
+        "name": "Amazon Ergo (TEE)",
+        "price_completion": "0.0000019875",
+        "price_image": null,
+        "price_prompt": "0.0000006375",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
     "model:amazon/nova-2-lite-v1": {
       "fields": {
         "context_length": 1000000,
@@ -117,18 +129,6 @@
         "price_completion": "0.00000014",
         "price_image": null,
         "price_prompt": "0.000000035",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:amazon/nova-premier-v1": {
-      "fields": {
-        "context_length": 1000000,
-        "modality": "text+image->text",
-        "name": "Amazon: Nova Premier 1.0",
-        "price_completion": "0.0000125",
-        "price_image": null,
-        "price_prompt": "0.0000025",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -553,14 +553,14 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
-    "model:baidu/ernie-5.5-flash-preview:free": {
+    "model:baidu/ernie-5.5-flash-preview": {
       "fields": {
         "context_length": 1024000,
         "modality": "text->text",
-        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-        "price_completion": "0",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview",
+        "price_completion": "0.00000113",
         "price_image": null,
-        "price_prompt": "0",
+        "price_prompt": "0.00000028",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -762,9 +762,9 @@
         "context_length": 163840,
         "modality": "text->text",
         "name": "DeepSeek: DeepSeek V3.2",
-        "price_completion": "0.0000008",
+        "price_completion": "0.00000042",
         "price_image": null,
-        "price_prompt": "0.000000259",
+        "price_prompt": "0.00000028",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -846,9 +846,9 @@
         "context_length": 1048576,
         "modality": "text->text",
         "name": "DeepSeek: DeepSeek V4 Pro 0813",
-        "price_completion": "0.0000044",
+        "price_completion": "0.000002",
         "price_image": null,
-        "price_prompt": "0.0000001307",
+        "price_prompt": "0.00000055",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -860,7 +860,7 @@
         "name": "DeepSeek: DeepSeek V4.1 Flash",
         "price_completion": "0.00000048",
         "price_image": null,
-        "price_prompt": "0.0000000503",
+        "price_prompt": "0.00000005",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -870,9 +870,9 @@
         "context_length": 1048576,
         "modality": "text+image->text",
         "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-        "price_completion": "0.0000002",
+        "price_completion": "0.0000006",
         "price_image": null,
-        "price_prompt": "0.00000002",
+        "price_prompt": "0.00000015",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -1065,6 +1065,18 @@
         "price_completion": "0.0000015",
         "price_image": null,
         "price_prompt": "0.00000025",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:google/gemini-3.1-flash-lite-image:batch": {
+      "fields": {
+        "context_length": 65536,
+        "modality": "text+image->text+image",
+        "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+        "price_completion": "0.00000075",
+        "price_image": null,
+        "price_prompt": "0.000000125",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -1357,6 +1369,30 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
+    "model:google/gemini-nano-banana-2.1:batch": {
+      "fields": {
+        "context_length": 65536,
+        "modality": "text+image->text+image",
+        "name": "Google: Nano Banana 2.1 (batch)",
+        "price_completion": "0.00000375",
+        "price_image": null,
+        "price_prompt": "0.00000075",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:google/gemini-nano-banana-3": {
+      "fields": {
+        "context_length": 131072,
+        "modality": "text+image->text+image",
+        "name": "Google: Nano Banana 3",
+        "price_completion": "0.0000075",
+        "price_image": null,
+        "price_prompt": "0.0000015",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
     "model:google/gemini-omni-1.1-flash": {
       "fields": {
         "context_length": 131072,
@@ -1410,7 +1446,7 @@
         "context_length": 131072,
         "modality": "text+image->text",
         "name": "Google: Gemma 3 27B",
-        "price_completion": "0.00000045",
+        "price_completion": "0.00000016",
         "price_image": null,
         "price_prompt": "0.00000008",
         "price_request": null
@@ -1434,7 +1470,7 @@
         "context_length": 262144,
         "modality": "text+image+video->text",
         "name": "Google: Gemma 4 26B A4B ",
-        "price_completion": "0.000000225",
+        "price_completion": "0.0000002025",
         "price_image": null,
         "price_prompt": "0.0000000675",
         "price_request": null
@@ -1449,6 +1485,18 @@
         "price_completion": "0",
         "price_image": null,
         "price_prompt": "0",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:google/gemma-4-26b-a4b-it:tee": {
+      "fields": {
+        "context_length": 262144,
+        "modality": "text+image+video->text",
+        "name": "Google: Gemma 4 26B A4B  (TEE)",
+        "price_completion": "0.000000117",
+        "price_image": null,
+        "price_prompt": "0.000000032",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -1473,6 +1521,18 @@
         "price_completion": "0",
         "price_image": null,
         "price_prompt": "0",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:google/gemma-4-31b-it:tee": {
+      "fields": {
+        "context_length": 131072,
+        "modality": "text+image+video->text",
+        "name": "Google: Gemma 4 31B (TEE)",
+        "price_completion": "0.000000296",
+        "price_image": null,
+        "price_prompt": "0.000000096",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -1573,14 +1633,26 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
+    "model:inclusionai/ling-3.2-flash": {
+      "fields": {
+        "context_length": 262144,
+        "modality": "text+image->text",
+        "name": "inclusionAI: Ling 3.2 Flash",
+        "price_completion": "0.0000009",
+        "price_image": null,
+        "price_prompt": "0.0000003",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
     "model:inclusionai/lingsante-3.1-air-vl": {
       "fields": {
         "context_length": 131072,
         "modality": "text+image->text",
         "name": "inclusionAI: LingSante 3.1 Air VL",
-        "price_completion": "0.00000018",
+        "price_completion": "0.00000036",
         "price_image": null,
-        "price_prompt": "0.00000006",
+        "price_prompt": "0.00000012",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -1749,6 +1821,18 @@
         "price_completion": "0.0000005",
         "price_image": null,
         "price_prompt": "0.0000001",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:meta/muse-ember-1.1:free": {
+      "fields": {
+        "context_length": 1048576,
+        "modality": "text+image+file+audio+video->text",
+        "name": "Meta: Muse Ember 1.1 (free)",
+        "price_completion": "0",
+        "price_image": null,
+        "price_prompt": "0",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -2139,7 +2223,7 @@
     },
     "model:mistralai/mistral-small-3.2-24b-instruct": {
       "fields": {
-        "context_length": 256000,
+        "context_length": 131072,
         "modality": "text+image->text",
         "name": "Mistral: Mistral Small 3.2 24B",
         "price_completion": "0.0000002",
@@ -2190,9 +2274,9 @@
         "context_length": 262144,
         "modality": "text+image->text",
         "name": "MoonshotAI: Kimi K2.6",
-        "price_completion": "0.000004",
+        "price_completion": "0.00000341",
         "price_image": null,
-        "price_prompt": "0.00000095",
+        "price_prompt": "0.00000065",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -2214,9 +2298,9 @@
         "context_length": 1048576,
         "modality": "text+image+video->text",
         "name": "MoonshotAI: Kimi K3",
-        "price_completion": "0.0000159",
+        "price_completion": "0.0000075",
         "price_image": null,
-        "price_prompt": "0.000000192",
+        "price_prompt": "0.0000015",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -2370,9 +2454,9 @@
         "context_length": 262144,
         "modality": "text->text",
         "name": "NVIDIA: Nemotron 3 Ultra",
-        "price_completion": "0.00000215",
+        "price_completion": "0.0000012",
         "price_image": null,
-        "price_prompt": "0.0000005",
+        "price_prompt": "0.0000003",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -2391,12 +2475,12 @@
     },
     "model:nvidia/nemotron-3.5-lightning": {
       "fields": {
-        "context_length": 262144,
+        "context_length": 1048576,
         "modality": "text->text",
         "name": "NVIDIA: Nemotron 3.5 Lightning",
         "price_completion": "0.00000016",
         "price_image": null,
-        "price_prompt": "0.00000006",
+        "price_prompt": "0.00000005",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -2617,18 +2701,6 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
-    "model:openai/gpt-5-image": {
-      "fields": {
-        "context_length": 400000,
-        "modality": "text+image+file->text+image",
-        "name": "OpenAI: GPT-5 Image",
-        "price_completion": "0.00001",
-        "price_image": null,
-        "price_prompt": "0.00001",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
     "model:openai/gpt-5-mini": {
       "fields": {
         "context_length": 400000,
@@ -2641,18 +2713,6 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
-    "model:openai/gpt-5-mini:batch": {
-      "fields": {
-        "context_length": 400000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: GPT-5 Mini (batch)",
-        "price_completion": "0.000001",
-        "price_image": null,
-        "price_prompt": "0.000000125",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
     "model:openai/gpt-5-nano": {
       "fields": {
         "context_length": 400000,
@@ -2661,42 +2721,6 @@
         "price_completion": "0.0000004",
         "price_image": null,
         "price_prompt": "0.00000005",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:openai/gpt-5-nano:batch": {
-      "fields": {
-        "context_length": 400000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: GPT-5 Nano (batch)",
-        "price_completion": "0.0000002",
-        "price_image": null,
-        "price_prompt": "0.000000025",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:openai/gpt-5-pro": {
-      "fields": {
-        "context_length": 400000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: GPT-5 Pro",
-        "price_completion": "0.00012",
-        "price_image": null,
-        "price_prompt": "0.000015",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:openai/gpt-5-pro:batch": {
-      "fields": {
-        "context_length": 400000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: GPT-5 Pro (batch)",
-        "price_completion": "0.00006",
-        "price_image": null,
-        "price_prompt": "0.0000075",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -3066,9 +3090,9 @@
         "context_length": 1050000,
         "modality": "text+image+file->text",
         "name": "OpenAI: GPT-5.6 Sol",
-        "price_completion": "0.00003",
+        "price_completion": "0.000033",
         "price_image": null,
-        "price_prompt": "0.000005",
+        "price_prompt": "0.0000055",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -3153,18 +3177,6 @@
         "price_completion": "0.000006",
         "price_image": null,
         "price_prompt": "0.000001",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:openai/gpt-5:batch": {
-      "fields": {
-        "context_length": 400000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: GPT-5 (batch)",
-        "price_completion": "0.000005",
-        "price_image": null,
-        "price_prompt": "0.000000625",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -3505,6 +3517,30 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
+    "model:openai/gpt-6.3-astra": {
+      "fields": {
+        "context_length": 1050000,
+        "modality": "text+image+file+audio->text",
+        "name": "OpenAI: GPT-6.3 Astra",
+        "price_completion": "0.00004",
+        "price_image": null,
+        "price_prompt": "0.000008",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:openai/gpt-6.3-astra:batch": {
+      "fields": {
+        "context_length": 1050000,
+        "modality": "text+image+file+audio->text",
+        "name": "OpenAI: GPT-6.3 Astra (batch)",
+        "price_completion": "0.00002",
+        "price_image": null,
+        "price_prompt": "0.000004",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
     "model:openai/gpt-audio": {
       "fields": {
         "context_length": 128000,
@@ -3601,42 +3637,6 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
-    "model:openai/o3": {
-      "fields": {
-        "context_length": 200000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: o3",
-        "price_completion": "0.000008",
-        "price_image": null,
-        "price_prompt": "0.000002",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:openai/o3-pro": {
-      "fields": {
-        "context_length": 200000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: o3 Pro",
-        "price_completion": "0.00008",
-        "price_image": null,
-        "price_prompt": "0.00002",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:openai/o3:batch": {
-      "fields": {
-        "context_length": 200000,
-        "modality": "text+image+file->text",
-        "name": "OpenAI: o3 (batch)",
-        "price_completion": "0.000004",
-        "price_image": null,
-        "price_prompt": "0.000001",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
     "model:openrouter/auto": {
       "fields": {
         "context_length": 2000000,
@@ -3729,18 +3729,6 @@
         "price_completion": "0.0000005",
         "price_image": null,
         "price_prompt": "0.00000007",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:particle-ai/particle-1:free": {
-      "fields": {
-        "context_length": 1048576,
-        "modality": "text+image->text",
-        "name": "Particle AI: Particle-1 (free)",
-        "price_completion": "0",
-        "price_image": null,
-        "price_prompt": "0",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -3918,9 +3906,9 @@
         "context_length": 262144,
         "modality": "text->text",
         "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-        "price_completion": "0.0000008",
+        "price_completion": "0.00000055",
         "price_image": null,
-        "price_prompt": "0.00000014",
+        "price_prompt": "0.00000009",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -3978,9 +3966,9 @@
         "context_length": 262144,
         "modality": "text->text",
         "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-        "price_completion": "0.00000028",
+        "price_completion": "0.0000006",
         "price_image": null,
-        "price_prompt": "0.00000007",
+        "price_prompt": "0.00000015",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4016,7 +4004,7 @@
         "name": "Qwen: Qwen3 Next 80B A3B Instruct",
         "price_completion": "0.0000011",
         "price_image": null,
-        "price_prompt": "0.0000001",
+        "price_prompt": "0.00000009",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4026,9 +4014,9 @@
         "context_length": 262144,
         "modality": "text+image->text",
         "name": "Qwen: Qwen3 VL 235B A22B Instruct",
-        "price_completion": "0.0000019",
+        "price_completion": "0.00000088",
         "price_image": null,
-        "price_prompt": "0.00000021",
+        "price_prompt": "0.0000002",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4081,6 +4069,18 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
+    "model:qwen/qwen3.5-27b:tee": {
+      "fields": {
+        "context_length": 262144,
+        "modality": "text+image+video->text",
+        "name": "Qwen: Qwen3.5-27B (TEE)",
+        "price_completion": "0.0000015",
+        "price_image": null,
+        "price_prompt": "0.00000018",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
     "model:qwen/qwen3.5-35b-a3b": {
       "fields": {
         "context_length": 262144,
@@ -4098,9 +4098,9 @@
         "context_length": 262144,
         "modality": "text+image+video->text",
         "name": "Qwen: Qwen3.5 397B A17B",
-        "price_completion": "0.0000036",
+        "price_completion": "0.000003",
         "price_image": null,
-        "price_prompt": "0.0000005",
+        "price_prompt": "0.00000045",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4110,9 +4110,9 @@
         "context_length": 262144,
         "modality": "text+image+video->text",
         "name": "Qwen: Qwen3.5-9B",
-        "price_completion": "0.000000125",
+        "price_completion": "0.000000121",
         "price_image": null,
-        "price_prompt": "0.000000085",
+        "price_prompt": "0.000000082",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4158,9 +4158,21 @@
         "context_length": 262144,
         "modality": "text+image+video->text",
         "name": "Qwen: Qwen3.6 27B",
-        "price_completion": "0.000002",
+        "price_completion": "0.00000243",
         "price_image": null,
-        "price_prompt": "0.00000025",
+        "price_prompt": "0.000000249",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:qwen/qwen3.6-27b:tee": {
+      "fields": {
+        "context_length": 262144,
+        "modality": "text+image+video->text",
+        "name": "Qwen: Qwen3.6 27B (TEE)",
+        "price_completion": "0.00000243",
+        "price_image": null,
+        "price_prompt": "0.000000249",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4170,9 +4182,9 @@
         "context_length": 262144,
         "modality": "text+image+video->text",
         "name": "Qwen: Qwen3.6 35B A3B",
-        "price_completion": "0.000000867",
+        "price_completion": "0.0000009",
         "price_image": null,
-        "price_prompt": "0.000000116",
+        "price_prompt": "0.00000012",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4230,9 +4242,9 @@
         "context_length": 1000000,
         "modality": "text+image->text",
         "name": "Qwen: Qwen3.7 Plus",
-        "price_completion": "0.00000128",
+        "price_completion": "0.0000008808",
         "price_image": null,
-        "price_prompt": "0.00000032",
+        "price_prompt": "0.0000002208",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4281,6 +4293,18 @@
         "price_completion": "0.000002",
         "price_image": null,
         "price_prompt": "0.00000016",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:qwen/qwen3.8-27b:tee": {
+      "fields": {
+        "context_length": 262144,
+        "modality": "text+image+video->text",
+        "name": "Qwen: Qwen3.8 27B (TEE)",
+        "price_completion": "0.00000125",
+        "price_image": null,
+        "price_prompt": "0.00000006",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4350,9 +4374,21 @@
         "context_length": 1048576,
         "modality": "text+image+video->text",
         "name": "Qwen: Qwen4 35B A3B",
-        "price_completion": "0.00000036",
+        "price_completion": "0.000000144",
         "price_image": null,
-        "price_prompt": "0.00000006",
+        "price_prompt": "0.000000024",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:qwen/qwen4-35b-a3b:tee": {
+      "fields": {
+        "context_length": 1048576,
+        "modality": "text+image+video->text",
+        "name": "Qwen: Qwen4 35B A3B (TEE)",
+        "price_completion": "0.000000175",
+        "price_image": null,
+        "price_prompt": "0.000000029",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4561,18 +4597,6 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
-    "model:stealth/tinsel-alpha": {
-      "fields": {
-        "context_length": 1048576,
-        "modality": "text+image+file+audio+video->text",
-        "name": "Tinsel Alpha",
-        "price_completion": "0",
-        "price_image": null,
-        "price_prompt": "0",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
     "model:stepfun/step-3.7-flash": {
       "fields": {
         "context_length": 256000,
@@ -4633,26 +4657,14 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
-    "model:tencent/hy3": {
-      "fields": {
-        "context_length": 262144,
-        "modality": "text->text",
-        "name": "Tencent: Hy3",
-        "price_completion": "0.000000528",
-        "price_image": null,
-        "price_prompt": "0.000000132",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
     "model:tencent/hy4": {
       "fields": {
         "context_length": 1048576,
         "modality": "text+image->text",
         "name": "Tencent: Hy4",
-        "price_completion": "0.000002501",
+        "price_completion": "0.0000012505",
         "price_image": null,
-        "price_prompt": "0.000000834",
+        "price_prompt": "0.000000417",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4665,18 +4677,6 @@
         "price_completion": "0.000000281",
         "price_image": null,
         "price_prompt": "0.00000007",
-        "price_request": null
-      },
-      "source_url": "https://openrouter.ai/api/v1/models"
-    },
-    "model:tencent/hy4-preview": {
-      "fields": {
-        "context_length": 1048576,
-        "modality": "text->text",
-        "name": "Tencent: Hy4 preview",
-        "price_completion": "0.000002501",
-        "price_image": null,
-        "price_prompt": "0.000000834",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4722,9 +4722,9 @@
         "context_length": 1048576,
         "modality": "text+image+audio->text",
         "name": "Thinking Machines: Inkling",
-        "price_completion": "0.00000405",
+        "price_completion": "0.000005",
         "price_image": null,
-        "price_prompt": "0.000001",
+        "price_prompt": "0.0000012",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4741,14 +4741,26 @@
       },
       "source_url": "https://openrouter.ai/api/v1/models"
     },
+    "model:thinkingmachines/inkling-2-mini:tee": {
+      "fields": {
+        "context_length": 262144,
+        "modality": "text+image->text",
+        "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "price_completion": "0.0000000965",
+        "price_image": null,
+        "price_prompt": "0.0000000241",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
     "model:thinkingmachines/inkling-2-small": {
       "fields": {
         "context_length": 1048576,
         "modality": "text+image->text",
         "name": "Thinking Machines: Inkling 2 Small",
-        "price_completion": "0.0000005",
+        "price_completion": "0.000001",
         "price_image": null,
-        "price_prompt": "0.00000015",
+        "price_prompt": "0.0000003",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -4974,9 +4986,9 @@
         "context_length": 1048576,
         "modality": "text+image+audio+video->text",
         "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-        "price_completion": "0.0000005",
+        "price_completion": "0.000001",
         "price_image": null,
-        "price_prompt": "0.00000025",
+        "price_prompt": "0.0000005",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5118,9 +5130,21 @@
         "context_length": 204800,
         "modality": "text->text",
         "name": "Z.ai: GLM 5.1",
-        "price_completion": "0.0000044",
+        "price_completion": "0.0000029524",
         "price_image": null,
-        "price_prompt": "0.0000014",
+        "price_prompt": "0.0000009394",
+        "price_request": null
+      },
+      "source_url": "https://openrouter.ai/api/v1/models"
+    },
+    "model:z-ai/glm-5.1:tee": {
+      "fields": {
+        "context_length": 202752,
+        "modality": "text->text",
+        "name": "Z.ai: GLM 5.1 (TEE)",
+        "price_completion": "0.00000295",
+        "price_image": null,
+        "price_prompt": "0.00000094",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5130,9 +5154,9 @@
         "context_length": 1048576,
         "modality": "text->text",
         "name": "Z.ai: GLM 5.2",
-        "price_completion": "0.0000058",
+        "price_completion": "0.00000242",
         "price_image": null,
-        "price_prompt": "0.000000007",
+        "price_prompt": "0.00000062",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5154,9 +5178,9 @@
         "context_length": 1048576,
         "modality": "text+image+video->text",
         "name": "Z.ai: GLM 5.3 Flash",
-        "price_completion": "0.0000005",
+        "price_completion": "0.00000024",
         "price_image": null,
-        "price_prompt": "0.00000015",
+        "price_prompt": "0.000000074",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5310,9 +5334,9 @@
         "context_length": 1048576,
         "modality": "text+image->text",
         "name": "DeepSeek: DeepSeek Flash Latest",
-        "price_completion": "0.0000002",
+        "price_completion": "0.00000026",
         "price_image": null,
-        "price_prompt": "0.00000002",
+        "price_prompt": "0.000000026",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5334,9 +5358,9 @@
         "context_length": 1048576,
         "modality": "text->text",
         "name": "DeepSeek: DeepSeek Pro Latest",
-        "price_completion": "0.0000044",
+        "price_completion": "0.00000164736",
         "price_image": null,
-        "price_prompt": "0.0000001307",
+        "price_prompt": "0.00000054912",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5418,9 +5442,9 @@
         "context_length": 1048576,
         "modality": "text+image+video->text",
         "name": "MoonshotAI: Kimi Latest",
-        "price_completion": "0.0000122894",
+        "price_completion": "0.0000159",
         "price_image": null,
-        "price_prompt": "0.0000001453",
+        "price_prompt": "0.000000192",
         "price_request": null
       },
       "source_url": "https://openrouter.ai/api/v1/models"
@@ -5440,7 +5464,7 @@
     "model:~openai/gpt-astra-latest": {
       "fields": {
         "context_length": 1050000,
-        "modality": "text+image+file->text",
+        "modality": "text+image+file+audio->text",
         "name": "OpenAI: GPT Astra Latest",
         "price_completion": "0.00004",
         "price_image": null,
@@ -5538,7 +5562,7 @@
         "context_length": 1048576,
         "modality": "text+image+video->text",
         "name": "Z.ai: GLM Flash Latest",
-        "price_completion": "0.0000000815",
+        "price_completion": "0.0000000784",
         "price_image": null,
         "price_prompt": "0.0000000356",
         "price_request": null
@@ -5571,5 +5595,5 @@
     }
   },
   "source_id": "ai-vendor-ledger",
-  "updated_at": "2026-12-06T01:37:57.671Z"
+  "updated_at": "2026-12-13T08:30:14.174Z"
 }
