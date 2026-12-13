@@ -3,9 +3,41 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-13T09:21:29.525Z</updated>
+  <updated>2026-12-13T09:46:32.413Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:deal-audit-ledger:df35c1f9b3499db7a6ffc54f4291234522ad923f4663773e35daa6a34665f2d6</id>
+    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [변경] deal:11530:20260926:구로동:1269:중앙하이츠(1269):82.3019:2:92900 · cdealDay</title>
+    <updated>2026-12-13T09:46:32.413Z</updated>
+    <category term="deal-audit-ledger"/>
+    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
+    <content type="text">{&quot;after&quot;:&quot;26.12.12&quot;,&quot;before&quot;:&quot;&quot;,&quot;chain_hash&quot;:&quot;df35c1f9b3499db7a6ffc54f4291234522ad923f4663773e35daa6a34665f2d6&quot;,&quot;content_hash&quot;:&quot;133ff204e2519a7cc8ba62d4a47c5530193bd9214860eeec3ed147cc36a7d4c3&quot;,&quot;entity_id&quot;:&quot;deal:11530:20260926:구로동:1269:중앙하이츠(1269):82.3019:2:92900&quot;,&quot;field&quot;:&quot;cdealDay&quot;,&quot;observed_at&quot;:&quot;2026-12-13T09:46:32.413Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:deal-audit-ledger:0d2109fefbd68f128204b9d14baf80b55c7bcbc3a7cdb40fed380d7fcd3643d3</id>
+    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [변경] deal:11530:20260926:구로동:1269:중앙하이츠(1269):82.3019:2:92900 · cdealType</title>
+    <updated>2026-12-13T09:46:32.413Z</updated>
+    <category term="deal-audit-ledger"/>
+    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
+    <content type="text">{&quot;after&quot;:&quot;O&quot;,&quot;before&quot;:&quot;&quot;,&quot;chain_hash&quot;:&quot;0d2109fefbd68f128204b9d14baf80b55c7bcbc3a7cdb40fed380d7fcd3643d3&quot;,&quot;content_hash&quot;:&quot;e6404643f12ba33e09fff4d6466f5c9a6cc62ee1884ca07958e93c4d7e1a1aac&quot;,&quot;entity_id&quot;:&quot;deal:11530:20260926:구로동:1269:중앙하이츠(1269):82.3019:2:92900&quot;,&quot;field&quot;:&quot;cdealType&quot;,&quot;observed_at&quot;:&quot;2026-12-13T09:46:32.413Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:deal-audit-ledger:9754aaf0be36195648dd22be0735bcec437726a49b82110e976b5e8e4f7c6b2d</id>
+    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [변경] deal:11590:20261024:사당동:1161:이수푸르지오더프레티움:84.9945:5:228000 · cdealDay</title>
+    <updated>2026-12-13T09:46:32.413Z</updated>
+    <category term="deal-audit-ledger"/>
+    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
+    <content type="text">{&quot;after&quot;:&quot;26.12.12&quot;,&quot;before&quot;:&quot;&quot;,&quot;chain_hash&quot;:&quot;9754aaf0be36195648dd22be0735bcec437726a49b82110e976b5e8e4f7c6b2d&quot;,&quot;content_hash&quot;:&quot;1b4ef36b23db52f7e08c4f20e6a602fc451a0869355d13473fea828be2f624af&quot;,&quot;entity_id&quot;:&quot;deal:11590:20261024:사당동:1161:이수푸르지오더프레티움:84.9945:5:228000&quot;,&quot;field&quot;:&quot;cdealDay&quot;,&quot;observed_at&quot;:&quot;2026-12-13T09:46:32.413Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:deal-audit-ledger:23a296e5bde3e19d77d5c921bd6d037cf0350ae54d4c96fece301418572692c8</id>
+    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [변경] deal:11590:20261024:사당동:1161:이수푸르지오더프레티움:84.9945:5:228000 · cdealType</title>
+    <updated>2026-12-13T09:46:32.413Z</updated>
+    <category term="deal-audit-ledger"/>
+    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
+    <content type="text">{&quot;after&quot;:&quot;O&quot;,&quot;before&quot;:&quot;&quot;,&quot;chain_hash&quot;:&quot;23a296e5bde3e19d77d5c921bd6d037cf0350ae54d4c96fece301418572692c8&quot;,&quot;content_hash&quot;:&quot;e70dc06cd867fb00741eadfaf73e7fb410bb1d5a71718c4431d6d176cde4224d&quot;,&quot;entity_id&quot;:&quot;deal:11590:20261024:사당동:1161:이수푸르지오더프레티움:84.9945:5:228000&quot;,&quot;field&quot;:&quot;cdealType&quot;,&quot;observed_at&quot;:&quot;2026-12-13T09:46:32.413Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:7dfcce7a71431d03f9104cf27208a7fe7c9ad44e8c09c185734925dd5ab26b2d</id>
     <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [변경] job:anthropic:5474013008 · title</title>
@@ -237,38 +269,6 @@
     <category term="ai-vendor-ledger"/>
     <link href="https://openrouter.ai/api/v1/models"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;context_length&quot;:1048576,&quot;modality&quot;:&quot;text-&gt;text&quot;,&quot;name&quot;:&quot;Tencent: Hy4 preview&quot;,&quot;price_completion&quot;:&quot;0.000002501&quot;,&quot;price_image&quot;:null,&quot;price_prompt&quot;:&quot;0.000000834&quot;,&quot;price_request&quot;:null},&quot;chain_hash&quot;:&quot;f6d5f0164fd92178cd516de516fc662acedd5d9fa9021668e3c0a78019f3594d&quot;,&quot;content_hash&quot;:&quot;30e94e82308677664ffbc8c374c4a57bf01bd5d9b94c38c0009edad510d78d58&quot;,&quot;entity_id&quot;:&quot;model:tencent/hy4-preview&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:30:14.174Z&quot;,&quot;source_url&quot;:&quot;https://openrouter.ai/api/v1/models&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:deal-audit-ledger:1e745a79b8224cf27cd2e4f208985c9b28f559b5b35861ee076293682b3e4b14</id>
-    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [신규] deal:11680:20261111:개포동:12:성원대치2단지아파트:49.86:7:202000</title>
-    <updated>2026-12-12T11:58:17.335Z</updated>
-    <category term="deal-audit-ledger"/>
-    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
-    <content type="text">{&quot;after&quot;:{&quot;LAWD_CD&quot;:&quot;11680&quot;,&quot;_chronicle_window_date&quot;:&quot;2026-11-11&quot;,&quot;aptDong&quot;:&quot;&quot;,&quot;aptNm&quot;:&quot;성원대치2단지아파트&quot;,&quot;aptSeq&quot;:&quot;11680-280&quot;,&quot;bonbun&quot;:&quot;0012&quot;,&quot;bubun&quot;:&quot;0000&quot;,&quot;buildYear&quot;:&quot;1992&quot;,&quot;buyerGbn&quot;:&quot;개인&quot;,&quot;cdealDay&quot;:&quot;&quot;,&quot;cdealType&quot;:&quot;&quot;,&quot;dealAmount&quot;:&quot;202,000&quot;,&quot;dealDay&quot;:&quot;11&quot;,&quot;dealMonth&quot;:&quot;11&quot;,&quot;dealYear&quot;:&quot;2026&quot;,&quot;dealingGbn&quot;:&quot;중개거래&quot;,&quot;estateAgentSggNm&quot;:&quot;서울 강남구&quot;,&quot;excluUseAr&quot;:&quot;49.86&quot;,&quot;floor&quot;:&quot;7&quot;,&quot;jibun&quot;:&quot;12&quot;,&quot;landCd&quot;:&quot;1&quot;,&quot;landLeaseholdGbn&quot;:&quot;N&quot;,&quot;rgstDate&quot;:&quot;&quot;,&quot;roadNm&quot;:&quot;개포로109길&quot;,&quot;roadNmBonbun&quot;:&quot;00009&quot;,&quot;roadNmBubun&quot;:&quot;00000&quot;,&quot;roadNmCd&quot;:&quot;4166040&quot;,&quot;roadNmSeq&quot;:&quot;01&quot;,&quot;roadNmSggCd&quot;:&quot;11680&quot;,&quot;roadNmbCd&quot;:&quot;0&quot;,&quot;sggCd&quot;:&quot;11680&quot;,&quot;slerGbn&quot;:&quot;개인&quot;,&quot;umdCd&quot;:&quot;10300&quot;,&quot;umdNm&quot;:&quot;개포동&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1e745a79b8224cf27cd2e4f208985c9b28f559b5b35861ee076293682b3e4b14&quot;,&quot;content_hash&quot;:&quot;754deea3804a463a3c4b92665cf9360a9b20ea6dd1c07e2d3edf9e7d020d9466&quot;,&quot;entity_id&quot;:&quot;deal:11680:20261111:개포동:12:성원대치2단지아파트:49.86:7:202000&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-12T11:58:17.335Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:deal-audit-ledger:60c2e989e99fc51c6fe7559030eaca901ff85d3674ccb3fdace2d8db5acb54af</id>
-    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [신규] deal:11680:20261113:대치동:316:은마:76.79:9:316000</title>
-    <updated>2026-12-12T11:58:17.335Z</updated>
-    <category term="deal-audit-ledger"/>
-    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
-    <content type="text">{&quot;after&quot;:{&quot;LAWD_CD&quot;:&quot;11680&quot;,&quot;_chronicle_window_date&quot;:&quot;2026-11-13&quot;,&quot;aptDong&quot;:&quot;&quot;,&quot;aptNm&quot;:&quot;은마&quot;,&quot;aptSeq&quot;:&quot;11680-218&quot;,&quot;bonbun&quot;:&quot;0316&quot;,&quot;bubun&quot;:&quot;0000&quot;,&quot;buildYear&quot;:&quot;1979&quot;,&quot;buyerGbn&quot;:&quot;개인&quot;,&quot;cdealDay&quot;:&quot;&quot;,&quot;cdealType&quot;:&quot;&quot;,&quot;dealAmount&quot;:&quot;316,000&quot;,&quot;dealDay&quot;:&quot;13&quot;,&quot;dealMonth&quot;:&quot;11&quot;,&quot;dealYear&quot;:&quot;2026&quot;,&quot;dealingGbn&quot;:&quot;중개거래&quot;,&quot;estateAgentSggNm&quot;:&quot;서울 강남구&quot;,&quot;excluUseAr&quot;:&quot;76.79&quot;,&quot;floor&quot;:&quot;9&quot;,&quot;jibun&quot;:&quot;316&quot;,&quot;landCd&quot;:&quot;1&quot;,&quot;landLeaseholdGbn&quot;:&quot;N&quot;,&quot;rgstDate&quot;:&quot;&quot;,&quot;roadNm&quot;:&quot;삼성로&quot;,&quot;roadNmBonbun&quot;:&quot;00212&quot;,&quot;roadNmBubun&quot;:&quot;00000&quot;,&quot;roadNmCd&quot;:&quot;3122005&quot;,&quot;roadNmSeq&quot;:&quot;04&quot;,&quot;roadNmSggCd&quot;:&quot;11680&quot;,&quot;roadNmbCd&quot;:&quot;0&quot;,&quot;sggCd&quot;:&quot;11680&quot;,&quot;slerGbn&quot;:&quot;개인&quot;,&quot;umdCd&quot;:&quot;10600&quot;,&quot;umdNm&quot;:&quot;대치동&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;60c2e989e99fc51c6fe7559030eaca901ff85d3674ccb3fdace2d8db5acb54af&quot;,&quot;content_hash&quot;:&quot;3a6e734c14b529a746d967eb2474f2890dac1028c9bf449f5658a2b2a2ea073f&quot;,&quot;entity_id&quot;:&quot;deal:11680:20261113:대치동:316:은마:76.79:9:316000&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-12T11:58:17.335Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:deal-audit-ledger:43db6afc3c8dc2a03658763f4bc45699444e87d035b8fe86145942ad48fb4eb3</id>
-    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [신규] deal:11680:20261114:논현동:252-1:두산위브1단지:84.993:2:207000</title>
-    <updated>2026-12-12T11:58:17.335Z</updated>
-    <category term="deal-audit-ledger"/>
-    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
-    <content type="text">{&quot;after&quot;:{&quot;LAWD_CD&quot;:&quot;11680&quot;,&quot;_chronicle_window_date&quot;:&quot;2026-11-14&quot;,&quot;aptDong&quot;:&quot;&quot;,&quot;aptNm&quot;:&quot;두산위브1단지&quot;,&quot;aptSeq&quot;:&quot;11680-558&quot;,&quot;bonbun&quot;:&quot;0252&quot;,&quot;bubun&quot;:&quot;0001&quot;,&quot;buildYear&quot;:&quot;2004&quot;,&quot;buyerGbn&quot;:&quot;개인&quot;,&quot;cdealDay&quot;:&quot;&quot;,&quot;cdealType&quot;:&quot;&quot;,&quot;dealAmount&quot;:&quot;207,000&quot;,&quot;dealDay&quot;:&quot;14&quot;,&quot;dealMonth&quot;:&quot;11&quot;,&quot;dealYear&quot;:&quot;2026&quot;,&quot;dealingGbn&quot;:&quot;중개거래&quot;,&quot;estateAgentSggNm&quot;:&quot;서울 강남구&quot;,&quot;excluUseAr&quot;:&quot;84.993&quot;,&quot;floor&quot;:&quot;2&quot;,&quot;jibun&quot;:&quot;252-1&quot;,&quot;landCd&quot;:&quot;1&quot;,&quot;landLeaseholdGbn&quot;:&quot;N&quot;,&quot;rgstDate&quot;:&quot;&quot;,&quot;roadNm&quot;:&quot;학동로46길&quot;,&quot;roadNmBonbun&quot;:&quot;00038&quot;,&quot;roadNmBubun&quot;:&quot;00000&quot;,&quot;roadNmCd&quot;:&quot;4166802&quot;,&quot;roadNmSeq&quot;:&quot;01&quot;,&quot;roadNmSggCd&quot;:&quot;11680&quot;,&quot;roadNmbCd&quot;:&quot;0&quot;,&quot;sggCd&quot;:&quot;11680&quot;,&quot;slerGbn&quot;:&quot;개인&quot;,&quot;umdCd&quot;:&quot;10800&quot;,&quot;umdNm&quot;:&quot;논현동&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;43db6afc3c8dc2a03658763f4bc45699444e87d035b8fe86145942ad48fb4eb3&quot;,&quot;content_hash&quot;:&quot;e5754e1c936d997edeeb37144f5d6cfc98ce716dfbe3f81cd8677c092991ab8e&quot;,&quot;entity_id&quot;:&quot;deal:11680:20261114:논현동:252-1:두산위브1단지:84.993:2:207000&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-12T11:58:17.335Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:deal-audit-ledger:d129977130cf30e22850dad47f999aa265d1ec172917d835ad1bd7e07530e4ea</id>
-    <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [신규] deal:11680:20261116:압구정동:369-1:현대1차(12132122313233동):131.48:3:615000</title>
-    <updated>2026-12-12T11:58:17.335Z</updated>
-    <category term="deal-audit-ledger"/>
-    <link href="http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"/>
-    <content type="text">{&quot;after&quot;:{&quot;LAWD_CD&quot;:&quot;11680&quot;,&quot;_chronicle_window_date&quot;:&quot;2026-11-16&quot;,&quot;aptDong&quot;:&quot;&quot;,&quot;aptNm&quot;:&quot;현대1차(12,13,21,22,31,32,33동)&quot;,&quot;aptSeq&quot;:&quot;11680-415&quot;,&quot;bonbun&quot;:&quot;0369&quot;,&quot;bubun&quot;:&quot;0001&quot;,&quot;buildYear&quot;:&quot;1976&quot;,&quot;buyerGbn&quot;:&quot;개인&quot;,&quot;cdealDay&quot;:&quot;&quot;,&quot;cdealType&quot;:&quot;&quot;,&quot;dealAmount&quot;:&quot;615,000&quot;,&quot;dealDay&quot;:&quot;16&quot;,&quot;dealMonth&quot;:&quot;11&quot;,&quot;dealYear&quot;:&quot;2026&quot;,&quot;dealingGbn&quot;:&quot;중개거래&quot;,&quot;estateAgentSggNm&quot;:&quot;서울 강남구&quot;,&quot;excluUseAr&quot;:&quot;131.48&quot;,&quot;floor&quot;:&quot;3&quot;,&quot;jibun&quot;:&quot;369-1&quot;,&quot;landCd&quot;:&quot;1&quot;,&quot;landLeaseholdGbn&quot;:&quot;N&quot;,&quot;rgstDate&quot;:&quot;&quot;,&quot;roadNm&quot;:&quot;압구정로29길&quot;,&quot;roadNmBonbun&quot;:&quot;00071&quot;,&quot;roadNmBubun&quot;:&quot;00000&quot;,&quot;roadNmCd&quot;:&quot;4166514&quot;,&quot;roadNmSeq&quot;:&quot;01&quot;,&quot;roadNmSggCd&quot;:&quot;11680&quot;,&quot;roadNmbCd&quot;:&quot;0&quot;,&quot;sggCd&quot;:&quot;11680&quot;,&quot;slerGbn&quot;:&quot;개인&quot;,&quot;umdCd&quot;:&quot;11000&quot;,&quot;umdNm&quot;:&quot;압구정동&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;d129977130cf30e22850dad47f999aa265d1ec172917d835ad1bd7e07530e4ea&quot;,&quot;content_hash&quot;:&quot;39f61c2a58decdf93ccc76afe2a5d13c84a2d50ca62dde94d3b2216fda294aa3&quot;,&quot;entity_id&quot;:&quot;deal:11680:20261116:압구정동:369-1:현대1차(12132122313233동):131.48:3:615000&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-12T11:58:17.335Z&quot;,&quot;source_url&quot;:&quot;http://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:deal-audit-ledger:d5e34831eda04d03a1795572003335511b12d0777ff36f5a06272615c3606ce4</id>
