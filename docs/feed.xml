@@ -3,9 +3,25 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-13T08:30:14.174Z</updated>
+  <updated>2026-12-13T08:54:29.772Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:21e1afbbd657a6bfaef30be4885c6ba15002f85263e15a4b952a1489c23754a3</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-13T08:54:29.772Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:650729,&quot;before&quot;:653498,&quot;chain_hash&quot;:&quot;21e1afbbd657a6bfaef30be4885c6ba15002f85263e15a4b952a1489c23754a3&quot;,&quot;content_hash&quot;:&quot;13883a6b3214f6b34f2e578dde8bd104ebd5fd1a5f96ca3d77fa60da38e3779f&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:54:29.772Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:b09b89f660fe0ab148ebcdac76d69fbd4fd52043283843315985ce213d3a836e</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-13T08:54:29.772Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;d9ee065f84f32487d3c94b41c5b7625a280e2ce3dd4683201a3fa69417aed11c&quot;,&quot;before&quot;:&quot;d96fc7469dec5efea541396b656cf97c41c92f6940a76fb196dc3e9c708eecc3&quot;,&quot;chain_hash&quot;:&quot;b09b89f660fe0ab148ebcdac76d69fbd4fd52043283843315985ce213d3a836e&quot;,&quot;content_hash&quot;:&quot;1db657f19583230aa51cb15a467f217c2e8fc1d8890b4de1eebee1cf9a5eaf9a&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-13T08:54:29.772Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:ai-vendor-ledger:3ae0f7aaec3afb2d299d112b961240a4f19979fcd120a78590e20f34b86e8e0b</id>
     <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [변경] model:~deepseek/deepseek-pro-latest · price_prompt</title>
@@ -501,22 +517,6 @@
     <category term="consent-census"/>
     <link href="https://daum.net/llms.txt"/>
     <content type="text">{&quot;after&quot;:&quot;d96fc7469dec5efea541396b656cf97c41c92f6940a76fb196dc3e9c708eecc3&quot;,&quot;before&quot;:&quot;8d626499358567cc1c71f051e3fc24924d89ad0ff69aeaa3f74f6b78a4049ffd&quot;,&quot;chain_hash&quot;:&quot;09d6064d5a5368f2add729b5ea242939e84ff2601b0b2eb0ff52857dbb59228c&quot;,&quot;content_hash&quot;:&quot;0d0079e6db03f875422ae8ec15d1e76cafea3b8efb3d55d95ddb84f1a77778c0&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-12T10:46:19.884Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:444cec4494a294876ec3848ba569f33aca70e2b322b50b12c3b848f7867881f9</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body_sha256</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;e468186aecca926921a597e3b593f101d82741e04874f7f723007d47adb3b1e8&quot;,&quot;chain_hash&quot;:&quot;444cec4494a294876ec3848ba569f33aca70e2b322b50b12c3b848f7867881f9&quot;,&quot;content_hash&quot;:&quot;26f53b3e8dd5385864ca1bd64ecf65bbb8fc003cbfa29140ec3112f6f5e57f58&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:3bc50d7b4cf45c4329a5dfd19b5e6949099230cd185ab87ef8fc853be3b1dca7</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Amazonbot</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;3bc50d7b4cf45c4329a5dfd19b5e6949099230cd185ab87ef8fc853be3b1dca7&quot;,&quot;content_hash&quot;:&quot;674ff4b2a02db826413a47df4c7e1487a5fa0c654a91d09f7e4062a95fb8d618&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:72068a84536352cf61b7e717cedb2cd096b7497123355dd17ce0b5c406878e44</id>
