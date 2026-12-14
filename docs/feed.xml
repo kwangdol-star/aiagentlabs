@@ -3,9 +3,25 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-13T09:46:32.413Z</updated>
+  <updated>2026-12-14T09:13:40.220Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:1bc12c5750d897e1adb09ac8a84ee9b0683a38e0390fc6e6bfdedd868ad084b5</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-14T09:13:40.220Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:643617,&quot;before&quot;:650729,&quot;chain_hash&quot;:&quot;1bc12c5750d897e1adb09ac8a84ee9b0683a38e0390fc6e6bfdedd868ad084b5&quot;,&quot;content_hash&quot;:&quot;e9881ad6244d1fbf0f60456f62b7482ad23a4a6c987e1476e0d424ee7879cb74&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-14T09:13:40.220Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:91445931c163b10147eb313527604d69512fb663bd7a93fed7604443ef5a1542</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-14T09:13:40.220Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;3fa7f5597d201ba4011c42aa7003bb8eea73492b287de022364f4790c8e6afe3&quot;,&quot;before&quot;:&quot;d9ee065f84f32487d3c94b41c5b7625a280e2ce3dd4683201a3fa69417aed11c&quot;,&quot;chain_hash&quot;:&quot;91445931c163b10147eb313527604d69512fb663bd7a93fed7604443ef5a1542&quot;,&quot;content_hash&quot;:&quot;cb351397b4cf843a3b762d1ab6b8cbbceee89070cd0a5f5f1fa18954231c171b&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-14T09:13:40.220Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:deal-audit-ledger:df35c1f9b3499db7a6ffc54f4291234522ad923f4663773e35daa6a34665f2d6</id>
     <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [변경] deal:11530:20260926:구로동:1269:중앙하이츠(1269):82.3019:2:92900 · cdealDay</title>
@@ -517,22 +533,6 @@
     <category term="consent-census"/>
     <link href="https://daum.net/llms.txt"/>
     <content type="text">{&quot;after&quot;:&quot;d96fc7469dec5efea541396b656cf97c41c92f6940a76fb196dc3e9c708eecc3&quot;,&quot;before&quot;:&quot;8d626499358567cc1c71f051e3fc24924d89ad0ff69aeaa3f74f6b78a4049ffd&quot;,&quot;chain_hash&quot;:&quot;09d6064d5a5368f2add729b5ea242939e84ff2601b0b2eb0ff52857dbb59228c&quot;,&quot;content_hash&quot;:&quot;0d0079e6db03f875422ae8ec15d1e76cafea3b8efb3d55d95ddb84f1a77778c0&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-12T10:46:19.884Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:72068a84536352cf61b7e717cedb2cd096b7497123355dd17ce0b5c406878e44</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Applebot-Extended</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;72068a84536352cf61b7e717cedb2cd096b7497123355dd17ce0b5c406878e44&quot;,&quot;content_hash&quot;:&quot;50a88b8171d73477ac6983f9fe0db3052b7b4251670482f9b27612c8f07ac747&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:7f1cd7bdb894b5bb819f8d20fa2c5f23f22384d3ee3872943993151b4443d32b</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Bytespider</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;7f1cd7bdb894b5bb819f8d20fa2c5f23f22384d3ee3872943993151b4443d32b&quot;,&quot;content_hash&quot;:&quot;4145cf2da7909db50bb5f8a3de100fe83ddbeac9dd557077a4bc693e368f3989&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:897de9bfc8078853d59159b794b08b086b5b70ca97b4455f926a0e2d913d6d7f</id>

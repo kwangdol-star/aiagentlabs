@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:consent-census</id>
   <title>Agent-Web 동의 센서스 — robots.txt·llms.txt</title>
-  <updated>2026-12-13T08:54:29.772Z</updated>
+  <updated>2026-12-14T09:13:40.220Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:consent-census:91445931c163b10147eb313527604d69512fb663bd7a93fed7604443ef5a1542</id>
+    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-14T09:13:40.220Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;3fa7f5597d201ba4011c42aa7003bb8eea73492b287de022364f4790c8e6afe3&quot;,&quot;before&quot;:&quot;d9ee065f84f32487d3c94b41c5b7625a280e2ce3dd4683201a3fa69417aed11c&quot;,&quot;chain_hash&quot;:&quot;91445931c163b10147eb313527604d69512fb663bd7a93fed7604443ef5a1542&quot;,&quot;content_hash&quot;:&quot;cb351397b4cf843a3b762d1ab6b8cbbceee89070cd0a5f5f1fa18954231c171b&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-14T09:13:40.220Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:1bc12c5750d897e1adb09ac8a84ee9b0683a38e0390fc6e6bfdedd868ad084b5</id>
+    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-14T09:13:40.220Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:643617,&quot;before&quot;:650729,&quot;chain_hash&quot;:&quot;1bc12c5750d897e1adb09ac8a84ee9b0683a38e0390fc6e6bfdedd868ad084b5&quot;,&quot;content_hash&quot;:&quot;e9881ad6244d1fbf0f60456f62b7482ad23a4a6c987e1476e0d424ee7879cb74&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-14T09:13:40.220Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:consent-census:b09b89f660fe0ab148ebcdac76d69fbd4fd52043283843315985ce213d3a836e</id>
     <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
@@ -339,19 +353,5 @@
     <updated>2026-12-11T10:35:05.850Z</updated>
     <link href="https://daum.net/llms.txt"/>
     <content type="text">{&quot;after&quot;:&quot;8d626499358567cc1c71f051e3fc24924d89ad0ff69aeaa3f74f6b78a4049ffd&quot;,&quot;before&quot;:&quot;47c9ddf38e5738c37e70c3ddbae766e8b4a63eef194a6cb316196b3649933152&quot;,&quot;chain_hash&quot;:&quot;cab1cb6ad9888be8127fa34794debb29d3318abda47984cc4137ea5e92856016&quot;,&quot;content_hash&quot;:&quot;10a8988437adf3a17424663453c681118f46cc816dc71042498d179a2de16d5a&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:229b51f2f499d6aee31e315aed8ff0f651f02244f001800412890be1cdaa8a9f</id>
-    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <link href="https://daum.net/llms.txt"/>
-    <content type="text">{&quot;after&quot;:649327,&quot;before&quot;:652677,&quot;chain_hash&quot;:&quot;229b51f2f499d6aee31e315aed8ff0f651f02244f001800412890be1cdaa8a9f&quot;,&quot;content_hash&quot;:&quot;6cde0db345c7f7e61ad4aaf7b8ece60ea04d5164d0133d7843484cc6cae22e8f&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:264f51f4289f2c7b9f59165755453a8d093957fd2b8ed0409c3e61023145142c</id>
-    <title>[변경] probe:substack.com:robots-txt · status</title>
-    <updated>2026-12-10T09:04:23.859Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;264f51f4289f2c7b9f59165755453a8d093957fd2b8ed0409c3e61023145142c&quot;,&quot;content_hash&quot;:&quot;1c54d8fc302bcd4c405ddfba22b658adb90c55ad29609a6d8d16dc268c9f4af7&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-10T09:04:23.859Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
   </entry>
 </feed>
