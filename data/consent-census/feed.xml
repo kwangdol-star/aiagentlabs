@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:consent-census</id>
   <title>Agent-Web 동의 센서스 — robots.txt·llms.txt</title>
-  <updated>2026-12-14T09:13:40.220Z</updated>
+  <updated>2026-12-15T15:09:44.695Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:consent-census:437ea8af92230748489f0c863437a551b96c94d303bb9e6ebe9efce66c04ed09</id>
+    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-15T15:09:44.695Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;2d3ac2b72e1a00c27ea1c16799089d44951c7e2e3b0984200278f1d7d457eec1&quot;,&quot;before&quot;:&quot;3fa7f5597d201ba4011c42aa7003bb8eea73492b287de022364f4790c8e6afe3&quot;,&quot;chain_hash&quot;:&quot;437ea8af92230748489f0c863437a551b96c94d303bb9e6ebe9efce66c04ed09&quot;,&quot;content_hash&quot;:&quot;774f68dfd35b485edaea15269df5b0d99a4c9d17dc51342be3759afed521c8d3&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-15T15:09:44.695Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:b17d714372b4c7e51c2ef897ed9ebe0721a7fa7d8e6e251001f57b944f89fa95</id>
+    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-15T15:09:44.695Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:642790,&quot;before&quot;:643617,&quot;chain_hash&quot;:&quot;b17d714372b4c7e51c2ef897ed9ebe0721a7fa7d8e6e251001f57b944f89fa95&quot;,&quot;content_hash&quot;:&quot;8ae14b007765ffa74f8083e3a36a82c1f88ab65e45d3b0629ac642c0c6f34988&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-15T15:09:44.695Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:consent-census:91445931c163b10147eb313527604d69512fb663bd7a93fed7604443ef5a1542</id>
     <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
@@ -339,19 +353,5 @@
     <updated>2026-12-11T10:35:05.850Z</updated>
     <link href="https://hankyung.com/robots.txt"/>
     <content type="text">{&quot;after&quot;:&quot;User-agent: dotbot\r\nDisallow: /\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-BA\r\nDisallow: /\r\n\r\nUser-agent: *\r\nDisallow: /ad/\r\nDisallow: /cp/\r\nDisallow: /html/\r\nDisallow: /test/\r\nDisallow: /include/\r\nDisallow: /pdsdata/\r\nDisallow: /print/\r\nDisallow: /email/\r\nDisallow: /article/download/\r\nDisallow: /api/\r\nDisallow: /app-data/\r\nDisallow: /ext-api/\r\nDisallow: /action/\r\nDisallow: /pageviews/\r\nDisallow: /tag/\r\n\r\n\r\nSitemap: https://www.hankyung.com/sitemap/latest-article.xml\r\nSitemap: https://www.hankyung.com/sitemap/daily-article.xml&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;476c2774ec0f165919ae322382d25901cc2ebe1777882c8580a0ec40321f5793&quot;,&quot;content_hash&quot;:&quot;094be5bd1195c98ec8759e796b9dd18a8936321a9fc6bab9136b4e8a4e6f8cb8&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:802edcd2f87471743236113bc3fdcd87706c54a5f7e58b3414f4a5d516fde06d</id>
-    <title>[변경] probe:hankyung.com:llms-txt · status</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <link href="https://hankyung.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:404,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;802edcd2f87471743236113bc3fdcd87706c54a5f7e58b3414f4a5d516fde06d&quot;,&quot;content_hash&quot;:&quot;f97da2b4336a17c1d36235e1a36e5a5f64c861fe246e63514157529ccb148ade&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:cab1cb6ad9888be8127fa34794debb29d3318abda47984cc4137ea5e92856016</id>
-    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
-    <updated>2026-12-11T10:35:05.850Z</updated>
-    <link href="https://daum.net/llms.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;8d626499358567cc1c71f051e3fc24924d89ad0ff69aeaa3f74f6b78a4049ffd&quot;,&quot;before&quot;:&quot;47c9ddf38e5738c37e70c3ddbae766e8b4a63eef194a6cb316196b3649933152&quot;,&quot;chain_hash&quot;:&quot;cab1cb6ad9888be8127fa34794debb29d3318abda47984cc4137ea5e92856016&quot;,&quot;content_hash&quot;:&quot;10a8988437adf3a17424663453c681118f46cc816dc71042498d179a2de16d5a&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-11T10:35:05.850Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
   </entry>
 </feed>
