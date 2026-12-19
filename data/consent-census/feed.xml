@@ -2,8 +2,288 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:consent-census</id>
   <title>Agent-Web 동의 센서스 — robots.txt·llms.txt</title>
-  <updated>2026-12-18T23:55:45.417Z</updated>
+  <updated>2026-12-19T23:24:46.851Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:consent-census:23e192143c68592ce0498ee3e65eca5c0983886106f70cb248090f21ab1e6717</id>
+    <title>[변경] probe:substack.com:robots-txt · status</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;23e192143c68592ce0498ee3e65eca5c0983886106f70cb248090f21ab1e6717&quot;,&quot;content_hash&quot;:&quot;9846fa08d975f03f3d11f1034137606f9af6e93d6f79b83e9a459b8efb7f81aa&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:952ef4f1486d46e064622bc3eb76dd725a457f67175529365e1cae958a50beb3</id>
+    <title>[변경] probe:substack.com:robots-txt · content_type</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;952ef4f1486d46e064622bc3eb76dd725a457f67175529365e1cae958a50beb3&quot;,&quot;content_hash&quot;:&quot;5a4e154d034ec2f0ca75499ed29d3af3a66a783851103fcb7b83efe35819cdf0&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:cb05fd3e949b353bba14067db9db4360b168cdb1b8f85564ceba8f1870c0f7bb</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:meta-externalagent</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;cb05fd3e949b353bba14067db9db4360b168cdb1b8f85564ceba8f1870c0f7bb&quot;,&quot;content_hash&quot;:&quot;1f037bd902b958047c502e336df366278a85ab033bfed1df44cdebdb8697a517&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:43d369ba4d2cdfda773092a1d63ecc082c0a81bcc55f41c16a5eed8d3b00cada</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:anthropic-ai</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;43d369ba4d2cdfda773092a1d63ecc082c0a81bcc55f41c16a5eed8d3b00cada&quot;,&quot;content_hash&quot;:&quot;cb8465963af91ac5789d070b25ea819488462052c5119317c8068cf45046fef8&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:21de00fd8be7abb13a4ce1af15f59aa99c671f1b067e88ab1e2bd93a2b5771a2</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:PerplexityBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;21de00fd8be7abb13a4ce1af15f59aa99c671f1b067e88ab1e2bd93a2b5771a2&quot;,&quot;content_hash&quot;:&quot;08832ab48bf8bb987d39b59f501001a334b6a0c109b65070159169cad27f1f87&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:672d670b79dd28090d6bf0932cfe31701928ccbdf6a8cfdc044c8fb3c893c9b1</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:OAI-SearchBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;672d670b79dd28090d6bf0932cfe31701928ccbdf6a8cfdc044c8fb3c893c9b1&quot;,&quot;content_hash&quot;:&quot;4ccad63c38947ade10a726aa38b8a50313b45529f286646545faaa68841dab49&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:OAI-SearchBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:00a6e458ba5cb4d14322e9c177a3b59cd4b4360e9e3fabc894b0b476c2c2c592</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:Google-Extended</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;00a6e458ba5cb4d14322e9c177a3b59cd4b4360e9e3fabc894b0b476c2c2c592&quot;,&quot;content_hash&quot;:&quot;f5094669c4a4fe89a90402ce9c6121a43e391811c02efea873d3f76a2307c033&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Google-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:bb3987c77b273dba062886cb53baac0786036442c6687a463076b43bb6ccbe93</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:GPTBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;bb3987c77b273dba062886cb53baac0786036442c6687a463076b43bb6ccbe93&quot;,&quot;content_hash&quot;:&quot;e166c5de8abd9b907d03c187338b6c8442bf595d9f9e37c0c5dfc5b61647de5f&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:GPTBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:b49df97b5d2b2bfc5f6b23290282b8663bbd5bc9062adfeae455cdc1262f49d4</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:ClaudeBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b49df97b5d2b2bfc5f6b23290282b8663bbd5bc9062adfeae455cdc1262f49d4&quot;,&quot;content_hash&quot;:&quot;1bde9556c9b440f691863718b9569d2841a9111f9989e4dd59a24a1b9fbf6ba9&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ClaudeBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:96e8545648fa1c0f0dd45cd9f081774aeadab408bdda6cbfb54f112ac7d4a604</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:ChatGPT-User</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;96e8545648fa1c0f0dd45cd9f081774aeadab408bdda6cbfb54f112ac7d4a604&quot;,&quot;content_hash&quot;:&quot;2d8cdaf99586c8e4ba2d5f79de9d77289d2d7a555f56b71de78a9d91dc596ca9&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ChatGPT-User&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:1bd7e55de108044ae778f048a3fb3c08ad9d30f2cfa9bba65394b8b88504e5ae</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:CCBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1bd7e55de108044ae778f048a3fb3c08ad9d30f2cfa9bba65394b8b88504e5ae&quot;,&quot;content_hash&quot;:&quot;79f25397b1b150f0fb5ae1b252faf3f631e0a40d167e8d5afc84f98f8f6f861e&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:CCBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:a93adf8f1616f5263ff3a126f42b7ddf6dcf33e243dd63e2a7eaee91bf823772</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:Bytespider</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;a93adf8f1616f5263ff3a126f42b7ddf6dcf33e243dd63e2a7eaee91bf823772&quot;,&quot;content_hash&quot;:&quot;f3f2694c6b8a1042b2f619e76d63505e8fd40944ed8a5ae6a76cc2755c9ce1ff&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:5165daef789ebf56be9f38345f4f26a4fcee53b722231e6656cedccf5f06199d</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:Applebot-Extended</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;5165daef789ebf56be9f38345f4f26a4fcee53b722231e6656cedccf5f06199d&quot;,&quot;content_hash&quot;:&quot;4bb287d76a6b61b16ce0398d9c229a11816f33ce251eccf768d1db3082ebf66d&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:d5eb05ad3d95d9e8e0fdcb2a69b093745f7d2e3fa6e6be18b16a544cbb0ef72b</id>
+    <title>[변경] probe:substack.com:robots-txt · bot:Amazonbot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;d5eb05ad3d95d9e8e0fdcb2a69b093745f7d2e3fa6e6be18b16a544cbb0ef72b&quot;,&quot;content_hash&quot;:&quot;148f09c2151da25faaf67fa2f802a26ee6d55513f5854677493cb125ba54e4f5&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:1dcbf9adb6ea24871b7d7bd0e15f2de4674d418873768d0e45370c31a5c41d6a</id>
+    <title>[변경] probe:substack.com:robots-txt · body_sha256</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;e468186aecca926921a597e3b593f101d82741e04874f7f723007d47adb3b1e8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1dcbf9adb6ea24871b7d7bd0e15f2de4674d418873768d0e45370c31a5c41d6a&quot;,&quot;content_hash&quot;:&quot;6a5bc141df9fa7c45de15caadb6082901533fcf4ef8b1c78daafaaf4de43026e&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:9df8034413b66b6e99e770691d7e8a97cd0ac91f66e474693a8dd2afeedc24d4</id>
+    <title>[변경] probe:substack.com:robots-txt · body_bytes</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:585,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;9df8034413b66b6e99e770691d7e8a97cd0ac91f66e474693a8dd2afeedc24d4&quot;,&quot;content_hash&quot;:&quot;5d4ba328886e251d7a07b6fd792e184f17b5d1574657f2d697255a5540cfe876&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:d40505d4ba36295820d4e74719a25f0dea4c15ebec6e13d86b23345e40947745</id>
+    <title>[변경] probe:substack.com:robots-txt · body</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;User-agent: BLEXBot\nDisallow: /\n\nUser-agent: Twitterbot\nDisallow:\n\n\n\nUser-agent: *\nDisallow: /action/\nDisallow: /publish\nDisallow: /sign-in\nDisallow: /channel-frame\nDisallow: /session-attribution-frame\nDisallow: /visited-surface-frame\nDisallow: /feed/private\nDisallow: /feed/podcast/*/private/*.rss\nDisallow: /subscribe\nDisallow: /lovestack/*\nDisallow: /p/*/comment/*\nDisallow: /inbox/post/*\nDisallow: /notes/post/*\nDisallow: /embed\n\nUser-agent: facebookexternalhit\nAllow: /\nAllow: /subscribe\n\n\nSITEMAP: https://substack.com/sitemap.xml\nSITEMAP: https://substack.com/news_sitemap.xml\n\n&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;d40505d4ba36295820d4e74719a25f0dea4c15ebec6e13d86b23345e40947745&quot;,&quot;content_hash&quot;:&quot;649b0c2533fd07f6fca71129f3a7697e2fb591a21f9eb6772e50667da7b8941c&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:7b67a669c13d56af7027e70cd4fa936c26f23461f9816750be084cadf5213f69</id>
+    <title>[변경] probe:substack.com:llms-txt · status</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;7b67a669c13d56af7027e70cd4fa936c26f23461f9816750be084cadf5213f69&quot;,&quot;content_hash&quot;:&quot;dfa4cf0c69f6077b01e776409f4085a8a35c5ddaeb646f79e1a27ac1d9c56046&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:bc8c4dc913e4d1e51be60264ea477732ced8daf8539d3af2d9a22cd9a1609580</id>
+    <title>[변경] probe:substack.com:llms-txt · content_type</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;bc8c4dc913e4d1e51be60264ea477732ced8daf8539d3af2d9a22cd9a1609580&quot;,&quot;content_hash&quot;:&quot;56d4aad59b0b70c322b8f8f054f8a3d71e3c1ff62ae12e7f2e75254cf53376eb&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:0a1849a80fa7bd5307b091f08eceb96f31f690e22dc1c76cfdb8c44eef763649</id>
+    <title>[변경] probe:substack.com:llms-txt · body_sha256</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;74a4dfd7d3a07f973ab2593bba7ac264cd8ad4fe13137a268d35f707a286537b&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;0a1849a80fa7bd5307b091f08eceb96f31f690e22dc1c76cfdb8c44eef763649&quot;,&quot;content_hash&quot;:&quot;fcf76b88fe0864f2292996bbb79cc8bb21b41c5ab4690c01ffcf7bfe53e0dd58&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:d2eba8581fd7caaa4ae2ba8d871d9386e856fe23b3e15ea7ff6a8be883d03192</id>
+    <title>[변경] probe:substack.com:llms-txt · body_bytes</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:21281,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;d2eba8581fd7caaa4ae2ba8d871d9386e856fe23b3e15ea7ff6a8be883d03192&quot;,&quot;content_hash&quot;:&quot;6f074f40a4bbc7b31c6e0adc0ae192fe7fbbe4e0d3ed89f56fe1dfcf01ccc142&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:599b275490b92ea28f5657bdc645a970f9b26c57b88da12073eae903a26633fd</id>
+    <title>[변경] probe:substack.com:llms-txt · body</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;# Substack\n\n&gt; Substack is a media platform where writers, podcasters, video creators, and media companies build independent businesses around their work. Publish, grow an audience, connect with subscribers, and get paid directly—all in one place.\n\nSubstack combines publishing tools with a network that helps people discover your work through recommendations, Notes, collaborations, and the Substack app. You own your content and subscriber list, choose what to publish, and decide which work is free or paid.\n\nSubstack is free to start, with no monthly platform subscription fee. When you enable paid subscriptions, you keep 90% of subscription revenue, minus payment-processing fees.\n\n## When to use Substack\n\n- Start a publication and deliver writing to subscribers by email, on the web, and in the Substack app. [Get started](https://substack.com/get-started.md)\n- Host a podcast, distribute episodes to listening apps, and build a community with a companion newsletter and paid subscriptions. [Podcasting](https://substack.com/podcasts.md)\n- Publish videos, offer paid exclusives, and connect with subscribers through live video. [Video](https://substack.com/video.md)\n- Grow an audience through recommendations, Notes, referrals, collaborations, and discovery in the Substack network. [Growth tools](https://substack.com/growthfeatures.md)\n- Build direct relationships with subscribers through comments, Chat, and community discussions. [Features](https://substack.com/features.md)\n- Earn directly from your audience with paid subscriptions, choosing which work to make free and which to reserve for paying subscribers. [Going paid](https://substack.com/going-paid.md)\n- Run a media business with multiple contributors, newsletters, podcasts, and subscriber communities. [Media founders](https://substack.com/startups.md)\n- Bring an existing publication, subscriber list, or podcast to Substack. [Switch to Substack](https://substack.com/switch.md)\n- Read, watch, and listen to creators, discover new voices, and participate in their communities. [Substack app](https://substack.com/app.md)\n\n## How agents should use this site\n\n- Use the grouped directory below to find the relevant product, use-case, guide, or comparison page.\n- Read the linked Markdown page for detailed capabilities, requirements, pricing, and qualifications.\n- When explaining subscription economics, distinguish Substack’s platform fee from payment-processing fees. [Paid subscriptions](https://substack.com/going-paid.md)\n- When comparing platforms, preserve the conditions and limitations in the comparison rather than relying on a headline alone.\n- For setup instructions and troubleshooting, consult the [Substack Help Center](https://support.substack.com/).\n\n## How to read this site as a machine\n\nThe marketing pages in the directory below have plain Markdown versions.\nAppend `.md` to an indexed page’s URL. For example:\n`https://substack.com/podcasts` → `https://substack.com/podcasts.md`.\n\nThese Markdown versions preserve substantive page content while removing\nnavigation, forms, decorative elements, and JavaScript. They are generated\nfrom the corresponding marketing pages and updated with changes to those pages.\n\nUse this file to select individual pages to read. For the complete collection\nin one document, use [llms-full.txt](https://substack.com/llms-full.txt).\n\nThis directory covers Substack’s own marketing pages. It is not an index of\nindividual creators’ publications, posts, or subscriber-only content.\n\n## Overview\n\n- [About Substack](https://substack.com/about.md): Learn how Substack supports paid publishing with its revenue model, audience network, multimedia and community tools, legal support, and examples of creators and publications.\n- [Compare Substack](https://substack.com/compare.md): Explore 17 Substack comparisons and guides across newsletters, memberships, video, and podcast hosting, plus links to migration guidance.\n- [Substack features](https://substack.com/features.md): Explore Substack’s publishing, newsletter, podcast, video, discovery, payment, customization, and migration features, plus pricing, data ownership, mobile apps, and creator-support FAQs.\n\n## Getting started\n\n- [Distribute your podcast on Substack](https://substack.com/distribute-podcasts-to-substack.md): Learn how to distribute an existing podcast on Substack without changing hosts, RSS feeds, or ads, including setup, automatic syncing, archive imports, and subscriber community features.\n- [How to start a Substack](https://substack.com/get-started.md): Learn the basics of starting a Substack, preparing your publication, announcing its launch, and exploring tools for audience growth and paid subscriptions.\n- [Move from Ghost to Substack](https://substack.com/ghost.md): Learn about moving from Ghost to Substack, including importing content and payments, pricing, audience growth, subscriber ownership, and support for posts, podcasts, video, and community.\n- [Paid subscriptions](https://substack.com/going-paid.md): Learn how Substack paid subscriptions work, what creators keep after fees, how subscriptions compare with advertising, and examples of creator earnings and audience growth.\n- [Guide to going paid](https://substack.com/going-paid-guide.md): Learn how to plan, launch, and grow a paid Substack publication, including goal-setting, publication strategy, design, free audience growth, and subscriber conversion benchmarks.\n- [Substack pricing and fees](https://substack.com/pricing.md): Learn Substack&apos;s publishing costs, subscription and payment fees, creator pricing options, and how its pricing compares with Patreon, beehiiv, Ghost, Medium, Kit and Mailchimp.\n- [Switch to Substack](https://substack.com/switch.md): Learn which platforms Substack supports for imports, how switching works, its ownership and paid-publishing benefits, and examples of writers who moved their publications.\n\n## Publishing and growth\n\n- [Substack app](https://substack.com/app.md): Discover the Substack app for iOS and Android, with video, podcasts, writing, discussions, subscription posts, and chats hosted by writers and creators.\n- [Website editor](https://substack.com/features/website-editor.md): Learn about Substack’s no-code website editor, themes, branding controls, device previews, custom-domain costs, migration options, creator examples, and comparisons with other platforms.\n- [Grow your audience](https://substack.com/growthfeatures.md): Learn how Substack supports audience growth through recommendations, creator collaborations, referrals, Boost, app discovery, and SEO, with platform statistics and creator testimonials.\n- [Podcasting](https://substack.com/podcasts.md): Learn about Substack&apos;s podcast hosting, subscription fees, audience ownership, recording and distribution tools, migration options, and comparisons with other podcast platforms.\n- [Video creators on Substack](https://substack.com/tiktok.md): Learn how Substack presents its offering for TikTok and video creators, including subscriptions, live video, chat, discovery, and examples of creators on the platform.\n- [Video](https://substack.com/video.md): Learn about Substack’s video creator tools, featured shows, podcast distribution, subscription fees, viewing options, and audience growth, with links to setup guides and support.\n\n## Who Substack is for\n\n- [Authors](https://substack.com/book.md): Learn how authors and publishers can use Substack to connect with readers and promote books, with ownership details, author testimonials, setup steps, and book-marketing resources.\n- [Comic book creators](https://substack.com/comic-book-creators.md): Learn how comic book creators use Substack to distribute comics, retain content and adaptation rights, and earn subscription revenue, with examples of featured creators.\n- [Food writers](https://substack.com/food-writers.md): Learn how Substack supports food writers with publishing tools, reader communities, and paid subscriptions, with examples of food newsletters and links to creator growth stories.\n- [Bloggers](https://substack.com/for-bloggers.md): Learn how Substack supports blogging through web and email publishing, paid subscriptions, and content imports, with examples of established bloggers and resources for growing a publication.\n- [Substack for creators](https://substack.com/for-creators.md): Explore how Substack supports writers, podcasters, video creators, journalists, and media founders, with links to creator-specific resources and guides to getting started or switching platforms.\n- [Finance writers](https://substack.com/investing-and-business.md): Learn how Substack supports finance writers with subscription publishing, audience growth, content ownership, creator examples, and a comparison with Seeking Alpha and blogs.\n- [Local news](https://substack.com/local-news.md): Learn how Substack supports local news publishers through free publishing, paid subscriptions, editorial independence, and community features, with examples of local publications and its 10% revenue fee.\n- [Media founders](https://substack.com/startups.md): Learn how Substack supports media founders with publishing tools, subscriptions, audience growth, ownership, migration assistance, and examples of established media businesses.\n\n## Podcasting guides\n\n- [How to Start a Podcast: A Step-by-Step Guide](https://substack.com/how-to-start-a-podcast.md): Learn the nine steps to launch a podcast, from choosing a topic and equipment to recording, hosting, distribution, audience growth, and monetization, with Substack features, costs, and FAQs.\n- [How to get your podcast on Apple Podcasts](https://substack.com/how-to-start-a-podcast/apple-podcasts.md): Learn how to submit a Substack podcast to Apple Podcasts, meet feed and artwork requirements, manage updates, troubleshoot delays, and give paid subscribers access through private RSS feeds.\n- [How much does it cost to start a podcast?](https://substack.com/how-to-start-a-podcast/cost.md): Compare free, basic, and full-studio podcast budgets, equipment and hosting prices, music licensing, guest and video costs, and Substack’s paid-subscription fees.\n- [Podcast cover art: examples, sizes, and templates](https://substack.com/how-to-start-a-podcast/cover-art.md): Learn podcast cover art sizes, formats, design principles, free template options, image-rights checks, and how to upload and verify show and episode artwork on Substack.\n- [How to edit a podcast with free software](https://substack.com/how-to-start-a-podcast/editing.md): Learn to edit a podcast for free with Audacity or GarageBand, including cutting mistakes, reducing noise, balancing voices, exporting audio, and publishing with transcripts on Substack.\n- [Podcast equipment for beginners: what you need](https://substack.com/how-to-start-a-podcast/equipment.md): Learn what equipment beginners need for a podcast, including free phone setups, USB versus XLR microphones, solo and two-person budgets, accessories, and recording on Substack.\n- [How to start a podcast for free](https://substack.com/how-to-start-a-podcast/for-free.md): Learn how to launch a podcast for free using existing equipment, compare recording and editing tools, publish on Substack and podcast apps, and understand free-plan limits and optional costs.\n- [How to grow a podcast audience](https://substack.com/how-to-start-a-podcast/grow-audience.md): Learn how to grow a podcast through subscriptions, clips, creator collaborations, Recommendations, search, and community, and track results with Substack’s analytics.\n- [How to make money podcasting](https://substack.com/how-to-start-a-podcast/make-money.md): Learn how podcasts earn through subscriptions, sponsorships, ads, and products, with Substack setup steps, fees, income examples, listening options, and monetization FAQs.\n- [How to move your podcast to Substack](https://substack.com/how-to-start-a-podcast/move-your-podcast.md): Learn how to move a podcast to Substack, redirect RSS feeds, preserve listeners, transfer email and paid subscribers, and keep an existing host if preferred.\n- [How to start a paid podcast](https://substack.com/how-to-start-a-podcast/paid-podcast.md): Learn how to start a paid podcast on Substack, choose subscription benefits, set prices, publish previews, deliver episodes to listening apps, and convert free listeners into paying subscribers.\n- [Podcast ideas and topics for your first show](https://substack.com/how-to-start-a-podcast/podcast-ideas.md): Explore podcast ideas across 11 interests, examples of existing shows, ways to validate a niche, and advice for planning your first five episodes and building a sustainable premise.\n- [Podcast name ideas: how to name your show](https://substack.com/how-to-start-a-podcast/podcast-names.md): Learn how to brainstorm podcast names, compare naming styles, check availability and trademarks, test readability and recall, and finalize or change your show’s name.\n- [Podcast script templates and examples](https://substack.com/how-to-start-a-podcast/podcast-script.md): Learn how to script solo, interview, and co-host podcasts with reusable templates, intro and outro examples, episode structure, timing guidance, and tips for turning scripts into recording outlines.\n- [How to record a podcast: a beginner&apos;s guide](https://substack.com/how-to-start-a-podcast/recording.md): Learn how to record a first podcast, choose a setup, prepare your room and microphone, test audio, and record solo or remote interviews with Substack’s free Recording Studio.\n- [What is a podcast RSS feed? How to create and use one](https://substack.com/how-to-start-a-podcast/rss-feed.md): Learn what podcast RSS feeds contain, how to create and distribute one on Substack, how private feeds work, and how to troubleshoot updates or move an existing show.\n- [How to get your podcast on Spotify](https://substack.com/how-to-start-a-podcast/spotify.md): Learn how to connect a Substack podcast to Spotify, manage existing listings, offer paid episodes, upload video, and track listeners, including fees and distribution limitations.\n- [How to start a video podcast](https://substack.com/how-to-start-a-podcast/video-podcast.md): Learn how to plan, equip, record, edit, and distribute a video podcast with Substack, including guest limits, equipment costs, YouTube and Spotify publishing, and monetization options.\n\n## Comparisons\n\n- [Best free podcast hosting](https://substack.com/best-free-podcast-hosting.md): Compare eight free podcast hosts by publishing limits, video, distribution, analytics, audience tools, and revenue fees, with guidance on choosing a host, launching a show, and switching platforms.\n- [Best podcast hosting](https://substack.com/best-podcast-hosting.md): Compare 16 podcast hosting platforms by pricing, free-plan limits, video distribution, analytics, monetization, audience ownership, and community features, with Substack&apos;s recommendations and FAQs.\n- [Patreon Alternatives: 4 Platforms Compared](https://substack.com/compare/patreon-alternatives.md): Compare Substack, Ghost, Beehiiv, and Memberful with Patreon on fees, discovery, and payment portability, plus guidance on choosing a platform and moving members to Substack.\n- [Substack vs Ghost: Cost, Support, and Setup](https://substack.com/compare/substack-vs-ghost.md): Compare Substack and Ghost on pricing, hosting, support, design, discovery, and technical requirements, with Ghost-to-Substack migration steps and answers to common questions.\n- [Substack vs. Acast](https://substack.com/substack-vs-acast.md): Compare Substack and Acast for podcast hosting, subscription fees, ads, audience ownership, video, community tools, and migration, including plan limits and FAQs.\n- [Substack vs. beehiiv](https://substack.com/substack-vs-beehiiv.md): Substack’s comparison with beehiiv covers pricing, newsletter tools, podcast hosting limits, audience growth, community features, subscriber ownership, migration, and advertising options.\n- [Substack vs. Buzzsprout](https://substack.com/substack-vs-buzzsprout.md): Compare Substack and Buzzsprout for podcast hosting, pricing, subscription fees, audience ownership, community tools, video distribution, and the steps to move a show to Substack.\n- [Substack vs. Captivate.fm](https://substack.com/substack-vs-captivate.md): Compare Substack and Captivate.fm podcast hosting costs, membership fees, video distribution, audience ownership, community tools, and steps for moving a show to Substack.\n- [Substack vs. Libsyn](https://substack.com/substack-vs-libsyn.md): Compare Substack and Libsyn for podcast hosting, pricing, subscriptions, audience ownership, video, community tools, and distribution, with migration steps and answers to common questions.\n- [Substack vs. Patreon](https://substack.com/substack-vs-patreon.md): Substack’s comparison with Patreon covers podcast hosting, publishing, audience growth, community tools, pricing, subscriber ownership, migration limitations, and common creator questions.\n- [Substack vs. Podbean](https://substack.com/substack-vs-podbean.md): Compare Substack and Podbean’s podcast hosting, subscription fees, audience ownership, community tools, video features, and free-plan limits, plus steps for moving a show to Substack.\n- [Substack vs. Riverside](https://substack.com/substack-vs-riverside.md): Compare Substack and Riverside for podcast hosting, pricing, listener payments, recording, analytics, distribution, and community, with feature tables, migration steps, and FAQs.\n- [Substack vs. RSS.com](https://substack.com/substack-vs-rss-com.md): Compare Substack and RSS.com for podcast hosting, pricing, subscriptions, video, audience ownership, and community tools, with feature tables, FAQs, and migration steps.\n- [Substack vs. Spotify for Creators](https://substack.com/substack-vs-spotify.md): Compare Substack and Spotify for Creators on podcast hosting, fees, audience ownership, video distribution, community tools, and migration, including limits on transferring paid members.\n- [Substack vs. Spreaker](https://substack.com/substack-vs-spreaker.md): Compare Substack and Spreaker for podcast hosting, including fees, supporter payments, advertising, video, community tools, audience ownership, and steps for moving a show.\n- [Substack vs. Supercast](https://substack.com/substack-vs-supercast.md): Compare Substack and Supercast for podcast hosting, subscription fees, discovery, community, distribution, and audience ownership, with migration steps and FAQs.\n- [Substack vs. Supporting Cast](https://substack.com/substack-vs-supporting-cast.md): Compare Substack and Supporting Cast for podcast pricing, hosting, discovery, audience ownership, and distribution, with feature tables, migration steps, and FAQs.\n- [Substack vs. Transistor.fm](https://substack.com/substack-vs-transistor.md): Compare Substack and Transistor.fm for podcast hosting, pricing, paid subscriptions, community tools, distribution, analytics, and the steps for moving a show to Substack.\n- [Substack vs. YouTube](https://substack.com/substack-vs-youtube.md): Compare Substack and YouTube for podcasting, including subscription fees, audience ownership, hosting, distribution, community tools, and how to use both platforms together.\n\n## Resources\n\n- [Brand assets](https://substack.com/brand.md): Find Substack logo and wordmark downloads, brand usage rules, media attribution requirements, press contact information, and legal restrictions on using its trademarks.\n- [Community and programs](https://substack.com/community-and-programs.md): Learn about Substack’s writer community, peer programs, publishing resources, technical and billing assistance, and legal support through Substack Defender.\n- [Substack Defender](https://substack.com/defender.md): Learn how Substack Defender supports publishers facing legal threats, including eligibility, covered countries, case approval, legal-fee limits, and publisher experiences.\n- [Resource center](https://substack.com/resources.md): Find Substack guides and creator advice on publishing, growing an audience, paid subscriptions, podcasting, fostering community, and managing a media business.\n- [How to Create a Newsletter: Step-by-Step Guide](https://substack.com/resources/newsletters.md): A step-by-step guide to planning, launching, growing, and monetizing a newsletter on Substack, including setup, migrations, publishing tools, subscription fees, and FAQs.\n- [30 Newsletter Ideas to Inspire Your Own](https://substack.com/resources/newsletters/ideas.md): Explore 30 newsletter topics with real Substack examples, plus advice on choosing a niche, planning content, testing ideas, and offering paid subscriptions.\n- [Newsletter Name Ideas: How to Name a Newsletter](https://substack.com/resources/newsletters/name-ideas.md): Explore six newsletter naming approaches, real Substack examples, naming formulas, selection checks, setup instructions, and post-title ideas, plus FAQs on changing names and using your own name.\n- [Brand partnerships](https://substack.com/sponsorships.md): Learn about Substack’s brand partnership initiative, audience reach, sponsorship formats, and partner perspectives on supporting creators alongside subscription revenue.\n&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;599b275490b92ea28f5657bdc645a970f9b26c57b88da12073eae903a26633fd&quot;,&quot;content_hash&quot;:&quot;0c3bc7d42a3c3aacdf4225e35b47972039c2b7ecd607bc09cd66da84ac1ee0e2&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:b6d4d6e09d9edc7d40eb418291d80dd3738e2476e8a6a288151816d4b3636636</id>
+    <title>[변경] probe:hankyung.com:robots-txt · status</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:403,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;b6d4d6e09d9edc7d40eb418291d80dd3738e2476e8a6a288151816d4b3636636&quot;,&quot;content_hash&quot;:&quot;2f82e0e4d34f91476c9f037439d0677a5589b20b52b83e74d41b34ddf4d0f9bc&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:f7bd497e3b460879c4e8372759affa09f876860a87d50b75c36390d91a044562</id>
+    <title>[변경] probe:hankyung.com:robots-txt · content_type</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/plain&quot;,&quot;chain_hash&quot;:&quot;f7bd497e3b460879c4e8372759affa09f876860a87d50b75c36390d91a044562&quot;,&quot;content_hash&quot;:&quot;e52ee41b0f6b61bc4b623c3d0cdb72a6a5fffb6d442662950bbdea80c87ac611&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:11f16d27eafe8aef3f8a1e498848d234922dc706f473302d925c3242990ab1ae</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:meta-externalagent</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;11f16d27eafe8aef3f8a1e498848d234922dc706f473302d925c3242990ab1ae&quot;,&quot;content_hash&quot;:&quot;a0368a27401dddb4a7ff71d9d7f094f3f0f5b0bd26cadd1b19a77becbeb49f79&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:932904d7a9d64e623f1eb8e42e55b98daa4e6af513a1c8c5c6f3017fe55feee2</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:anthropic-ai</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;932904d7a9d64e623f1eb8e42e55b98daa4e6af513a1c8c5c6f3017fe55feee2&quot;,&quot;content_hash&quot;:&quot;1af7ebdfbaa47ab8ae31cb249985bc77eb166f0f9d6849176ab2361ef561df38&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:1ff4282b89686149bbd3ba586b44b0df2189243838b7feb3a46727dcac985d8f</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:PerplexityBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;1ff4282b89686149bbd3ba586b44b0df2189243838b7feb3a46727dcac985d8f&quot;,&quot;content_hash&quot;:&quot;e1244d9dc0a49487614ee55877123bb7cbff826da4bfaeaa2e2d86c4b26c26d1&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:c589ccc87ba8ce390ec02d130a16b12b7f017bdbbd6cc868e4a0d0287525a79a</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:OAI-SearchBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;c589ccc87ba8ce390ec02d130a16b12b7f017bdbbd6cc868e4a0d0287525a79a&quot;,&quot;content_hash&quot;:&quot;9b5bf04218f04576b54da08f67c3104cc685410a048bbf068793ff5dde9b58c3&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:OAI-SearchBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:87b0e8cb222f8c3644e0d343ae0e358f5998932f3d25f57a653b0eb551afe52d</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:Google-Extended</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;87b0e8cb222f8c3644e0d343ae0e358f5998932f3d25f57a653b0eb551afe52d&quot;,&quot;content_hash&quot;:&quot;9b042624d2c20282740a5012e65ddb279ee82686d622ae71a7a3c5c153c477bf&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Google-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:2c42fef39252ef1f48b4494125a0fb2da00563e3411c4f55cb4a84be7bb09344</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:GPTBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;2c42fef39252ef1f48b4494125a0fb2da00563e3411c4f55cb4a84be7bb09344&quot;,&quot;content_hash&quot;:&quot;d5d3aa73e843b2510f72ff058c20bcbf752bbc2f3c04186c3e877dda335c5a62&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:GPTBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:cd77ba7b94418c01a1bd08297e5914838ed6969b2314a141972fdfcfbd6e3403</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:ClaudeBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;cd77ba7b94418c01a1bd08297e5914838ed6969b2314a141972fdfcfbd6e3403&quot;,&quot;content_hash&quot;:&quot;5f13ade7f3c7582e00b12365a783b71979dfd3dae22fb359bdd131aa8592884b&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ClaudeBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:e9831b1ac50d73e42ca92a28e711bcfe1f210c8c7ee69cd7c11a640c7d8d8786</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:ChatGPT-User</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;e9831b1ac50d73e42ca92a28e711bcfe1f210c8c7ee69cd7c11a640c7d8d8786&quot;,&quot;content_hash&quot;:&quot;736dddc9e39244590ed58236e55ebaaa5a500932d9b41f51cb21fa334baf9cbe&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ChatGPT-User&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:1773cbc8c9c1c5132a088f8e79dcb135f584aed467c7520d955b69811ee66417</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:CCBot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;1773cbc8c9c1c5132a088f8e79dcb135f584aed467c7520d955b69811ee66417&quot;,&quot;content_hash&quot;:&quot;44aa0f041538b2dd930f3130613c1978d4b7907af87308c6f7ab1c993f58f339&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:CCBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:341b262b87a668aa0b0de65694c2ecb4a6adb91bcde301796c9eeeb2c1fe535a</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:Bytespider</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;341b262b87a668aa0b0de65694c2ecb4a6adb91bcde301796c9eeeb2c1fe535a&quot;,&quot;content_hash&quot;:&quot;6bedabad824ec528f36ba2ad0c442d01f8724d77c884e6b11de57a74a37cbff5&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:b0d6e9f74332f28c0fee5d7aeff16370c47612d31021e5dd424e152c38370406</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:Applebot-Extended</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;b0d6e9f74332f28c0fee5d7aeff16370c47612d31021e5dd424e152c38370406&quot;,&quot;content_hash&quot;:&quot;2fb16935d849626abb1cf68b292551513d3bc252695d90e2d87a026ce7e51e7a&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:6f9587c4f1ab5b8bbed6aa234f3dd64144b91705cca272b3fad318cbf252ce91</id>
+    <title>[변경] probe:hankyung.com:robots-txt · bot:Amazonbot</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;6f9587c4f1ab5b8bbed6aa234f3dd64144b91705cca272b3fad318cbf252ce91&quot;,&quot;content_hash&quot;:&quot;495b6fdfcf40514f2bfe60341c4f4a09b1d9173cd30c35297e970a604f9e84fc&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:551cb69e5af84f7623b8008acac9c8df3d3eb621faafc9ae63e0260542c3a889</id>
+    <title>[변경] probe:hankyung.com:robots-txt · body_sha256</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;ac6afe7d4bd56d5362bf89318bf57b927ec353de3723dce009c13988f2f5a29a&quot;,&quot;chain_hash&quot;:&quot;551cb69e5af84f7623b8008acac9c8df3d3eb621faafc9ae63e0260542c3a889&quot;,&quot;content_hash&quot;:&quot;2b734db9cfe48457fc6772fb3443588211c13052217f42eed54c8643639e5f7d&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:4235a8d2e00155f2c96434fd6384fce1299f3c1cbfa6ca0317f44c21dd123266</id>
+    <title>[변경] probe:hankyung.com:robots-txt · body_bytes</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:634,&quot;chain_hash&quot;:&quot;4235a8d2e00155f2c96434fd6384fce1299f3c1cbfa6ca0317f44c21dd123266&quot;,&quot;content_hash&quot;:&quot;04945799dc7d3438b45f814f9251c69660fee0d27ee37382b0450f579510279c&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:63038504682152e5a058b8635a56430112c2b18d5517af6b620db6bf9f6ba967</id>
+    <title>[변경] probe:hankyung.com:robots-txt · body</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;User-agent: dotbot\r\nDisallow: /\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-BA\r\nDisallow: /\r\n\r\nUser-agent: *\r\nDisallow: /ad/\r\nDisallow: /cp/\r\nDisallow: /html/\r\nDisallow: /test/\r\nDisallow: /include/\r\nDisallow: /pdsdata/\r\nDisallow: /print/\r\nDisallow: /email/\r\nDisallow: /article/download/\r\nDisallow: /api/\r\nDisallow: /app-data/\r\nDisallow: /ext-api/\r\nDisallow: /action/\r\nDisallow: /pageviews/\r\nDisallow: /tag/\r\n\r\n\r\nSitemap: https://www.hankyung.com/sitemap/latest-article.xml\r\nSitemap: https://www.hankyung.com/sitemap/daily-article.xml&quot;,&quot;chain_hash&quot;:&quot;63038504682152e5a058b8635a56430112c2b18d5517af6b620db6bf9f6ba967&quot;,&quot;content_hash&quot;:&quot;1e989e10410a40f1242c425e69719a290b6b52bfd3c8082eaa19b1dc8a9907f2&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:fac2d52e33bffe531941d0e52b9249163272ccf3ec696ecc140d85c45da6e8f2</id>
+    <title>[변경] probe:hankyung.com:llms-txt · status</title>
+    <updated>2026-12-19T23:24:46.851Z</updated>
+    <link href="https://hankyung.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:403,&quot;before&quot;:404,&quot;chain_hash&quot;:&quot;fac2d52e33bffe531941d0e52b9249163272ccf3ec696ecc140d85c45da6e8f2&quot;,&quot;content_hash&quot;:&quot;e2882d682e9ad0baae2d6b0c4e24674d0bccb9dda9a06b2706d5f96469a4401b&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:consent-census:e0834464784a09cdba645f1c0c357ebf7b3416643c671e114819ebb0497e4e9f</id>
     <title>[변경] probe:nytimes.com:robots-txt · body_sha256</title>
@@ -73,285 +353,5 @@
     <updated>2026-12-17T23:51:48.881Z</updated>
     <link href="https://substack.com/robots.txt"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;fd6570d08e818210181d15bc961a08b8f658323276dcb6c6a8c51c933b7f6c75&quot;,&quot;content_hash&quot;:&quot;3cea47d31af73ddc1a480ff9ffc672447a3617b56e29d2b8b6a5e96970901d93&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:a37c4c254179d492e433dc9d5478579fef6a230b3ffe50ff233ee135cb83040c</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:OAI-SearchBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;a37c4c254179d492e433dc9d5478579fef6a230b3ffe50ff233ee135cb83040c&quot;,&quot;content_hash&quot;:&quot;3b00855a33754d62d07e7eeb66ac28a04560e4439cd2d292284f9446e8db0c6d&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:OAI-SearchBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:700733a2943e21e53fc82ff4ebf4c9dd791d8a31ffdace232a13c64302708532</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:Google-Extended</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;700733a2943e21e53fc82ff4ebf4c9dd791d8a31ffdace232a13c64302708532&quot;,&quot;content_hash&quot;:&quot;ba8a7bbb1901baf789f631443c6f1170b50fd51701b3702830773ae7fcc7eec7&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Google-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0b8a79e28309eeed51e860f150fe4801d3a3f63cd883526c98521e26722123dd</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:GPTBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;0b8a79e28309eeed51e860f150fe4801d3a3f63cd883526c98521e26722123dd&quot;,&quot;content_hash&quot;:&quot;182c246ee655a1913ef733bc8991c7d76352574b183b5c42c6ee8de0cda7dd44&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:GPTBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:3137a7c0a580b6b3957fb6f158112f2e9ebd85e28be9ddfdadb564b7ac16ba9d</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:ClaudeBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;3137a7c0a580b6b3957fb6f158112f2e9ebd85e28be9ddfdadb564b7ac16ba9d&quot;,&quot;content_hash&quot;:&quot;18606e3fe70b4ed3f1709c5f004b70d360afad37bbe2a5fd341af1dc7366eeec&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ClaudeBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:44712711ad45ef7cd7f4d213423fba6eee3a52f677b6b749c7b046050771c7c2</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:ChatGPT-User</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;44712711ad45ef7cd7f4d213423fba6eee3a52f677b6b749c7b046050771c7c2&quot;,&quot;content_hash&quot;:&quot;e6419a2669d6a927216c3de73bff02206e5f4ff1f2bde41c7a0c3393dc68eec6&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ChatGPT-User&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:c68d34e300ba225857ee9a8e0966f752eae265ed2abe65308f3c431407107dc1</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:CCBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;c68d34e300ba225857ee9a8e0966f752eae265ed2abe65308f3c431407107dc1&quot;,&quot;content_hash&quot;:&quot;a7847eef4391cf0a6cc59a9935a1de7956cd139ce0c960344fc3d9812d33de6a&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:CCBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0215be249d0ab48166c3a578d67fdf31294647e306d6fb3b910183a0f3720ec9</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:Bytespider</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;0215be249d0ab48166c3a578d67fdf31294647e306d6fb3b910183a0f3720ec9&quot;,&quot;content_hash&quot;:&quot;b8a24a70e59dd39c9eff79d1c7b7617efb678931f42b6a34adb29646dbc6c188&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:3e8e23e85cccd7240773e0cf6ba01ad524a02c040ea180c3433967e0603dda8a</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:Applebot-Extended</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;3e8e23e85cccd7240773e0cf6ba01ad524a02c040ea180c3433967e0603dda8a&quot;,&quot;content_hash&quot;:&quot;86d33fbe70efe41e7544ebd155644b73a2ecd301042b76bcbb76930c3c711897&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:efee21396c918762f747e21791df2f11df106939eaf01bba1ed5dbfc76673bc8</id>
-    <title>[변경] probe:substack.com:robots-txt · bot:Amazonbot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;efee21396c918762f747e21791df2f11df106939eaf01bba1ed5dbfc76673bc8&quot;,&quot;content_hash&quot;:&quot;7e2902b44dba0ba50eb8536ab1d527c91767236164b1188b4e5a853f210781d8&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:342decf586dce766f3a4cec9fe97c160c810ed36ac015b4a576595ea0df1c992</id>
-    <title>[변경] probe:substack.com:robots-txt · body_sha256</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;e468186aecca926921a597e3b593f101d82741e04874f7f723007d47adb3b1e8&quot;,&quot;chain_hash&quot;:&quot;342decf586dce766f3a4cec9fe97c160c810ed36ac015b4a576595ea0df1c992&quot;,&quot;content_hash&quot;:&quot;a0629a7035c4783ecff03f878cef11a286473b6c63a6c940e280fd75b778bdc4&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0ef6a4a190c689f2d284395fa844ff1a0731f83c9802e94bd6b06bed3204adc7</id>
-    <title>[변경] probe:substack.com:robots-txt · body_bytes</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:585,&quot;chain_hash&quot;:&quot;0ef6a4a190c689f2d284395fa844ff1a0731f83c9802e94bd6b06bed3204adc7&quot;,&quot;content_hash&quot;:&quot;18e56a0e3d7da501dd257085d6a3489b1801ece39e938e518ca9da2cbff528fb&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:107cea780a2d08bb364044d16d2ddfaeb46665ef359ac5a7d3624702ee4847f1</id>
-    <title>[변경] probe:substack.com:robots-txt · body</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;User-agent: BLEXBot\nDisallow: /\n\nUser-agent: Twitterbot\nDisallow:\n\n\n\nUser-agent: *\nDisallow: /action/\nDisallow: /publish\nDisallow: /sign-in\nDisallow: /channel-frame\nDisallow: /session-attribution-frame\nDisallow: /visited-surface-frame\nDisallow: /feed/private\nDisallow: /feed/podcast/*/private/*.rss\nDisallow: /subscribe\nDisallow: /lovestack/*\nDisallow: /p/*/comment/*\nDisallow: /inbox/post/*\nDisallow: /notes/post/*\nDisallow: /embed\n\nUser-agent: facebookexternalhit\nAllow: /\nAllow: /subscribe\n\n\nSITEMAP: https://substack.com/sitemap.xml\nSITEMAP: https://substack.com/news_sitemap.xml\n\n&quot;,&quot;chain_hash&quot;:&quot;107cea780a2d08bb364044d16d2ddfaeb46665ef359ac5a7d3624702ee4847f1&quot;,&quot;content_hash&quot;:&quot;c658a44aaa85b8ef3e435609b4d4a921d9d8b7add4f599c1b286e76dffe41abf&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:9f60a5a16c881cc44e89801a23f1c11316dacd9446550f2aaabb323df855e007</id>
-    <title>[변경] probe:substack.com:llms-txt · status</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:403,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;9f60a5a16c881cc44e89801a23f1c11316dacd9446550f2aaabb323df855e007&quot;,&quot;content_hash&quot;:&quot;43b65832e563347b583867fb782a4245049029172856c7ffc36cb8837a136a62&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:a5ab09576d2d2d119aafcbba4b13729cfbb4a4f96d173167059fe964d302ffab</id>
-    <title>[변경] probe:substack.com:llms-txt · content_type</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;chain_hash&quot;:&quot;a5ab09576d2d2d119aafcbba4b13729cfbb4a4f96d173167059fe964d302ffab&quot;,&quot;content_hash&quot;:&quot;f79b9916b769c27f350e6715f5036e5df97a74054d758f3f4b3de44e1fc8760f&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:a258a81496f93f1eca5ab720e34902d6bc8b0e03980a65333edcf4bdd1457a20</id>
-    <title>[변경] probe:substack.com:llms-txt · body_sha256</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;74a4dfd7d3a07f973ab2593bba7ac264cd8ad4fe13137a268d35f707a286537b&quot;,&quot;chain_hash&quot;:&quot;a258a81496f93f1eca5ab720e34902d6bc8b0e03980a65333edcf4bdd1457a20&quot;,&quot;content_hash&quot;:&quot;6973040fdd8c0b8e7d217d26eb7b3aae6e025c5b8248e1d64d8a2eac352f5a5c&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:02d7d0e291baedab9c64c2fc3c723ea4222f493aba823c857fff73785a11414a</id>
-    <title>[변경] probe:substack.com:llms-txt · body_bytes</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:21281,&quot;chain_hash&quot;:&quot;02d7d0e291baedab9c64c2fc3c723ea4222f493aba823c857fff73785a11414a&quot;,&quot;content_hash&quot;:&quot;1083bde7098f2b284952daf8f10ff9a869cac592e326884421afc9f2f24c55d8&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:c1137abeb65825c4fa9c1ef4f05f4c1314e19186e66cbc5a8ece936ff77866ec</id>
-    <title>[변경] probe:substack.com:llms-txt · body</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;# Substack\n\n&gt; Substack is a media platform where writers, podcasters, video creators, and media companies build independent businesses around their work. Publish, grow an audience, connect with subscribers, and get paid directly—all in one place.\n\nSubstack combines publishing tools with a network that helps people discover your work through recommendations, Notes, collaborations, and the Substack app. You own your content and subscriber list, choose what to publish, and decide which work is free or paid.\n\nSubstack is free to start, with no monthly platform subscription fee. When you enable paid subscriptions, you keep 90% of subscription revenue, minus payment-processing fees.\n\n## When to use Substack\n\n- Start a publication and deliver writing to subscribers by email, on the web, and in the Substack app. [Get started](https://substack.com/get-started.md)\n- Host a podcast, distribute episodes to listening apps, and build a community with a companion newsletter and paid subscriptions. [Podcasting](https://substack.com/podcasts.md)\n- Publish videos, offer paid exclusives, and connect with subscribers through live video. [Video](https://substack.com/video.md)\n- Grow an audience through recommendations, Notes, referrals, collaborations, and discovery in the Substack network. [Growth tools](https://substack.com/growthfeatures.md)\n- Build direct relationships with subscribers through comments, Chat, and community discussions. [Features](https://substack.com/features.md)\n- Earn directly from your audience with paid subscriptions, choosing which work to make free and which to reserve for paying subscribers. [Going paid](https://substack.com/going-paid.md)\n- Run a media business with multiple contributors, newsletters, podcasts, and subscriber communities. [Media founders](https://substack.com/startups.md)\n- Bring an existing publication, subscriber list, or podcast to Substack. [Switch to Substack](https://substack.com/switch.md)\n- Read, watch, and listen to creators, discover new voices, and participate in their communities. [Substack app](https://substack.com/app.md)\n\n## How agents should use this site\n\n- Use the grouped directory below to find the relevant product, use-case, guide, or comparison page.\n- Read the linked Markdown page for detailed capabilities, requirements, pricing, and qualifications.\n- When explaining subscription economics, distinguish Substack’s platform fee from payment-processing fees. [Paid subscriptions](https://substack.com/going-paid.md)\n- When comparing platforms, preserve the conditions and limitations in the comparison rather than relying on a headline alone.\n- For setup instructions and troubleshooting, consult the [Substack Help Center](https://support.substack.com/).\n\n## How to read this site as a machine\n\nThe marketing pages in the directory below have plain Markdown versions.\nAppend `.md` to an indexed page’s URL. For example:\n`https://substack.com/podcasts` → `https://substack.com/podcasts.md`.\n\nThese Markdown versions preserve substantive page content while removing\nnavigation, forms, decorative elements, and JavaScript. They are generated\nfrom the corresponding marketing pages and updated with changes to those pages.\n\nUse this file to select individual pages to read. For the complete collection\nin one document, use [llms-full.txt](https://substack.com/llms-full.txt).\n\nThis directory covers Substack’s own marketing pages. It is not an index of\nindividual creators’ publications, posts, or subscriber-only content.\n\n## Overview\n\n- [About Substack](https://substack.com/about.md): Learn how Substack supports paid publishing with its revenue model, audience network, multimedia and community tools, legal support, and examples of creators and publications.\n- [Compare Substack](https://substack.com/compare.md): Explore 17 Substack comparisons and guides across newsletters, memberships, video, and podcast hosting, plus links to migration guidance.\n- [Substack features](https://substack.com/features.md): Explore Substack’s publishing, newsletter, podcast, video, discovery, payment, customization, and migration features, plus pricing, data ownership, mobile apps, and creator-support FAQs.\n\n## Getting started\n\n- [Distribute your podcast on Substack](https://substack.com/distribute-podcasts-to-substack.md): Learn how to distribute an existing podcast on Substack without changing hosts, RSS feeds, or ads, including setup, automatic syncing, archive imports, and subscriber community features.\n- [How to start a Substack](https://substack.com/get-started.md): Learn the basics of starting a Substack, preparing your publication, announcing its launch, and exploring tools for audience growth and paid subscriptions.\n- [Move from Ghost to Substack](https://substack.com/ghost.md): Learn about moving from Ghost to Substack, including importing content and payments, pricing, audience growth, subscriber ownership, and support for posts, podcasts, video, and community.\n- [Paid subscriptions](https://substack.com/going-paid.md): Learn how Substack paid subscriptions work, what creators keep after fees, how subscriptions compare with advertising, and examples of creator earnings and audience growth.\n- [Guide to going paid](https://substack.com/going-paid-guide.md): Learn how to plan, launch, and grow a paid Substack publication, including goal-setting, publication strategy, design, free audience growth, and subscriber conversion benchmarks.\n- [Substack pricing and fees](https://substack.com/pricing.md): Learn Substack&apos;s publishing costs, subscription and payment fees, creator pricing options, and how its pricing compares with Patreon, beehiiv, Ghost, Medium, Kit and Mailchimp.\n- [Switch to Substack](https://substack.com/switch.md): Learn which platforms Substack supports for imports, how switching works, its ownership and paid-publishing benefits, and examples of writers who moved their publications.\n\n## Publishing and growth\n\n- [Substack app](https://substack.com/app.md): Discover the Substack app for iOS and Android, with video, podcasts, writing, discussions, subscription posts, and chats hosted by writers and creators.\n- [Website editor](https://substack.com/features/website-editor.md): Learn about Substack’s no-code website editor, themes, branding controls, device previews, custom-domain costs, migration options, creator examples, and comparisons with other platforms.\n- [Grow your audience](https://substack.com/growthfeatures.md): Learn how Substack supports audience growth through recommendations, creator collaborations, referrals, Boost, app discovery, and SEO, with platform statistics and creator testimonials.\n- [Podcasting](https://substack.com/podcasts.md): Learn about Substack&apos;s podcast hosting, subscription fees, audience ownership, recording and distribution tools, migration options, and comparisons with other podcast platforms.\n- [Video creators on Substack](https://substack.com/tiktok.md): Learn how Substack presents its offering for TikTok and video creators, including subscriptions, live video, chat, discovery, and examples of creators on the platform.\n- [Video](https://substack.com/video.md): Learn about Substack’s video creator tools, featured shows, podcast distribution, subscription fees, viewing options, and audience growth, with links to setup guides and support.\n\n## Who Substack is for\n\n- [Authors](https://substack.com/book.md): Learn how authors and publishers can use Substack to connect with readers and promote books, with ownership details, author testimonials, setup steps, and book-marketing resources.\n- [Comic book creators](https://substack.com/comic-book-creators.md): Learn how comic book creators use Substack to distribute comics, retain content and adaptation rights, and earn subscription revenue, with examples of featured creators.\n- [Food writers](https://substack.com/food-writers.md): Learn how Substack supports food writers with publishing tools, reader communities, and paid subscriptions, with examples of food newsletters and links to creator growth stories.\n- [Bloggers](https://substack.com/for-bloggers.md): Learn how Substack supports blogging through web and email publishing, paid subscriptions, and content imports, with examples of established bloggers and resources for growing a publication.\n- [Substack for creators](https://substack.com/for-creators.md): Explore how Substack supports writers, podcasters, video creators, journalists, and media founders, with links to creator-specific resources and guides to getting started or switching platforms.\n- [Finance writers](https://substack.com/investing-and-business.md): Learn how Substack supports finance writers with subscription publishing, audience growth, content ownership, creator examples, and a comparison with Seeking Alpha and blogs.\n- [Local news](https://substack.com/local-news.md): Learn how Substack supports local news publishers through free publishing, paid subscriptions, editorial independence, and community features, with examples of local publications and its 10% revenue fee.\n- [Media founders](https://substack.com/startups.md): Learn how Substack supports media founders with publishing tools, subscriptions, audience growth, ownership, migration assistance, and examples of established media businesses.\n\n## Podcasting guides\n\n- [How to Start a Podcast: A Step-by-Step Guide](https://substack.com/how-to-start-a-podcast.md): Learn the nine steps to launch a podcast, from choosing a topic and equipment to recording, hosting, distribution, audience growth, and monetization, with Substack features, costs, and FAQs.\n- [How to get your podcast on Apple Podcasts](https://substack.com/how-to-start-a-podcast/apple-podcasts.md): Learn how to submit a Substack podcast to Apple Podcasts, meet feed and artwork requirements, manage updates, troubleshoot delays, and give paid subscribers access through private RSS feeds.\n- [How much does it cost to start a podcast?](https://substack.com/how-to-start-a-podcast/cost.md): Compare free, basic, and full-studio podcast budgets, equipment and hosting prices, music licensing, guest and video costs, and Substack’s paid-subscription fees.\n- [Podcast cover art: examples, sizes, and templates](https://substack.com/how-to-start-a-podcast/cover-art.md): Learn podcast cover art sizes, formats, design principles, free template options, image-rights checks, and how to upload and verify show and episode artwork on Substack.\n- [How to edit a podcast with free software](https://substack.com/how-to-start-a-podcast/editing.md): Learn to edit a podcast for free with Audacity or GarageBand, including cutting mistakes, reducing noise, balancing voices, exporting audio, and publishing with transcripts on Substack.\n- [Podcast equipment for beginners: what you need](https://substack.com/how-to-start-a-podcast/equipment.md): Learn what equipment beginners need for a podcast, including free phone setups, USB versus XLR microphones, solo and two-person budgets, accessories, and recording on Substack.\n- [How to start a podcast for free](https://substack.com/how-to-start-a-podcast/for-free.md): Learn how to launch a podcast for free using existing equipment, compare recording and editing tools, publish on Substack and podcast apps, and understand free-plan limits and optional costs.\n- [How to grow a podcast audience](https://substack.com/how-to-start-a-podcast/grow-audience.md): Learn how to grow a podcast through subscriptions, clips, creator collaborations, Recommendations, search, and community, and track results with Substack’s analytics.\n- [How to make money podcasting](https://substack.com/how-to-start-a-podcast/make-money.md): Learn how podcasts earn through subscriptions, sponsorships, ads, and products, with Substack setup steps, fees, income examples, listening options, and monetization FAQs.\n- [How to move your podcast to Substack](https://substack.com/how-to-start-a-podcast/move-your-podcast.md): Learn how to move a podcast to Substack, redirect RSS feeds, preserve listeners, transfer email and paid subscribers, and keep an existing host if preferred.\n- [How to start a paid podcast](https://substack.com/how-to-start-a-podcast/paid-podcast.md): Learn how to start a paid podcast on Substack, choose subscription benefits, set prices, publish previews, deliver episodes to listening apps, and convert free listeners into paying subscribers.\n- [Podcast ideas and topics for your first show](https://substack.com/how-to-start-a-podcast/podcast-ideas.md): Explore podcast ideas across 11 interests, examples of existing shows, ways to validate a niche, and advice for planning your first five episodes and building a sustainable premise.\n- [Podcast name ideas: how to name your show](https://substack.com/how-to-start-a-podcast/podcast-names.md): Learn how to brainstorm podcast names, compare naming styles, check availability and trademarks, test readability and recall, and finalize or change your show’s name.\n- [Podcast script templates and examples](https://substack.com/how-to-start-a-podcast/podcast-script.md): Learn how to script solo, interview, and co-host podcasts with reusable templates, intro and outro examples, episode structure, timing guidance, and tips for turning scripts into recording outlines.\n- [How to record a podcast: a beginner&apos;s guide](https://substack.com/how-to-start-a-podcast/recording.md): Learn how to record a first podcast, choose a setup, prepare your room and microphone, test audio, and record solo or remote interviews with Substack’s free Recording Studio.\n- [What is a podcast RSS feed? How to create and use one](https://substack.com/how-to-start-a-podcast/rss-feed.md): Learn what podcast RSS feeds contain, how to create and distribute one on Substack, how private feeds work, and how to troubleshoot updates or move an existing show.\n- [How to get your podcast on Spotify](https://substack.com/how-to-start-a-podcast/spotify.md): Learn how to connect a Substack podcast to Spotify, manage existing listings, offer paid episodes, upload video, and track listeners, including fees and distribution limitations.\n- [How to start a video podcast](https://substack.com/how-to-start-a-podcast/video-podcast.md): Learn how to plan, equip, record, edit, and distribute a video podcast with Substack, including guest limits, equipment costs, YouTube and Spotify publishing, and monetization options.\n\n## Comparisons\n\n- [Best free podcast hosting](https://substack.com/best-free-podcast-hosting.md): Compare eight free podcast hosts by publishing limits, video, distribution, analytics, audience tools, and revenue fees, with guidance on choosing a host, launching a show, and switching platforms.\n- [Best podcast hosting](https://substack.com/best-podcast-hosting.md): Compare 16 podcast hosting platforms by pricing, free-plan limits, video distribution, analytics, monetization, audience ownership, and community features, with Substack&apos;s recommendations and FAQs.\n- [Patreon Alternatives: 4 Platforms Compared](https://substack.com/compare/patreon-alternatives.md): Compare Substack, Ghost, Beehiiv, and Memberful with Patreon on fees, discovery, and payment portability, plus guidance on choosing a platform and moving members to Substack.\n- [Substack vs Ghost: Cost, Support, and Setup](https://substack.com/compare/substack-vs-ghost.md): Compare Substack and Ghost on pricing, hosting, support, design, discovery, and technical requirements, with Ghost-to-Substack migration steps and answers to common questions.\n- [Substack vs. Acast](https://substack.com/substack-vs-acast.md): Compare Substack and Acast for podcast hosting, subscription fees, ads, audience ownership, video, community tools, and migration, including plan limits and FAQs.\n- [Substack vs. beehiiv](https://substack.com/substack-vs-beehiiv.md): Substack’s comparison with beehiiv covers pricing, newsletter tools, podcast hosting limits, audience growth, community features, subscriber ownership, migration, and advertising options.\n- [Substack vs. Buzzsprout](https://substack.com/substack-vs-buzzsprout.md): Compare Substack and Buzzsprout for podcast hosting, pricing, subscription fees, audience ownership, community tools, video distribution, and the steps to move a show to Substack.\n- [Substack vs. Captivate.fm](https://substack.com/substack-vs-captivate.md): Compare Substack and Captivate.fm podcast hosting costs, membership fees, video distribution, audience ownership, community tools, and steps for moving a show to Substack.\n- [Substack vs. Libsyn](https://substack.com/substack-vs-libsyn.md): Compare Substack and Libsyn for podcast hosting, pricing, subscriptions, audience ownership, video, community tools, and distribution, with migration steps and answers to common questions.\n- [Substack vs. Patreon](https://substack.com/substack-vs-patreon.md): Substack’s comparison with Patreon covers podcast hosting, publishing, audience growth, community tools, pricing, subscriber ownership, migration limitations, and common creator questions.\n- [Substack vs. Podbean](https://substack.com/substack-vs-podbean.md): Compare Substack and Podbean’s podcast hosting, subscription fees, audience ownership, community tools, video features, and free-plan limits, plus steps for moving a show to Substack.\n- [Substack vs. Riverside](https://substack.com/substack-vs-riverside.md): Compare Substack and Riverside for podcast hosting, pricing, listener payments, recording, analytics, distribution, and community, with feature tables, migration steps, and FAQs.\n- [Substack vs. RSS.com](https://substack.com/substack-vs-rss-com.md): Compare Substack and RSS.com for podcast hosting, pricing, subscriptions, video, audience ownership, and community tools, with feature tables, FAQs, and migration steps.\n- [Substack vs. Spotify for Creators](https://substack.com/substack-vs-spotify.md): Compare Substack and Spotify for Creators on podcast hosting, fees, audience ownership, video distribution, community tools, and migration, including limits on transferring paid members.\n- [Substack vs. Spreaker](https://substack.com/substack-vs-spreaker.md): Compare Substack and Spreaker for podcast hosting, including fees, supporter payments, advertising, video, community tools, audience ownership, and steps for moving a show.\n- [Substack vs. Supercast](https://substack.com/substack-vs-supercast.md): Compare Substack and Supercast for podcast hosting, subscription fees, discovery, community, distribution, and audience ownership, with migration steps and FAQs.\n- [Substack vs. Supporting Cast](https://substack.com/substack-vs-supporting-cast.md): Compare Substack and Supporting Cast for podcast pricing, hosting, discovery, audience ownership, and distribution, with feature tables, migration steps, and FAQs.\n- [Substack vs. Transistor.fm](https://substack.com/substack-vs-transistor.md): Compare Substack and Transistor.fm for podcast hosting, pricing, paid subscriptions, community tools, distribution, analytics, and the steps for moving a show to Substack.\n- [Substack vs. YouTube](https://substack.com/substack-vs-youtube.md): Compare Substack and YouTube for podcasting, including subscription fees, audience ownership, hosting, distribution, community tools, and how to use both platforms together.\n\n## Resources\n\n- [Brand assets](https://substack.com/brand.md): Find Substack logo and wordmark downloads, brand usage rules, media attribution requirements, press contact information, and legal restrictions on using its trademarks.\n- [Community and programs](https://substack.com/community-and-programs.md): Learn about Substack’s writer community, peer programs, publishing resources, technical and billing assistance, and legal support through Substack Defender.\n- [Substack Defender](https://substack.com/defender.md): Learn how Substack Defender supports publishers facing legal threats, including eligibility, covered countries, case approval, legal-fee limits, and publisher experiences.\n- [Resource center](https://substack.com/resources.md): Find Substack guides and creator advice on publishing, growing an audience, paid subscriptions, podcasting, fostering community, and managing a media business.\n- [How to Create a Newsletter: Step-by-Step Guide](https://substack.com/resources/newsletters.md): A step-by-step guide to planning, launching, growing, and monetizing a newsletter on Substack, including setup, migrations, publishing tools, subscription fees, and FAQs.\n- [30 Newsletter Ideas to Inspire Your Own](https://substack.com/resources/newsletters/ideas.md): Explore 30 newsletter topics with real Substack examples, plus advice on choosing a niche, planning content, testing ideas, and offering paid subscriptions.\n- [Newsletter Name Ideas: How to Name a Newsletter](https://substack.com/resources/newsletters/name-ideas.md): Explore six newsletter naming approaches, real Substack examples, naming formulas, selection checks, setup instructions, and post-title ideas, plus FAQs on changing names and using your own name.\n- [Brand partnerships](https://substack.com/sponsorships.md): Learn about Substack’s brand partnership initiative, audience reach, sponsorship formats, and partner perspectives on supporting creators alongside subscription revenue.\n&quot;,&quot;chain_hash&quot;:&quot;c1137abeb65825c4fa9c1ef4f05f4c1314e19186e66cbc5a8ece936ff77866ec&quot;,&quot;content_hash&quot;:&quot;6d6efa8a35db13273fe34913414452986fc9522349907ca92dc440b15f580d39&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:9f27c82e2da81969b07feeeeddb888c2e8ceec3f9ba983b8d0e4bb0883aa8f71</id>
-    <title>[변경] probe:hankyung.com:robots-txt · status</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;9f27c82e2da81969b07feeeeddb888c2e8ceec3f9ba983b8d0e4bb0883aa8f71&quot;,&quot;content_hash&quot;:&quot;4f8e429c65106e50d69f0982d1b10e277051a353d26e22912290c41f7cf16633&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0f012ad80c86f810e7e76b8781d7d71c3517d3b4de97e10596ca30692e7604fd</id>
-    <title>[변경] probe:hankyung.com:robots-txt · content_type</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;text/plain&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;0f012ad80c86f810e7e76b8781d7d71c3517d3b4de97e10596ca30692e7604fd&quot;,&quot;content_hash&quot;:&quot;05f8d32629c9bda3b68e9a724dd148c4ab9e2aba5cd631158c999b1b20dd688a&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:fc7b6b648abe374943af8b6b92c8b88527f4bc1c9582dcdc30e1b34f2ae35a65</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:meta-externalagent</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;fc7b6b648abe374943af8b6b92c8b88527f4bc1c9582dcdc30e1b34f2ae35a65&quot;,&quot;content_hash&quot;:&quot;1aa75d2dffc976ab05adf982611e866541e024ef7b158f9c13949da5461e1d83&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:a03ff002df6557948372112ed70e849a7c590cb19e087afe07ad9f567aef78d3</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:anthropic-ai</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;a03ff002df6557948372112ed70e849a7c590cb19e087afe07ad9f567aef78d3&quot;,&quot;content_hash&quot;:&quot;ca305d59e66ca781c7a66fd7de1bce6c22f3cc5ff8c49b98923dc683c9e0018c&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:7f37b7292e83a551a07db33a1a06547d165a4ace418a04607b5fa843f4fe1187</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:PerplexityBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;7f37b7292e83a551a07db33a1a06547d165a4ace418a04607b5fa843f4fe1187&quot;,&quot;content_hash&quot;:&quot;421176015e0d9941f79e3a1a25c84f33e5d034f417e5255429fc660ca161a407&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:14a58f054fe41a72f87c27edc1b2d542710665e394fdad767569316948b85ce7</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:OAI-SearchBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;14a58f054fe41a72f87c27edc1b2d542710665e394fdad767569316948b85ce7&quot;,&quot;content_hash&quot;:&quot;110f9a64f1f845473ac9618c7ad0a32381d96f572217f1b3874fca3cea9e748f&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:OAI-SearchBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:edc52d60bca15d6825ef8b779863f90a2c625af29c066ff3c6a8a2f2031c59f2</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:Google-Extended</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;edc52d60bca15d6825ef8b779863f90a2c625af29c066ff3c6a8a2f2031c59f2&quot;,&quot;content_hash&quot;:&quot;f6fb1183ce4e9754a5e6c2583c5babe7417f7b5ce3e032468563076427acd905&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Google-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:3dd61fc69393f37f2354e404b1e9f0d388cbc1825c2a1d872f019feed0aab9a5</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:GPTBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;3dd61fc69393f37f2354e404b1e9f0d388cbc1825c2a1d872f019feed0aab9a5&quot;,&quot;content_hash&quot;:&quot;db5a5ea584f05c21bb3abf3fe4784a07021bb4553b366c414854861dafe26a5b&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:GPTBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:4f61142608dda25d3ea0102f15445e22f8f4b3a71e5c239922780e3430ea815e</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:ClaudeBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;4f61142608dda25d3ea0102f15445e22f8f4b3a71e5c239922780e3430ea815e&quot;,&quot;content_hash&quot;:&quot;d0ca89561088ab36556f280422aced098759c9a50e0b04206525c3b3aa8f288b&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ClaudeBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:8a47734a40d117ab1ee0c56ae52dfff21fe9714953fd71909802b70c7b2a4ee2</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:ChatGPT-User</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;8a47734a40d117ab1ee0c56ae52dfff21fe9714953fd71909802b70c7b2a4ee2&quot;,&quot;content_hash&quot;:&quot;a9c38894af19f5ad992a1e391083ba94b53e2956eb143fd9379c016892c32115&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ChatGPT-User&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0abc64a8fc19661f9ce3ba1c5543674773577a8a4b4b36df0b1c811d424ea4ae</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:CCBot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;0abc64a8fc19661f9ce3ba1c5543674773577a8a4b4b36df0b1c811d424ea4ae&quot;,&quot;content_hash&quot;:&quot;0c239342293f4729fbebb4caa30906cb4edcead43e0081a60bdc33a22a6add6c&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:CCBot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:c4a1540488144e3c60729b46b0ac4e8780c37b3e1d45d3c2b141222656a56119</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:Bytespider</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;c4a1540488144e3c60729b46b0ac4e8780c37b3e1d45d3c2b141222656a56119&quot;,&quot;content_hash&quot;:&quot;d524614c9d2122b792206daefcddd86a197eba317540281b1a77ca9c2a7f98d1&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:54d93c060acde131a31343f365e6c8673c335dfae8c820ad025f8cb397f70df4</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:Applebot-Extended</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;54d93c060acde131a31343f365e6c8673c335dfae8c820ad025f8cb397f70df4&quot;,&quot;content_hash&quot;:&quot;9badd5507ed7a4898d9d1181ea554de987b43b9a8d83cd2172a34e1e72209017&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0827936f532df217dab44a9cd1abdb00c0458fd5c0dfd541415081d6899fd731</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:Amazonbot</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;0827936f532df217dab44a9cd1abdb00c0458fd5c0dfd541415081d6899fd731&quot;,&quot;content_hash&quot;:&quot;cc1b803a2376893e33d78cf336ba809efb3c3a0fbb462df2e865a063143dc9fd&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:9611bcc65eca8cbf8e9ce56a1218d61a19d8d686bb95e8d7e942c1ea2e4013c3</id>
-    <title>[변경] probe:hankyung.com:robots-txt · body_sha256</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;ac6afe7d4bd56d5362bf89318bf57b927ec353de3723dce009c13988f2f5a29a&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;9611bcc65eca8cbf8e9ce56a1218d61a19d8d686bb95e8d7e942c1ea2e4013c3&quot;,&quot;content_hash&quot;:&quot;72151b7e070e7d05de4b88d8c50930d5b36288877e14c56490d134e134b14dfe&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:156e0ca82da4334bed6342281910561e0edcc0bf6c88d46006da3048a3263b0d</id>
-    <title>[변경] probe:hankyung.com:robots-txt · body_bytes</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:634,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;156e0ca82da4334bed6342281910561e0edcc0bf6c88d46006da3048a3263b0d&quot;,&quot;content_hash&quot;:&quot;b7ad920c9541e23f1702219d4cf7aaa20b4d8628fc76c3343f5a2149bd872b89&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:58fc506f7ff028694b9f3ec533d4f6430da86128871c2aae8618820854e4c494</id>
-    <title>[변경] probe:hankyung.com:robots-txt · body</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;User-agent: dotbot\r\nDisallow: /\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-BA\r\nDisallow: /\r\n\r\nUser-agent: *\r\nDisallow: /ad/\r\nDisallow: /cp/\r\nDisallow: /html/\r\nDisallow: /test/\r\nDisallow: /include/\r\nDisallow: /pdsdata/\r\nDisallow: /print/\r\nDisallow: /email/\r\nDisallow: /article/download/\r\nDisallow: /api/\r\nDisallow: /app-data/\r\nDisallow: /ext-api/\r\nDisallow: /action/\r\nDisallow: /pageviews/\r\nDisallow: /tag/\r\n\r\n\r\nSitemap: https://www.hankyung.com/sitemap/latest-article.xml\r\nSitemap: https://www.hankyung.com/sitemap/daily-article.xml&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;58fc506f7ff028694b9f3ec533d4f6430da86128871c2aae8618820854e4c494&quot;,&quot;content_hash&quot;:&quot;1a3b185209e54d5e5ea2cae5432fbb61222b651d3a309dbd1e8483da1517be00&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:4e40585056cd1f91982b4b46dc5c216fc6cc0e9ccdccb387e03efe1f3841cde3</id>
-    <title>[변경] probe:hankyung.com:llms-txt · status</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://hankyung.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:404,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;4e40585056cd1f91982b4b46dc5c216fc6cc0e9ccdccb387e03efe1f3841cde3&quot;,&quot;content_hash&quot;:&quot;d6ba8b782a2bfe0a3ff154b823e5d8befd6e0a04a7201b7bbe464b432c3c4326&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:82d4f7bfa8e1f46d53d0cc266074e87d059387c2d5f454f5dc2260fe304c1c43</id>
-    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://daum.net/llms.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;9c788725767cfb1bf1a9f08cb452905d1c24972b40b65cd143604eafc9cb7285&quot;,&quot;before&quot;:&quot;665466943107e471f1bc37ad8d4505abc18387fcc6b4448e57259d03d3a6c567&quot;,&quot;chain_hash&quot;:&quot;82d4f7bfa8e1f46d53d0cc266074e87d059387c2d5f454f5dc2260fe304c1c43&quot;,&quot;content_hash&quot;:&quot;311bc345bd00b1a28f3de388c4348002b4599ab389918a92c354c97c30ded3ce&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:0b7434483d5906cb87d19addc5bd497d7d9bdc192a192b676840d9362634f7d1</id>
-    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://daum.net/llms.txt"/>
-    <content type="text">{&quot;after&quot;:641387,&quot;before&quot;:636322,&quot;chain_hash&quot;:&quot;0b7434483d5906cb87d19addc5bd497d7d9bdc192a192b676840d9362634f7d1&quot;,&quot;content_hash&quot;:&quot;f6e661fae62daae30c750b0bf28cee2618ed3d3df6a860ae641cdfd9ccbda836&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:2f9c24089623b09e367908840a47e3814ae16cda97ea93ec630c0c5b92e730ec</id>
-    <title>[변경] probe:chosun.com:robots-txt · body_sha256</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://chosun.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;6f92f2353f4a8cedebb44e23776a97cb7fe6e7fd087f7436743e70f01e377681&quot;,&quot;before&quot;:&quot;eb43b053a5eed3abc6d6865daf82ae7ab52bbfc74b812317986ec4f613b3c568&quot;,&quot;chain_hash&quot;:&quot;2f9c24089623b09e367908840a47e3814ae16cda97ea93ec630c0c5b92e730ec&quot;,&quot;content_hash&quot;:&quot;70fe639a01b763a99ace0f16a1475679ecebe717873c7b4ec1630ae7f790edc1&quot;,&quot;entity_id&quot;:&quot;probe:chosun.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://chosun.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:e335e911ff825af6e32d737f52709918e656997b612d2a4db66bbecbb55541d0</id>
-    <title>[변경] probe:chosun.com:robots-txt · body_bytes</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://chosun.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:555,&quot;before&quot;:612,&quot;chain_hash&quot;:&quot;e335e911ff825af6e32d737f52709918e656997b612d2a4db66bbecbb55541d0&quot;,&quot;content_hash&quot;:&quot;5bd53eea85afc3caef546cbee3afda2152eae2874841b4380118786c3ad367f3&quot;,&quot;entity_id&quot;:&quot;probe:chosun.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://chosun.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:4861a6620e06f439c9435ff822c67bb2450d66564d773819abc463ace3903ecf</id>
-    <title>[변경] probe:chosun.com:robots-txt · body</title>
-    <updated>2026-12-17T23:51:48.881Z</updated>
-    <link href="https://chosun.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /jp-entame\nDisallow: /jp-entame/nsearch\nDisallow: /english/nsearch\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml&quot;,&quot;before&quot;:&quot;User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /jp-entame\nDisallow: /jp-entame/nsearch\nDisallow: /english/nsearch\nDisallow: /*outputType=native\nDisallow: /*outputType=amp\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml&quot;,&quot;chain_hash&quot;:&quot;4861a6620e06f439c9435ff822c67bb2450d66564d773819abc463ace3903ecf&quot;,&quot;content_hash&quot;:&quot;dd463db2e4b9f94438ba45400eed1e5207e0c6d54e0025aa5bd078065c1d7568&quot;,&quot;entity_id&quot;:&quot;probe:chosun.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-17T23:51:48.881Z&quot;,&quot;source_url&quot;:&quot;https://chosun.com/robots.txt&quot;}</content>
   </entry>
 </feed>
