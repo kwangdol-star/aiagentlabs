@@ -3,9 +3,169 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-20T01:10:35.356Z</updated>
+  <updated>2026-12-20T23:55:14.628Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:19a3263285644334ff6eaf1f475ea7f5d4ecf251b04d467b6e9886184047d81b</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · body_sha256</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;74a4dfd7d3a07f973ab2593bba7ac264cd8ad4fe13137a268d35f707a286537b&quot;,&quot;chain_hash&quot;:&quot;19a3263285644334ff6eaf1f475ea7f5d4ecf251b04d467b6e9886184047d81b&quot;,&quot;content_hash&quot;:&quot;f292d537fefb4e0fd313ea629f77943cabd2fdf627cd35121278271648b30e8a&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:bfa7a7a5a1ad0ece53c5a8698bbc8ab498281abca646208b01047dffe2c31421</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · content_type</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;chain_hash&quot;:&quot;bfa7a7a5a1ad0ece53c5a8698bbc8ab498281abca646208b01047dffe2c31421&quot;,&quot;content_hash&quot;:&quot;4976903f8b099cacab62412b68d9c3d019a47b05b8fa9b9140a5f4a78e3d0cc1&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:6f552362b3fffcfce180dd637a923cc5f8c6efea007b1ceec279c6331e1401a9</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · status</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:403,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;6f552362b3fffcfce180dd637a923cc5f8c6efea007b1ceec279c6331e1401a9&quot;,&quot;content_hash&quot;:&quot;164babb8199be9cf1cd5db2b17a49659bb3978b04eda23bad0a942cf3a374672&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:a3a24d5b862f2e3ea10bcaaf811660137c93898a29630f31060ef5b7b318317c</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;User-agent: BLEXBot\nDisallow: /\n\nUser-agent: Twitterbot\nDisallow:\n\n\n\nUser-agent: *\nDisallow: /action/\nDisallow: /publish\nDisallow: /sign-in\nDisallow: /channel-frame\nDisallow: /session-attribution-frame\nDisallow: /visited-surface-frame\nDisallow: /feed/private\nDisallow: /feed/podcast/*/private/*.rss\nDisallow: /subscribe\nDisallow: /lovestack/*\nDisallow: /p/*/comment/*\nDisallow: /inbox/post/*\nDisallow: /notes/post/*\nDisallow: /embed\n\nUser-agent: facebookexternalhit\nAllow: /\nAllow: /subscribe\n\n\nSITEMAP: https://substack.com/sitemap.xml\nSITEMAP: https://substack.com/news_sitemap.xml\n\n&quot;,&quot;chain_hash&quot;:&quot;a3a24d5b862f2e3ea10bcaaf811660137c93898a29630f31060ef5b7b318317c&quot;,&quot;content_hash&quot;:&quot;57f4ed4d89a7378e8faee0c7aa75fa31b54ff1b3524423368835f0737653cf40&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:eeff197855d71bcd2477923c30b4788109e25b1c9be28a80632f7f348931fc2b</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body_bytes</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:585,&quot;chain_hash&quot;:&quot;eeff197855d71bcd2477923c30b4788109e25b1c9be28a80632f7f348931fc2b&quot;,&quot;content_hash&quot;:&quot;022e260f128fb1fe967e18b5605860b5f6685bd23e6047441aef7f330819c35d&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:e5f5aca6c41eb39ee3b8ce558080f345f12bd511be1e6ce2361d0badb880db66</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body_sha256</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;e468186aecca926921a597e3b593f101d82741e04874f7f723007d47adb3b1e8&quot;,&quot;chain_hash&quot;:&quot;e5f5aca6c41eb39ee3b8ce558080f345f12bd511be1e6ce2361d0badb880db66&quot;,&quot;content_hash&quot;:&quot;b419f6bad568b0d335b026cc283ac2492e7ced8d19639a3b32ab269b74f7fe8d&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:0c36f396cedff485e3d6cb9fd3ea445d7e0bd6f26fe137a6689026e7332efae4</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Amazonbot</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;0c36f396cedff485e3d6cb9fd3ea445d7e0bd6f26fe137a6689026e7332efae4&quot;,&quot;content_hash&quot;:&quot;e859a4ecee35749197e518ff45cfef7b80ff2d7b58a22b98198f00f13cd9689b&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:2b61ca940e0c04b40370773619c8f722cde58ca2ea76cc4d531577337153b24e</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Applebot-Extended</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;2b61ca940e0c04b40370773619c8f722cde58ca2ea76cc4d531577337153b24e&quot;,&quot;content_hash&quot;:&quot;2372ba8e340415871172eae0b9d7ef8587783dbde9adf06c546af31885d53f7b&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:5ea272f30a987dfc3ad72c9d9ec721e193371acc92f366636ad17aac996fa368</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Bytespider</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;5ea272f30a987dfc3ad72c9d9ec721e193371acc92f366636ad17aac996fa368&quot;,&quot;content_hash&quot;:&quot;adae77ac5c9a289b400989aa6651ff769a682de9a5e51b866431bddbb77be246&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:06a5167c63f2f0a3e529b028fd6e27378389db8b9664290c85f1c8db61608b5d</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:CCBot</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;06a5167c63f2f0a3e529b028fd6e27378389db8b9664290c85f1c8db61608b5d&quot;,&quot;content_hash&quot;:&quot;8dd603f6a47efd0dd85acbd1c1219c83bcecb0689027726b8393386c23142a68&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:CCBot&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:30d2ccbeb16c09ccf897bb89c3f93677e5031c15d2110c4cbdb14f2da2318172</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:ChatGPT-User</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;30d2ccbeb16c09ccf897bb89c3f93677e5031c15d2110c4cbdb14f2da2318172&quot;,&quot;content_hash&quot;:&quot;4c43f2623a1859a5cdb356ef4fcc9fd3d34f38d30936ad101873f04053ec5b8d&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ChatGPT-User&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:a66df8b57efb01567e803c229956609c7e05b7a13246f82181bc41a75b509bf0</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:ClaudeBot</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;a66df8b57efb01567e803c229956609c7e05b7a13246f82181bc41a75b509bf0&quot;,&quot;content_hash&quot;:&quot;facbb368c3ef7e8347e23e8a96a567d68554d848e185041e0d1b617802c0e571&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ClaudeBot&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:e44666c920159f1b7dadd57f0f292ad614ff794a4f894d96c34f17720745b4ca</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:GPTBot</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;e44666c920159f1b7dadd57f0f292ad614ff794a4f894d96c34f17720745b4ca&quot;,&quot;content_hash&quot;:&quot;2be75387f10ce421a99617275cb71c0e98aa0a2dbe5bc586ea41a473afc9c034&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:GPTBot&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:443c918bddec91e1f012b38f8f8820e1c4d9c90ef6f8eed58c762081b332d281</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Google-Extended</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;443c918bddec91e1f012b38f8f8820e1c4d9c90ef6f8eed58c762081b332d281&quot;,&quot;content_hash&quot;:&quot;ab99bd36e25877c2d1a3ba8c19d7c9f71a9af55aea02e6209755133e66d9bf26&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Google-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:11e2841b68e17c685de970ab8b66b6b899464f728c49e5d82eb0763fc145e414</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:OAI-SearchBot</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;11e2841b68e17c685de970ab8b66b6b899464f728c49e5d82eb0763fc145e414&quot;,&quot;content_hash&quot;:&quot;09624c8f88473981e9686437936b87c546667aba84345cb94f16136723772d3f&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:OAI-SearchBot&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:6735b0ff5815c243fa8b9808350a3cf559d308de4c6ed0af6825f7057eb5a080</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:PerplexityBot</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;6735b0ff5815c243fa8b9808350a3cf559d308de4c6ed0af6825f7057eb5a080&quot;,&quot;content_hash&quot;:&quot;bcdacd91af2b65e2637b2a4e2dfe4bbea3f0cd229c2ec6419b894730f77c08e4&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:d04fb76ba8697df2bbf8f29692c0d785519e1d97c4fbe7a991b1d0940ef842d9</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:anthropic-ai</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;d04fb76ba8697df2bbf8f29692c0d785519e1d97c4fbe7a991b1d0940ef842d9&quot;,&quot;content_hash&quot;:&quot;73f4c99619557891302ca616878f12c230c52232bdbb3769c5b2a154856b9398&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:53d8bc230180e88d8f0484c853a8637e1e803b4f6040bb774f10a8f51554de54</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:meta-externalagent</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;absent&quot;,&quot;chain_hash&quot;:&quot;53d8bc230180e88d8f0484c853a8637e1e803b4f6040bb774f10a8f51554de54&quot;,&quot;content_hash&quot;:&quot;d88b73dab1f9a7b10f755108ba2303ffdf3d5e1f0ca5fa91807670e8831c1bd4&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:19fd31715a17fc5cb4c0bd178d4630f07b062ec15e95e6ed494e2794f85b8647</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · content_type</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;chain_hash&quot;:&quot;19fd31715a17fc5cb4c0bd178d4630f07b062ec15e95e6ed494e2794f85b8647&quot;,&quot;content_hash&quot;:&quot;dc285284ecba7fe28d1c3403dc45d53c58801027c3dbf6d50e9956607f11a77b&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:28fe7f03bdcbaa59d6c4df542215c7e2c8f09cafd47ee7f406306ed2cd81c7a7</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · status</title>
+    <updated>2026-12-20T23:55:14.628Z</updated>
+    <category term="consent-census"/>
+    <link href="https://substack.com/robots.txt"/>
+    <content type="text">{&quot;after&quot;:403,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;28fe7f03bdcbaa59d6c4df542215c7e2c8f09cafd47ee7f406306ed2cd81c7a7&quot;,&quot;content_hash&quot;:&quot;bf0ae5e641f717a932e78fc706673bce19449ded59bf214883febb640608be8e&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-20T23:55:14.628Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:deal-audit-ledger:c74325adb29d33dcfa13f9ff1d1d7bc12d38567752b086c84146e04d1a33b649</id>
     <title>[실거래 취소·정정 원장 — 아파트 매매 (서울)] [변경] deal:11680:20261113:대치동:316:은마:76.79:9:316000 · cdealDay</title>
@@ -285,166 +445,6 @@
     <category term="ai-jobs-ledger"/>
     <link href="https://api.ashbyhq.com/posting-api/job-board/openai"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;openai&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Executive Recruiting Coordinator, London&quot;},&quot;chain_hash&quot;:&quot;263a42cfecea77dfe54701655e0b079beb59f5e09fedf1033c816a362a735197&quot;,&quot;content_hash&quot;:&quot;8bb363aa7e2f0de8b2b552d0667b36bcda4629af106cece11165b4b619d3da5d&quot;,&quot;entity_id&quot;:&quot;job:openai:e0bc98d6-a079-4821-89a2-0dedd9a6082d&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-20T00:06:00.308Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/openai&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:0a1849a80fa7bd5307b091f08eceb96f31f690e22dc1c76cfdb8c44eef763649</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · body_sha256</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;74a4dfd7d3a07f973ab2593bba7ac264cd8ad4fe13137a268d35f707a286537b&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;0a1849a80fa7bd5307b091f08eceb96f31f690e22dc1c76cfdb8c44eef763649&quot;,&quot;content_hash&quot;:&quot;fcf76b88fe0864f2292996bbb79cc8bb21b41c5ab4690c01ffcf7bfe53e0dd58&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:bc8c4dc913e4d1e51be60264ea477732ced8daf8539d3af2d9a22cd9a1609580</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · content_type</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;bc8c4dc913e4d1e51be60264ea477732ced8daf8539d3af2d9a22cd9a1609580&quot;,&quot;content_hash&quot;:&quot;56d4aad59b0b70c322b8f8f054f8a3d71e3c1ff62ae12e7f2e75254cf53376eb&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:7b67a669c13d56af7027e70cd4fa936c26f23461f9816750be084cadf5213f69</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · status</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;7b67a669c13d56af7027e70cd4fa936c26f23461f9816750be084cadf5213f69&quot;,&quot;content_hash&quot;:&quot;dfa4cf0c69f6077b01e776409f4085a8a35c5ddaeb646f79e1a27ac1d9c56046&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:d40505d4ba36295820d4e74719a25f0dea4c15ebec6e13d86b23345e40947745</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;User-agent: BLEXBot\nDisallow: /\n\nUser-agent: Twitterbot\nDisallow:\n\n\n\nUser-agent: *\nDisallow: /action/\nDisallow: /publish\nDisallow: /sign-in\nDisallow: /channel-frame\nDisallow: /session-attribution-frame\nDisallow: /visited-surface-frame\nDisallow: /feed/private\nDisallow: /feed/podcast/*/private/*.rss\nDisallow: /subscribe\nDisallow: /lovestack/*\nDisallow: /p/*/comment/*\nDisallow: /inbox/post/*\nDisallow: /notes/post/*\nDisallow: /embed\n\nUser-agent: facebookexternalhit\nAllow: /\nAllow: /subscribe\n\n\nSITEMAP: https://substack.com/sitemap.xml\nSITEMAP: https://substack.com/news_sitemap.xml\n\n&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;d40505d4ba36295820d4e74719a25f0dea4c15ebec6e13d86b23345e40947745&quot;,&quot;content_hash&quot;:&quot;649b0c2533fd07f6fca71129f3a7697e2fb591a21f9eb6772e50667da7b8941c&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:9df8034413b66b6e99e770691d7e8a97cd0ac91f66e474693a8dd2afeedc24d4</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body_bytes</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:585,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;9df8034413b66b6e99e770691d7e8a97cd0ac91f66e474693a8dd2afeedc24d4&quot;,&quot;content_hash&quot;:&quot;5d4ba328886e251d7a07b6fd792e184f17b5d1574657f2d697255a5540cfe876&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:1dcbf9adb6ea24871b7d7bd0e15f2de4674d418873768d0e45370c31a5c41d6a</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · body_sha256</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;e468186aecca926921a597e3b593f101d82741e04874f7f723007d47adb3b1e8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1dcbf9adb6ea24871b7d7bd0e15f2de4674d418873768d0e45370c31a5c41d6a&quot;,&quot;content_hash&quot;:&quot;6a5bc141df9fa7c45de15caadb6082901533fcf4ef8b1c78daafaaf4de43026e&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:d5eb05ad3d95d9e8e0fdcb2a69b093745f7d2e3fa6e6be18b16a544cbb0ef72b</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Amazonbot</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;d5eb05ad3d95d9e8e0fdcb2a69b093745f7d2e3fa6e6be18b16a544cbb0ef72b&quot;,&quot;content_hash&quot;:&quot;148f09c2151da25faaf67fa2f802a26ee6d55513f5854677493cb125ba54e4f5&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:5165daef789ebf56be9f38345f4f26a4fcee53b722231e6656cedccf5f06199d</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Applebot-Extended</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;5165daef789ebf56be9f38345f4f26a4fcee53b722231e6656cedccf5f06199d&quot;,&quot;content_hash&quot;:&quot;4bb287d76a6b61b16ce0398d9c229a11816f33ce251eccf768d1db3082ebf66d&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:a93adf8f1616f5263ff3a126f42b7ddf6dcf33e243dd63e2a7eaee91bf823772</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Bytespider</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;a93adf8f1616f5263ff3a126f42b7ddf6dcf33e243dd63e2a7eaee91bf823772&quot;,&quot;content_hash&quot;:&quot;f3f2694c6b8a1042b2f619e76d63505e8fd40944ed8a5ae6a76cc2755c9ce1ff&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:1bd7e55de108044ae778f048a3fb3c08ad9d30f2cfa9bba65394b8b88504e5ae</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:CCBot</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1bd7e55de108044ae778f048a3fb3c08ad9d30f2cfa9bba65394b8b88504e5ae&quot;,&quot;content_hash&quot;:&quot;79f25397b1b150f0fb5ae1b252faf3f631e0a40d167e8d5afc84f98f8f6f861e&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:CCBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:96e8545648fa1c0f0dd45cd9f081774aeadab408bdda6cbfb54f112ac7d4a604</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:ChatGPT-User</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;96e8545648fa1c0f0dd45cd9f081774aeadab408bdda6cbfb54f112ac7d4a604&quot;,&quot;content_hash&quot;:&quot;2d8cdaf99586c8e4ba2d5f79de9d77289d2d7a555f56b71de78a9d91dc596ca9&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ChatGPT-User&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:b49df97b5d2b2bfc5f6b23290282b8663bbd5bc9062adfeae455cdc1262f49d4</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:ClaudeBot</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b49df97b5d2b2bfc5f6b23290282b8663bbd5bc9062adfeae455cdc1262f49d4&quot;,&quot;content_hash&quot;:&quot;1bde9556c9b440f691863718b9569d2841a9111f9989e4dd59a24a1b9fbf6ba9&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:ClaudeBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:bb3987c77b273dba062886cb53baac0786036442c6687a463076b43bb6ccbe93</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:GPTBot</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;bb3987c77b273dba062886cb53baac0786036442c6687a463076b43bb6ccbe93&quot;,&quot;content_hash&quot;:&quot;e166c5de8abd9b907d03c187338b6c8442bf595d9f9e37c0c5dfc5b61647de5f&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:GPTBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:00a6e458ba5cb4d14322e9c177a3b59cd4b4360e9e3fabc894b0b476c2c2c592</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:Google-Extended</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;00a6e458ba5cb4d14322e9c177a3b59cd4b4360e9e3fabc894b0b476c2c2c592&quot;,&quot;content_hash&quot;:&quot;f5094669c4a4fe89a90402ce9c6121a43e391811c02efea873d3f76a2307c033&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Google-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:672d670b79dd28090d6bf0932cfe31701928ccbdf6a8cfdc044c8fb3c893c9b1</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:OAI-SearchBot</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;672d670b79dd28090d6bf0932cfe31701928ccbdf6a8cfdc044c8fb3c893c9b1&quot;,&quot;content_hash&quot;:&quot;4ccad63c38947ade10a726aa38b8a50313b45529f286646545faaa68841dab49&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:OAI-SearchBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:21de00fd8be7abb13a4ce1af15f59aa99c671f1b067e88ab1e2bd93a2b5771a2</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:PerplexityBot</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;21de00fd8be7abb13a4ce1af15f59aa99c671f1b067e88ab1e2bd93a2b5771a2&quot;,&quot;content_hash&quot;:&quot;08832ab48bf8bb987d39b59f501001a334b6a0c109b65070159169cad27f1f87&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:PerplexityBot&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:43d369ba4d2cdfda773092a1d63ecc082c0a81bcc55f41c16a5eed8d3b00cada</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:anthropic-ai</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;43d369ba4d2cdfda773092a1d63ecc082c0a81bcc55f41c16a5eed8d3b00cada&quot;,&quot;content_hash&quot;:&quot;cb8465963af91ac5789d070b25ea819488462052c5119317c8068cf45046fef8&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:cb05fd3e949b353bba14067db9db4360b168cdb1b8f85564ceba8f1870c0f7bb</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · bot:meta-externalagent</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;cb05fd3e949b353bba14067db9db4360b168cdb1b8f85564ceba8f1870c0f7bb&quot;,&quot;content_hash&quot;:&quot;1f037bd902b958047c502e336df366278a85ab033bfed1df44cdebdb8697a517&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:952ef4f1486d46e064622bc3eb76dd725a457f67175529365e1cae958a50beb3</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · content_type</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;text/plain; charset=utf-8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;952ef4f1486d46e064622bc3eb76dd725a457f67175529365e1cae958a50beb3&quot;,&quot;content_hash&quot;:&quot;5a4e154d034ec2f0ca75499ed29d3af3a66a783851103fcb7b83efe35819cdf0&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:23e192143c68592ce0498ee3e65eca5c0983886106f70cb248090f21ab1e6717</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:robots-txt · status</title>
-    <updated>2026-12-19T23:24:46.851Z</updated>
-    <category term="consent-census"/>
-    <link href="https://substack.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:403,&quot;chain_hash&quot;:&quot;23e192143c68592ce0498ee3e65eca5c0983886106f70cb248090f21ab1e6717&quot;,&quot;content_hash&quot;:&quot;9846fa08d975f03f3d11f1034137606f9af6e93d6f79b83e9a459b8efb7f81aa&quot;,&quot;entity_id&quot;:&quot;probe:substack.com:robots-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-19T23:24:46.851Z&quot;,&quot;source_url&quot;:&quot;https://substack.com/robots.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:ai-vendor-ledger:492a5e85043f7b0bd8774dccaf1df755d8a02255859f55384e72fee0c8343c97</id>
