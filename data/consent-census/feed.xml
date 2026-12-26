@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:consent-census</id>
   <title>Agent-Web 동의 센서스 — robots.txt·llms.txt</title>
-  <updated>2026-12-25T00:34:44.763Z</updated>
+  <updated>2026-12-26T00:28:29.133Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:consent-census:57ddb41fdb8688f63c129b59e32b9066ebee3bc7607969b7218af26165b989ee</id>
+    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-26T00:28:29.133Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;85039f37414f86bb11f599cb5a2ffc443722e1a31c4eca0aaea5e1ecec0c6487&quot;,&quot;before&quot;:&quot;60469cf6e7e8bff628edf104059f1240f1df4135768aa820a737114b0a46bb18&quot;,&quot;chain_hash&quot;:&quot;57ddb41fdb8688f63c129b59e32b9066ebee3bc7607969b7218af26165b989ee&quot;,&quot;content_hash&quot;:&quot;2433ad75f830b27bb4b72765e3acdfce50b4c588ac510fac15409eba2f1018b3&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-26T00:28:29.133Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:e4683fe9251609ea47f257c404beb58f2facf4e3fd3d7ed9b81f622561e1d509</id>
+    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-26T00:28:29.133Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:652826,&quot;before&quot;:643916,&quot;chain_hash&quot;:&quot;e4683fe9251609ea47f257c404beb58f2facf4e3fd3d7ed9b81f622561e1d509&quot;,&quot;content_hash&quot;:&quot;98c0fa625266e8221ad3fe209c540a5738884ae60a47fd443c1d1baca7ff7ba9&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-26T00:28:29.133Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:consent-census:2fd442045203a8a8419f286196ddb333b2369134e1848547615133224986f5fd</id>
     <title>[변경] probe:nature.com:robots-txt · status</title>
@@ -339,19 +353,5 @@
     <updated>2026-12-24T00:40:47.591Z</updated>
     <link href="https://hankyung.com/robots.txt"/>
     <content type="text">{&quot;after&quot;:&quot;text/plain&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;a6c397314c66deb8d00495901d8411747340b8cf24f68a814d2e21ac958d7687&quot;,&quot;content_hash&quot;:&quot;0f540ebbb5667c5c6b8fd0c85a3bfd1ed1c07b39edceb5e878458b2620340636&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-24T00:40:47.591Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:02c3771943dce5b85b6ce4b42124adfb96d9beac1c327630e06fd9669e382bc2</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:meta-externalagent</title>
-    <updated>2026-12-24T00:40:47.591Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;02c3771943dce5b85b6ce4b42124adfb96d9beac1c327630e06fd9669e382bc2&quot;,&quot;content_hash&quot;:&quot;09167cdcb1aea203c8b6a0ef22530a28dae3f28f547b7b26c2dd204e0c06b446&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:meta-externalagent&quot;,&quot;observed_at&quot;:&quot;2026-12-24T00:40:47.591Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:edb09decbb7632ee52e63431126c43365b000711050f01a11084de6fe3fee95a</id>
-    <title>[변경] probe:hankyung.com:robots-txt · bot:anthropic-ai</title>
-    <updated>2026-12-24T00:40:47.591Z</updated>
-    <link href="https://hankyung.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;absent&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;edb09decbb7632ee52e63431126c43365b000711050f01a11084de6fe3fee95a&quot;,&quot;content_hash&quot;:&quot;e6f74e3b3dd25faa3b315e56af217289fa0007cb41217c4910f099599594b890&quot;,&quot;entity_id&quot;:&quot;probe:hankyung.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:anthropic-ai&quot;,&quot;observed_at&quot;:&quot;2026-12-24T00:40:47.591Z&quot;,&quot;source_url&quot;:&quot;https://hankyung.com/robots.txt&quot;}</content>
   </entry>
 </feed>

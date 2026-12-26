@@ -3,9 +3,25 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-25T01:56:27.566Z</updated>
+  <updated>2026-12-26T00:28:29.133Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:e4683fe9251609ea47f257c404beb58f2facf4e3fd3d7ed9b81f622561e1d509</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-26T00:28:29.133Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:652826,&quot;before&quot;:643916,&quot;chain_hash&quot;:&quot;e4683fe9251609ea47f257c404beb58f2facf4e3fd3d7ed9b81f622561e1d509&quot;,&quot;content_hash&quot;:&quot;98c0fa625266e8221ad3fe209c540a5738884ae60a47fd443c1d1baca7ff7ba9&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-26T00:28:29.133Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:57ddb41fdb8688f63c129b59e32b9066ebee3bc7607969b7218af26165b989ee</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-26T00:28:29.133Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;85039f37414f86bb11f599cb5a2ffc443722e1a31c4eca0aaea5e1ecec0c6487&quot;,&quot;before&quot;:&quot;60469cf6e7e8bff628edf104059f1240f1df4135768aa820a737114b0a46bb18&quot;,&quot;chain_hash&quot;:&quot;57ddb41fdb8688f63c129b59e32b9066ebee3bc7607969b7218af26165b989ee&quot;,&quot;content_hash&quot;:&quot;2433ad75f830b27bb4b72765e3acdfce50b4c588ac510fac15409eba2f1018b3&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-26T00:28:29.133Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:2db1b753db38d7781812c5267cd6289ee61497b5e1cd0867f8ce33f1377afe7c</id>
     <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8771056002</title>
@@ -165,22 +181,6 @@
     <category term="ai-jobs-ledger"/>
     <link href="https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;scale-ai&quot;,&quot;location&quot;:&quot;San Francisco, CA; New York, NY&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Enterprise Account Based Marketing Lead&quot;},&quot;chain_hash&quot;:&quot;ceec8d80bf1e8153fa5162c8664e21bbbc1a26956a1a57e4f0455516e50ea3f6&quot;,&quot;content_hash&quot;:&quot;e60d65f1aea542b53eb771a415343f2f25ab6f920c85d186097a5a82c5c53a69&quot;,&quot;entity_id&quot;:&quot;job:scale-ai:4739727005&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-25T01:56:27.566Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/scaleai/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:bf3b1bed48e566875a2693e40fcdc2d8078762dbffb30913b043c28c98f3f090</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · body_sha256</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea&quot;,&quot;chain_hash&quot;:&quot;bf3b1bed48e566875a2693e40fcdc2d8078762dbffb30913b043c28c98f3f090&quot;,&quot;content_hash&quot;:&quot;3f8d858cb1cba195177a2bc77ed2b4eb1cd17a6e473b755354b4b52d01f45efa&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:75b25d57139555902c5a3b57e22144e59e184f09c49f4aeefb0a10f610de26af</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · content_type</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/html; charset=utf-8&quot;,&quot;chain_hash&quot;:&quot;75b25d57139555902c5a3b57e22144e59e184f09c49f4aeefb0a10f610de26af&quot;,&quot;content_hash&quot;:&quot;39b05fa74eb8971e7f598ef5a040c8108b0c416c9056089b9b3a0a96f1f7ff15&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:d99b38bba30bc061014d1727124bf41cd99dcb802b907000f8d80f0883c782fd</id>
