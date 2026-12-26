@@ -3,9 +3,25 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-26T23:33:59.294Z</updated>
+  <updated>2026-12-26T23:58:40.256Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:efc736a157aeb0c6358c881d83a0cc348f028a893f2ae1239d001f0f69b12ab4</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-26T23:58:40.256Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:653294,&quot;before&quot;:652826,&quot;chain_hash&quot;:&quot;efc736a157aeb0c6358c881d83a0cc348f028a893f2ae1239d001f0f69b12ab4&quot;,&quot;content_hash&quot;:&quot;05add3cb92f6632588309ce75d9a247e15459f0233739d7bf0bd3fa02db065a0&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-26T23:58:40.256Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:92ddb19f8fb037ade57df19f145b524f196b0cd8ae2a0835688083d731e740dd</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-26T23:58:40.256Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;8250901c684746061e9894f6670ba1108c9c4d43e3529ca14f4cc0754854e3f5&quot;,&quot;before&quot;:&quot;85039f37414f86bb11f599cb5a2ffc443722e1a31c4eca0aaea5e1ecec0c6487&quot;,&quot;chain_hash&quot;:&quot;92ddb19f8fb037ade57df19f145b524f196b0cd8ae2a0835688083d731e740dd&quot;,&quot;content_hash&quot;:&quot;401ec4e7e2005e043796f69df6e116457c253584e57f74f0953ccd2b71e0ca75&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-26T23:58:40.256Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:ai-vendor-ledger:71d2e7e4fc11ae76ceaf8e79c8e92527fcdd2d01d5a1ed3de58e306f09927f1e</id>
     <title>[AI 벤더 원장 — 모델·가격·컨텍스트 (전 벤더)] [신규] model:z-ai/glm-5.3:tee</title>
@@ -341,22 +357,6 @@
     <category term="ai-jobs-ledger"/>
     <link href="https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;scale-ai&quot;,&quot;location&quot;:&quot;San Francisco, CA; New York, NY&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Enterprise Account Based Marketing Lead&quot;},&quot;chain_hash&quot;:&quot;ceec8d80bf1e8153fa5162c8664e21bbbc1a26956a1a57e4f0455516e50ea3f6&quot;,&quot;content_hash&quot;:&quot;e60d65f1aea542b53eb771a415343f2f25ab6f920c85d186097a5a82c5c53a69&quot;,&quot;entity_id&quot;:&quot;job:scale-ai:4739727005&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-25T01:56:27.566Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/scaleai/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:d99b38bba30bc061014d1727124bf41cd99dcb802b907000f8d80f0883c782fd</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · status</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:503,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;d99b38bba30bc061014d1727124bf41cd99dcb802b907000f8d80f0883c782fd&quot;,&quot;content_hash&quot;:&quot;dcd6ccd69aa04cac0745a23b0004546ebd42211a187210ff47ddb89ddefdd059&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:6c6ad1109c1821aea2741cd764f5d4aa051097119f92eef73d3f3c6f47f71421</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:robots-txt · body</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;User-agent: *\nSitemap: https://www.nature.com/sitemap.xml\nSitemap: https://www.nature.com/subjects/sitemap.xml\nSitemap: https://www.nature.com/naturecareers/sitemapindex.xml\nSitemap: https://www.nature.com/latest-news/sitemap.xml\nSitemap: https://www.nature.com/sitemap-subjects-index.xml\nDisallow: /search\nDisallow: */1000$\nDisallow: /*/*/*/pf/\nDisallow: /*.otmi$\nDisallow: /*/*/*/*/otmi/\nDisallow: /*/*/*/*/fp/\nDisallow: /protocolexchange/labgroups/\nDisallow: /naturecareers/jobs/search\nDisallow: /webcasts/*\nDisallow: /*draft=*\nDisallow: /*foxtrotcallback=*\nDisallow: /*origin=*\nDisallow: /my-account\nDisallow: /*proof=t%2Btarget%3D\\*\nDisallow: /*proof=*\nDisallow: /*/figures\nDisallow: /*/tables\nDisallow: /*/schemes\nDisallow: /*/structures\nDisallow: /*/metrics\nDisallow: /*/save-research\nDisallow: /*/saved-research\nDisallow: /saved-research\nDisallow: /platform/contextual\nDisallow: /articles/*.ris\nDisallow: /nature-index/article-api/\nDisallow: /nature-index/articles/saudi-arabia\nDisallow: /nature-index/articles/saudi-arabia-altmetric\nDisallow: /nature-index/city-maps/\nDisallow: /nature-index/country-outputs-api/\nDisallow: /nature-index/country-suggestion\nDisallow: /nature-index/country-suggestion/news-archive\nDisallow: /nature-index/global-city-map/data\nDisallow: /nature-index/institution-outputs-api/\nDisallow: /nature-index/institution-suggestion\nDisallow: /nature-index/institution-suggestion/news-archive\nDisallow: /naturecareers/session-img/\nDisallow: /naturecareers/jobsrss/\nDisallow: /nature-index/annual-tables/export/\nDisallow: /nature-index/country-outputs/export/\nDisallow: /nature-index/country-territory-research-output/export\nDisallow: /nature-index/institution-outputs/export/\nDisallow: /nature-index/institution-research-output/export\nDisallow: /nature-index/news/archive/search/by-country\nDisallow: /nature-index/news/archive/search/by-institution\nDisallow: /nature-index/annual-tables/2021/academic-normalized\nDisallow: */platform/disqus*\nDisallow: */cas-redirect/*\nUser-Agent: Amazonbot\nDisallow: /\nUser-Agent: anthropic-ai\nDisallow: /\nUser-Agent: Applebot-Extended\nDisallow: /\nUser-Agent: Bytespider\nDisallow: /\nUser-Agent: CCBot\nDisallow: /\nUser-Agent: ClaudeBot\nDisallow: /\nUser-Agent: FacebookBot\nDisallow: /\nUser-Agent: GPTBot\nDisallow: /\nUser-Agent: Google-Extended\nDisallow: /\nUser-Agent: GoogleOther\nDisallow: /\nUser-Agent: PerplexityBot\nDisallow: /\nUser-Agent: YouBot\nDisallow: /\nUser-Agent: meta-externalagent\nDisallow: /\nUser-Agent: ImagesiftBot\nDisallow: /\nUser-Agent: cohere-ai\nDisallow: /\nUser-Agent: Diffbot\nDisallow: /\nUser-Agent: FriendlyCrawler\nDisallow: /\nUser-Agent: img2dataset\nDisallow: /\nUser-Agent: omgili\nDisallow: /\nUser-Agent: omgilibot\nDisallow: /\nUser-Agent: Claude-Web\nDisallow: /\nUser-Agent: ChatGPT-User\nDisallow: /\n&quot;,&quot;chain_hash&quot;:&quot;6c6ad1109c1821aea2741cd764f5d4aa051097119f92eef73d3f3c6f47f71421&quot;,&quot;content_hash&quot;:&quot;3c8c82aaefd6d4dcbd75a7c11329d325ffccd9ef1d7e798f42ece68b70ec504b&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:89c3653ebc1fcc0267f657da941edf50938481a33271cc7d975a7c861fe55c2d</id>
