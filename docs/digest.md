@@ -1,98 +1,82 @@
-# Chronicle 다이제스트 — 2026-12-21
+# Chronicle 다이제스트 — 2026-12-28
 
-> 최근 30일(2026-11-21~) 관측. 시간해자 아카이브의 축적물 요약.
+> 최근 30일(2026-11-28~) 관측. 시간해자 아카이브의 축적물 요약.
 
 ## 한눈에
-- 소스 **12개** · 추적 엔티티 **131,478** · 원장 총 이벤트 **260,719** · 체인 총 길이 **260,719**
-- 이번 기간: 소멸 **1563** · 수정 **14628** · 신규 **10,903**
+- 소스 **12개** · 추적 엔티티 **132,130** · 원장 총 이벤트 **263,494** · 체인 총 길이 **263,494**
+- 이번 기간: 소멸 **1284** · 수정 **7675** · 신규 **4,655**
 - **3중 공증**: 해시체인 12/12 소스 봉인 · git 히스토리 · TSA 외부앵커 **12/12** 머리 고정
 
 ## 사라진 것 — 소멸 (지금 찍은 자만 소유)
-- `deal-audit-ledger` **deal:11110:20261012:익선동:55:현대뜨레비앙:48.54:6:51000** — {"LAWD_CD":"11110","_chronicle_window_date":"2026-10-12","aptDong":"","aptNm":"현대뜨레비앙","aptSeq":"11110-102","bonbun":"0055","bubun":"0000","… _(2026-12-20)_
-- `deal-audit-ledger` **deal:11290:20260910:길음동:1290:길음역롯데캐슬트윈골드아파트:59.87:15:138000** — {"LAWD_CD":"11290","_chronicle_window_date":"2026-09-10","aptDong":"","aptNm":"길음역롯데캐슬트윈골드아파트","aptSeq":"11290-6031","bonbun":"1290","bubun"… _(2026-12-20)_
-- `deal-audit-ledger` **deal:11380:20261103:역촌동:43-55:청우참조은:50.31:2:28700** — {"LAWD_CD":"11380","_chronicle_window_date":"2026-11-03","aptDong":"","aptNm":"청우참조은","aptSeq":"11380-404","bonbun":"0043","bubun":"0055","b… _(2026-12-20)_
-- `deal-audit-ledger` **deal:11470:20260921:목동:962:트라팰리스웨스턴에비뉴:146.1:13:349500** — {"LAWD_CD":"11470","_chronicle_window_date":"2026-09-21","aptDong":"","aptNm":"트라팰리스웨스턴에비뉴","aptSeq":"11470-4349","bonbun":"0962","bubun":"0… _(2026-12-20)_
-- `deal-audit-ledger` **deal:11530:20260922:구로동:501:신구로자이:101.96:28:99500** — {"LAWD_CD":"11530","_chronicle_window_date":"2026-09-22","aptDong":"","aptNm":"신구로자이","aptSeq":"11530-3269","bonbun":"0501","bubun":"0000","… _(2026-12-20)_
-- `deal-audit-ledger` **deal:11740:20261015:길동:103-5:청원파크빌3:84.15:3:74000** — {"LAWD_CD":"11740","_chronicle_window_date":"2026-10-15","aptDong":"","aptNm":"청원파크빌3","aptSeq":"11740-2573","bonbun":"0103","bubun":"0005",… _(2026-12-20)_
-- `ai-jobs-ledger` **job:anthropic:5386214008** — Data Center Facility Operations Lead _(2026-12-20)_
-- `ai-jobs-ledger` **job:anthropic:5473862008** — Recruiter, GTM  - Seoul _(2026-12-20)_
-- `ai-jobs-ledger` **job:anthropic:5514565008** — Research Operations, Security Labs _(2026-12-20)_
-- `ai-jobs-ledger` **job:databricks:8438948002** — Core Account Executive - Vietnam _(2026-12-20)_
-- `ai-jobs-ledger` **job:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2** — GTM Enablement - Onboarding & Operations _(2026-12-20)_
-- `ai-jobs-ledger` **job:elevenlabs:78fdf018-aa20-456b-8cc1-66eb7d4fed67** — Technical Recruiter (FDE), LATAM _(2026-12-20)_
-- `ai-jobs-ledger` **job:openai:90cf64cc-4276-433f-bdf0-7cf69309bbd2** — Partner Director, PwC _(2026-12-20)_
-- `ai-jobs-ledger` **job:openai:98f65aa5-0f19-4942-9296-63382883dc55** — Site Selection Lead _(2026-12-20)_
-- `ai-jobs-ledger` **job:openai:e0bc98d6-a079-4821-89a2-0dedd9a6082d** — Executive Recruiting Coordinator, London _(2026-12-20)_
-- `ai-vendor-ledger` **model:inclusionai/ling-3.0-flash-vl** — inclusionAI: Ling 3.0 Flash VL _(2026-12-19)_
-- `ai-vendor-ledger` **model:meta/muse-ember-1.1:free** — Meta: Muse Ember 1.1 (free) _(2026-12-19)_
-- `ai-vendor-ledger` **model:meta/muse-spark-1.2-contributor** — Meta: Muse Spark 1.2 Contributor _(2026-12-19)_
-- `ai-vendor-ledger` **model:meta/muse-spark-1.3-contributor** — Meta: Muse Spark 1.3 Contributor _(2026-12-19)_
-- `ai-vendor-ledger` **model:morph/morph-v3-fast:batch** — Morph: Morph V3 Fast (batch) _(2026-12-19)_
-- `ai-vendor-ledger` **model:z-ai/glm-4.5** — Z.ai: GLM 4.5 _(2026-12-19)_
-- `ai-vendor-ledger` **model:z-ai/glm-4.5v** — Z.ai: GLM 4.5V _(2026-12-19)_
-- `ai-vendor-ledger` **model:z-ai/glm-5-turbo** — Z.ai: GLM 5 Turbo _(2026-12-19)_
-- `ai-vendor-ledger` **model:~google/gemini-hydrogen-latest** — Google: Gemini Hydrogen Latest _(2026-12-19)_
-- `deal-audit-ledger` **deal:11215:20261113:구의동:589-10:아크로리버:132.0263:18:126000** — {"LAWD_CD":"11215","_chronicle_window_date":"2026-11-13","aptDong":"","aptNm":"아크로리버","aptSeq":"11215-106","bonbun":"0589","bubun":"0010","b… _(2026-12-19)_
-- …외 1538건 더 (원장 changes.jsonl에 전량 보존)
+- `deal-audit-ledger` **deal:11110:20260929:내수동:110-15:킹스매너:194.43:6:265000** — {"LAWD_CD":"11110","_chronicle_window_date":"2026-09-29","aptDong":"","aptNm":"킹스매너","aptSeq":"11110-118","bonbun":"0110","bubun":"0015","bu… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11110:20261019:연건동:195-10:이화에수풀:19.86:10:24000** — {"LAWD_CD":"11110","_chronicle_window_date":"2026-10-19","aptDong":"","aptNm":"이화에수풀","aptSeq":"11110-2359","bonbun":"0195","bubun":"0010","… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20260903:신당동:290-42:삼성V아파트A동:81.63:1:83000** — {"LAWD_CD":"11140","_chronicle_window_date":"2026-09-03","aptDong":"","aptNm":"삼성V아파트A동","aptSeq":"11140-1018","bonbun":"0290","bubun":"0042… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11170:20260814:문배동:3-3:이안용산프리미어:84.98:28:168000** — {"LAWD_CD":"11170","_chronicle_window_date":"2026-08-14","aptDong":"","aptNm":"이안용산프리미어","aptSeq":"11170-2496","bonbun":"0003","bubun":"0003… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11170:20260904:한강로2가:2-8:벽산메가트리움:84.98:17:180000** — {"LAWD_CD":"11170","_chronicle_window_date":"2026-09-04","aptDong":"","aptNm":"벽산메가트리움","aptSeq":"11170-293","bonbun":"0002","bubun":"0008",… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11230:20261207:이문동:432:래미안라그란데:59.95:8:150000** — {"LAWD_CD":"11230","_chronicle_window_date":"2026-12-07","aptDong":"","aptNm":"래미안라그란데","aptSeq":"11230-3384","bonbun":"0432","bubun":"0000"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11290:20260822:정릉동:1020:정릉우성아파트101~105동:84.99:9:85000** — {"LAWD_CD":"11290","_chronicle_window_date":"2026-08-22","aptDong":"","aptNm":"정릉우성아파트 101~105동","aptSeq":"11290-48","bonbun":"1020","bubun"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11290:20260829:정릉동:1020:정릉우성아파트101~105동:59.97:2:67500** — {"LAWD_CD":"11290","_chronicle_window_date":"2026-08-29","aptDong":"","aptNm":"정릉우성아파트 101~105동","aptSeq":"11290-48","bonbun":"1020","bubun"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11380:20260929:녹번동:280-1:녹번JR아파트:59.866:8:84800** — {"LAWD_CD":"11380","_chronicle_window_date":"2026-09-29","aptDong":"","aptNm":"녹번JR아파트","aptSeq":"11380-6","bonbun":"0280","bubun":"0001","b… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11380:20261029:증산동:164-5:목화:84.93:2:74000** — {"LAWD_CD":"11380","_chronicle_window_date":"2026-10-29","aptDong":"","aptNm":"목화","aptSeq":"11380-83","bonbun":"0164","bubun":"0005","build… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11410:20260916:북가좌동:453:DMC현대아파트:84.63:3:85000** — {"LAWD_CD":"11410","_chronicle_window_date":"2026-09-16","aptDong":"","aptNm":"DMC현대아파트","aptSeq":"11410-109","bonbun":"0453","bubun":"0000"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11440:20261022:아현동:275-2:마포푸르지오더센트럴:40.59:11:82500** — {"LAWD_CD":"11440","_chronicle_window_date":"2026-10-22","aptDong":"","aptNm":"마포푸르지오더센트럴","aptSeq":"11440-6250","bonbun":"0275","bubun":"00… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11440:20261027:창전동:42-10:중앙하이츠104동:47.01:2:53000** — {"LAWD_CD":"11440","_chronicle_window_date":"2026-10-27","aptDong":"","aptNm":"중앙하이츠104동","aptSeq":"11440-4063","bonbun":"0042","bubun":"001… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11440:20261214:신공덕동:167:대우메트로디오빌:34.39:21:41800** — {"LAWD_CD":"11440","_chronicle_window_date":"2026-12-14","aptDong":"","aptNm":"대우메트로디오빌","aptSeq":"11440-4071","bonbun":"0167","bubun":"0000… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11500:20261116:화곡동:998-5:강서크라운팰리스:19.91:15:22000** — {"LAWD_CD":"11500","_chronicle_window_date":"2026-11-16","aptDong":"","aptNm":"강서크라운팰리스","aptSeq":"11500-7992","bonbun":"0998","bubun":"0005… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11530:20261105:구로동:110-11:늘푸른주상복합:84.54:15:59900** — {"LAWD_CD":"11530","_chronicle_window_date":"2026-11-05","aptDong":"","aptNm":"늘푸른주상복합","aptSeq":"11530-3348","bonbun":"0110","bubun":"0011"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11530:20261221:구로동:103-6:구로오네뜨시티:16.71:17:14000** — {"LAWD_CD":"11530","_chronicle_window_date":"2026-12-21","aptDong":"","aptNm":"구로오네뜨시티","aptSeq":"11530-4548","bonbun":"0103","bubun":"0006"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11545:20261019:가산동:145-42:백운한비치(나):82.41:5:47000** — {"LAWD_CD":"11545","_chronicle_window_date":"2026-10-19","aptDong":"","aptNm":"백운한비치(나)","aptSeq":"11545-66","bonbun":"0145","bubun":"0042",… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11560:20260912:여의도동:47:여의도자이:210.38:39:499000** — {"LAWD_CD":"11560","_chronicle_window_date":"2026-09-12","aptDong":"","aptNm":"여의도자이","aptSeq":"11560-1369","bonbun":"0047","bubun":"0000","… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11620:20261013:신림동:1655-17:G밸리마인드:14.96:14:18000** — {"LAWD_CD":"11620","_chronicle_window_date":"2026-10-13","aptDong":"","aptNm":"G밸리마인드","aptSeq":"11620-6063","bonbun":"1655","bubun":"0017",… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11620:20261217:봉천동:1568-1:서울대입구한양아이클래스:15.96:16:18000** — {"LAWD_CD":"11620","_chronicle_window_date":"2026-12-17","aptDong":"","aptNm":"서울대입구한양아이클래스","aptSeq":"11620-5860","bonbun":"1568","bubun":"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11650:20260826:잠원동:42-13:대우아이빌:35.38:9:70000** — {"LAWD_CD":"11650","_chronicle_window_date":"2026-08-26","aptDong":"","aptNm":"대우아이빌","aptSeq":"11650-101","bonbun":"0042","bubun":"0013","b… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11680:20261115:역삼동:735-15:이스턴오피스텔:14.78:14:17100** — {"LAWD_CD":"11680","_chronicle_window_date":"2026-11-15","aptDong":"","aptNm":"이스턴오피스텔","aptSeq":"11680-4317","bonbun":"0735","bubun":"0015"… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11710:20260829:송파동:167-1:한영해시안아파트:63.81:3:104000** — {"LAWD_CD":"11710","_chronicle_window_date":"2026-08-29","aptDong":"","aptNm":"한영해시안아파트","aptSeq":"11710-8841","bonbun":"0167","bubun":"0001… _(2026-12-27)_
+- `deal-audit-ledger` **deal:11710:20261009:잠실동:336-5:잠실포스코더샵:84.95:13:150000** — {"LAWD_CD":"11710","_chronicle_window_date":"2026-10-09","aptDong":"","aptNm":"잠실포스코더샵","aptSeq":"11710-280","bonbun":"0336","bubun":"0005",… _(2026-12-27)_
+- …외 1259건 더 (원장 changes.jsonl에 전량 보존)
 
 ## 바뀐 것 — 조용한 수정
-- `consent-census` **probe:hankyung.com:llms-txt** · status: 403 → 404 _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · body: ∅ → User-agent: dotbot
-Disallow: /
-
-User-agent: AhrefsBot
-Disallow: /
-
-User-ag… _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · body_bytes: ∅ → 634 _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · body_sha256: ∅ → ac6afe7d4bd56d5362bf89318bf57b927ec353de3723dce009c13988f2f5a29a _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:Amazonbot: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:Applebot-Extended: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:Bytespider: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:CCBot: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:ChatGPT-User: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:ClaudeBot: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:GPTBot: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:Google-Extended: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:OAI-SearchBot: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:PerplexityBot: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:anthropic-ai: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · bot:meta-externalagent: ∅ → absent _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · content_type: ∅ → text/plain _(2026-12-20)_
-- `consent-census` **probe:hankyung.com:robots-txt** · status: 403 → 200 _(2026-12-20)_
-- `consent-census` **probe:substack.com:llms-txt** · body: # Substack
-
-> Substack is a media platform where writers, podcasters, video crea… → ∅ _(2026-12-20)_
-- `consent-census` **probe:substack.com:llms-txt** · body_bytes: 21281 → ∅ _(2026-12-20)_
-- `consent-census` **probe:substack.com:llms-txt** · body_sha256: 74a4dfd7d3a07f973ab2593bba7ac264cd8ad4fe13137a268d35f707a286537b → ∅ _(2026-12-20)_
-- `consent-census` **probe:substack.com:llms-txt** · content_type: text/plain; charset=utf-8 → ∅ _(2026-12-20)_
-- `consent-census` **probe:substack.com:llms-txt** · status: 200 → 403 _(2026-12-20)_
-- `consent-census` **probe:substack.com:robots-txt** · body: User-agent: BLEXBot
-Disallow: /
-
-User-agent: Twitterbot
-Disallow:
-
-
-
-User-agent:… → ∅ _(2026-12-20)_
-- `consent-census` **probe:substack.com:robots-txt** · body_bytes: 585 → ∅ _(2026-12-20)_
-- …외 14603건 더 (원장 changes.jsonl에 전량 보존)
+- `consent-census` **probe:daum.net:llms-txt** · body_bytes: 653294 → 646567 _(2026-12-28)_
+- `consent-census` **probe:daum.net:llms-txt** · body_sha256: 8250901c684746061e9894f6670ba1108c9c4d43e3529ca14f4cc0754854e3f5 → 9a576677b43cca5e20d6842dc51b3ccaf90d01440842d62fd0a5f28ca8159a49 _(2026-12-28)_
+- `deal-audit-ledger` **deal:11110:20260903:무악동:82:현대:60:10:121980** · aptDong:  → 101 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11110:20260903:무악동:82:현대:60:10:121980** · rgstDate:  → 26.12.18 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11110:20260913:무악동:82:현대:114.9:3:165980** · aptDong:  → 103 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11110:20260913:무악동:82:현대:114.9:3:165980** · rgstDate:  → 26.12.17 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20260904:황학동:2545:롯데캐슬:59.91:30:120000** · aptDong:  → 101 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20260904:황학동:2545:롯데캐슬:59.91:30:120000** · rgstDate:  → 26.12.23 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20260910:신당동:844:남산타운:114.88:11:197000** · aptDong:  → 18 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20260910:신당동:844:남산타운:114.88:11:197000** · rgstDate:  → 26.12.18 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20261112:신당동:842:약수하이츠:57.63:5:150000** · aptDong:  → 109 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11140:20261112:신당동:842:약수하이츠:57.63:5:150000** · rgstDate:  → 26.12.22 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11170:20260827:한남동:802:리버탑:84.77:7:170000** · aptDong:  → 101 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11170:20260827:한남동:802:리버탑:84.77:7:170000** · rgstDate:  → 26.12.21 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11170:20260827:한남동:829:나인원한남:273.4125:1:2630000** · aptDong:  → 105동 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11170:20260827:한남동:829:나인원한남:273.4125:1:2630000** · rgstDate:  → 26.12.23 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11200:20261006:옥수동:250:옥수삼성:59.7:9:200000** · aptDong:  → 101 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11200:20261006:옥수동:250:옥수삼성:59.7:9:200000** · rgstDate:  → 26.12.21 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11200:20261026:옥수동:528-1:옥수파크힐스117동~125동:59.77:12:235100** · aptDong:  → 119 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11200:20261026:옥수동:528-1:옥수파크힐스117동~125동:59.77:12:235100** · rgstDate:  → 26.12.23 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11200:20261109:홍익동:53:청계대주파크빌:80.5:14:110000** · aptDong:  → 101 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11200:20261109:홍익동:53:청계대주파크빌:80.5:14:110000** · rgstDate:  → 26.12.18 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11215:20260829:구의동:59-1:스타파크:55.34:4:82000** · cdealDay:  → 26.12.24 _(2026-12-27)_
+- `deal-audit-ledger` **deal:11215:20260829:구의동:59-1:스타파크:55.34:4:82000** · cdealType:  → O _(2026-12-27)_
+- `deal-audit-ledger` **deal:11215:20260911:광장동:576:광장현대9단지:84.96:18:201500** · aptDong:  → 904 _(2026-12-27)_
+- …외 7650건 더 (원장 changes.jsonl에 전량 보존)
 
 ## 소스별 현황
 | 소스 | 엔티티 | 체인 | 최신 | 앵커 | 신규 | 소멸 | 수정 |
 | --- | ---: | ---: | --- | :---: | ---: | ---: | ---: |
 | agent-commerce-census | 96 | 96 | 2026-07-13 | ⚓ | 0 | 0 | 0 |
-| ai-jobs-ledger | 2,833 | 14,588 | 2026-12-20 | ⚓ | 1,014 | 1060 | 249 |
-| ai-vendor-ledger | 479 | 2,631 | 2026-12-19 | ⚓ | 86 | 78 | 413 |
-| bunyang-capsule | 2,011 | 2,012 | 2026-11-22 | ⚓ | 272 | 0 | 0 |
-| commitments-watch | 10 | 178 | 2026-12-15 | ⚓ | 1 | 0 | 34 |
+| ai-jobs-ledger | 2,768 | 14,871 | 2026-12-27 | ⚓ | 935 | 1030 | 218 |
+| ai-vendor-ledger | 494 | 2,727 | 2026-12-26 | ⚓ | 93 | 75 | 380 |
+| bunyang-capsule | 2,011 | 2,012 | 2026-11-22 | ⚓ | 0 | 0 | 0 |
+| commitments-watch | 10 | 192 | 2026-12-22 | ⚓ | 0 | 0 | 44 |
 | compute-price-index | 227 | 227 | 2026-07-10 | ⚓ | 0 | 0 | 0 |
-| consent-census | 67 | 1,643 | 2026-12-20 | ⚓ | 0 | 0 | 588 |
+| consent-census | 67 | 1,765 | 2026-12-28 | ⚓ | 0 | 0 | 525 |
 | datago-watch | 1 | 1 | 2026-07-11 | ⚓ | 0 | 0 | 0 |
-| deal-audit-ledger | 55,476 | 113,009 | 2026-12-20 | ⚓ | 3,859 | 158 | 6344 |
-| forecast-graders | 6 | 81 | 2026-12-17 | ⚓ | 0 | 0 | 5 |
+| deal-audit-ledger | 56,178 | 115,266 | 2026-12-27 | ⚓ | 3,627 | 179 | 6500 |
+| forecast-graders | 6 | 84 | 2026-12-24 | ⚓ | 0 | 0 | 8 |
 | llm-korea-capsule | 44 | 44 | 2026-07-13 | ⚓ | 0 | 0 | 0 |
-| mcp-census | 70,228 | 126,209 | 2026-11-23 | ⚓ | 5,671 | 267 | 6995 |
+| mcp-census | 70,228 | 126,209 | 2026-11-23 | ⚓ | 0 | 0 | 0 |
 
-_생성 2026-12-21T00:38:17.563Z · 무결성 검증은 `npm run verify`, 재현은 각 소스 snapshots/ 원본._
+_생성 2026-12-28T01:29:35.904Z · 무결성 검증은 `npm run verify`, 재현은 각 소스 snapshots/ 원본._
