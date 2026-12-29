@@ -153,9 +153,9 @@
     },
     "probe:chosun.com:robots-txt": {
       "fields": {
-        "body": "User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /jp-entame\nDisallow: /jp-entame/nsearch\nDisallow: /english/nsearch\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml",
-        "body_bytes": 555,
-        "body_sha256": "6f92f2353f4a8cedebb44e23776a97cb7fe6e7fd087f7436743e70f01e377681",
+        "body": "User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /jp-entame/nsearch\nDisallow: /english/nsearch\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml",
+        "body_bytes": 534,
+        "body_sha256": "a10b4d2d2ced1633e92bec01c5528fdabf85c9b6e9b18fe35b92433c4cb19c49",
         "bot:Amazonbot": "absent",
         "bot:Applebot-Extended": "absent",
         "bot:Bytespider": "absent",
@@ -203,8 +203,8 @@
     },
     "probe:daum.net:llms-txt": {
       "fields": {
-        "body_bytes": 646567,
-        "body_sha256": "9a576677b43cca5e20d6842dc51b3ccaf90d01440842d62fd0a5f28ca8159a49",
+        "body_bytes": 642367,
+        "body_sha256": "18051cd689735eb9fd8e2f9cab9dcafe8c0bc7f7337477bfc985668561e4283e",
         "content_type": "text/html",
         "status": 200
       },
@@ -916,5 +916,5 @@
     }
   },
   "source_id": "consent-census",
-  "updated_at": "2026-12-28T00:13:40.802Z"
+  "updated_at": "2026-12-29T03:15:53.233Z"
 }
