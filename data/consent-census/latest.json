@@ -203,8 +203,8 @@
     },
     "probe:daum.net:llms-txt": {
       "fields": {
-        "body_bytes": 642367,
-        "body_sha256": "18051cd689735eb9fd8e2f9cab9dcafe8c0bc7f7337477bfc985668561e4283e",
+        "body_bytes": 644677,
+        "body_sha256": "0bb70f6954a2e786e65847b3f5e5c599b295a867828cf0119b485a9bea70bce5",
         "content_type": "text/html",
         "status": 200
       },
@@ -494,13 +494,29 @@
     },
     "probe:nature.com:llms-txt": {
       "fields": {
-        "status": 503
+        "status": 404
       },
       "source_url": "https://nature.com/llms.txt"
     },
     "probe:nature.com:robots-txt": {
       "fields": {
-        "status": 503
+        "body": "User-agent: *\nSitemap: https://www.nature.com/sitemap.xml\nSitemap: https://www.nature.com/subjects/sitemap.xml\nSitemap: https://www.nature.com/naturecareers/sitemapindex.xml\nSitemap: https://www.nature.com/latest-news/sitemap.xml\nSitemap: https://www.nature.com/sitemap-subjects-index.xml\nDisallow: /search\nDisallow: */1000$\nDisallow: /*/*/*/pf/\nDisallow: /*.otmi$\nDisallow: /*/*/*/*/otmi/\nDisallow: /*/*/*/*/fp/\nDisallow: /protocolexchange/labgroups/\nDisallow: /naturecareers/jobs/search\nDisallow: /webcasts/*\nDisallow: /*draft=*\nDisallow: /*foxtrotcallback=*\nDisallow: /*origin=*\nDisallow: /my-account\nDisallow: /*proof=t%2Btarget%3D\\*\nDisallow: /*proof=*\nDisallow: /*/figures\nDisallow: /*/tables\nDisallow: /*/schemes\nDisallow: /*/structures\nDisallow: /*/metrics\nDisallow: /*/save-research\nDisallow: /*/saved-research\nDisallow: /saved-research\nDisallow: /platform/contextual\nDisallow: /articles/*.ris\nDisallow: /nature-index/article-api/\nDisallow: /nature-index/articles/saudi-arabia\nDisallow: /nature-index/articles/saudi-arabia-altmetric\nDisallow: /nature-index/city-maps/\nDisallow: /nature-index/country-outputs-api/\nDisallow: /nature-index/country-suggestion\nDisallow: /nature-index/country-suggestion/news-archive\nDisallow: /nature-index/global-city-map/data\nDisallow: /nature-index/institution-outputs-api/\nDisallow: /nature-index/institution-suggestion\nDisallow: /nature-index/institution-suggestion/news-archive\nDisallow: /naturecareers/session-img/\nDisallow: /naturecareers/jobsrss/\nDisallow: /nature-index/annual-tables/export/\nDisallow: /nature-index/country-outputs/export/\nDisallow: /nature-index/country-territory-research-output/export\nDisallow: /nature-index/institution-outputs/export/\nDisallow: /nature-index/institution-research-output/export\nDisallow: /nature-index/news/archive/search/by-country\nDisallow: /nature-index/news/archive/search/by-institution\nDisallow: /nature-index/annual-tables/2021/academic-normalized\nDisallow: */platform/disqus*\nDisallow: */cas-redirect/*\nUser-Agent: Amazonbot\nDisallow: /\nUser-Agent: anthropic-ai\nDisallow: /\nUser-Agent: Applebot-Extended\nDisallow: /\nUser-Agent: Bytespider\nDisallow: /\nUser-Agent: CCBot\nDisallow: /\nUser-Agent: ClaudeBot\nDisallow: /\nUser-Agent: FacebookBot\nDisallow: /\nUser-Agent: GPTBot\nDisallow: /\nUser-Agent: Google-Extended\nDisallow: /\nUser-Agent: GoogleOther\nDisallow: /\nUser-Agent: PerplexityBot\nDisallow: /\nUser-Agent: YouBot\nDisallow: /\nUser-Agent: meta-externalagent\nDisallow: /\nUser-Agent: ImagesiftBot\nDisallow: /\nUser-Agent: cohere-ai\nDisallow: /\nUser-Agent: Diffbot\nDisallow: /\nUser-Agent: FriendlyCrawler\nDisallow: /\nUser-Agent: img2dataset\nDisallow: /\nUser-Agent: omgili\nDisallow: /\nUser-Agent: omgilibot\nDisallow: /\nUser-Agent: Claude-Web\nDisallow: /\nUser-Agent: ChatGPT-User\nDisallow: /\n",
+        "body_bytes": 2780,
+        "body_sha256": "542ab5d887e3f7171534cae96934bf64b7a1ad4226be398169aa9ca006da4521",
+        "bot:Amazonbot": "blocked",
+        "bot:Applebot-Extended": "blocked",
+        "bot:Bytespider": "blocked",
+        "bot:CCBot": "blocked",
+        "bot:ChatGPT-User": "blocked",
+        "bot:ClaudeBot": "blocked",
+        "bot:GPTBot": "blocked",
+        "bot:Google-Extended": "blocked",
+        "bot:OAI-SearchBot": "absent",
+        "bot:PerplexityBot": "blocked",
+        "bot:anthropic-ai": "blocked",
+        "bot:meta-externalagent": "blocked",
+        "content_type": "text/plain; charset=UTF-8",
+        "status": 200
       },
       "source_url": "https://nature.com/robots.txt"
     },
@@ -916,5 +932,5 @@
     }
   },
   "source_id": "consent-census",
-  "updated_at": "2026-12-29T03:15:53.233Z"
+  "updated_at": "2026-12-30T01:36:08.297Z"
 }
