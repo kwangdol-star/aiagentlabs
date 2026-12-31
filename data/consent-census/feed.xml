@@ -2,8 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:consent-census</id>
   <title>Agent-Web 동의 센서스 — robots.txt·llms.txt</title>
-  <updated>2026-12-30T01:36:08.297Z</updated>
+  <updated>2026-12-31T01:20:35.920Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:consent-census:78a1e6d3aebc912c991e2ac96761b48850838e23844e450676b55749b740a67d</id>
+    <title>[변경] probe:nature.com:llms-txt · status</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:404,&quot;chain_hash&quot;:&quot;78a1e6d3aebc912c991e2ac96761b48850838e23844e450676b55749b740a67d&quot;,&quot;content_hash&quot;:&quot;049e572a2d23d243ef76afd550aad0f5aa6e2c4e34a7720af74b608b59ec23e3&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:c9bf15c22a384ecdd1e009f210045e265921458bd3d2fe4762145e3e18a32517</id>
+    <title>[변경] probe:nature.com:llms-txt · content_type</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;text/html; charset=utf-8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;c9bf15c22a384ecdd1e009f210045e265921458bd3d2fe4762145e3e18a32517&quot;,&quot;content_hash&quot;:&quot;265681079de88b2fa3b30d872a6c38ae6a8b7f4f16becb7b95d37b03bb7738cc&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:06f8af3cc25085306ec14f192aa771945e0b104e686b04349e40ae64e91a48b3</id>
+    <title>[변경] probe:nature.com:llms-txt · body_sha256</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;06f8af3cc25085306ec14f192aa771945e0b104e686b04349e40ae64e91a48b3&quot;,&quot;content_hash&quot;:&quot;be27abff1a9a129d1e6e7f2465a01b994f8d5ce12d5082f677d07e148a71b5fa&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:074d8b6323edfb74498a2790c0e6a22d826fa7cbb5061ea032cccbf7b960ff46</id>
+    <title>[변경] probe:nature.com:llms-txt · body_bytes</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:3038,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;074d8b6323edfb74498a2790c0e6a22d826fa7cbb5061ea032cccbf7b960ff46&quot;,&quot;content_hash&quot;:&quot;8fadaebddeb9420c5189d60144894f0165316960f829c5c4874ebb432d891c58&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:b8e6a4d067211506d30c8c8b02c7ca73b47ff072e865fb8be092622750d8018d</id>
+    <title>[변경] probe:nature.com:llms-txt · body</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;&lt;!DOCTYPE html&gt;\n&lt;html lang=\&quot;en\&quot;&gt;\n  &lt;head&gt;\n    &lt;meta\n      http-equiv=\&quot;Content-Security-Policy\&quot;\n      content=\&quot;default-src &apos;self&apos;; img-src &apos;self&apos; data:; media-src &apos;self&apos; data:; object-src &apos;none&apos;; style-src &apos;self&apos; &apos;sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ=&apos;; script-src &apos;self&apos; &apos;sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=&apos;;\&quot;\n    /&gt;\n    &lt;link\n      href=\&quot;/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\&quot;\n      rel=\&quot;preload\&quot;\n      as=\&quot;font\&quot;\n      type=\&quot;font/woff2\&quot;\n      crossorigin\n    /&gt;\n    &lt;link href=\&quot;/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\&quot; rel=\&quot;stylesheet\&quot; /&gt;\n    &lt;meta name=\&quot;viewport\&quot; content=\&quot;width=device-width, initial-scale=1\&quot; /&gt;\n    &lt;title&gt;Client Challenge&lt;/title&gt;\n    &lt;style&gt;\n      #loading-error {\n        font-size: 16px;\n        font-family: &apos;Inter&apos;, sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    &lt;/style&gt;\n  &lt;/head&gt;\n  &lt;body&gt;\n    &lt;noscript&gt;\n      &lt;div class=\&quot;noscript-container\&quot;&gt;\n        &lt;div class=\&quot;noscript-content\&quot;&gt;\n          &lt;img\n            src=\&quot;/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\&quot;\n            alt=\&quot;\&quot;\n            role=\&quot;presentation\&quot;\n            class=\&quot;error-icon\&quot;\n          /&gt;\n          &lt;span class=\&quot;noscript-span\&quot;\n            &gt;JavaScript is disabled in your browser.&lt;/span\n          &gt;\n          &lt;p&gt;Please enable JavaScript to proceed.&lt;/p&gt;\n        &lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/noscript&gt;\n    &lt;div id=\&quot;loading-error\&quot; role=\&quot;alert\&quot; aria-live=\&quot;polite\&quot;&gt;\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    &lt;/div&gt;\n    &lt;script&gt;\n      function loadScript(src) {\n        return new Promise((resolve, reject) =&gt; {\n          const script = document.createElement(&apos;script&apos;);\n          script.onload = resolve;\n          script.onerror = (event) =&gt; {\n            console.error(&apos;Script load error event:&apos;, event);\n            document.getElementById(&apos;loading-error&apos;).style.display = &apos;block&apos;;\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript(&apos;/_fs-ch-1T1wmsGaOgGaSxcX/errors.js&apos;)\n        .then(() =&gt; {\n          const script = document.createElement(&apos;script&apos;);\n          script.src = &apos;/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true&apos;;\n          script.onerror = (event) =&gt; {\n            console.error(&apos;Script load error event:&apos;, event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) =&gt; {\n          console.error(error);\n        });\n    &lt;/script&gt;\n  &lt;/body&gt;\n&lt;/html&gt;\n&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b8e6a4d067211506d30c8c8b02c7ca73b47ff072e865fb8be092622750d8018d&quot;,&quot;content_hash&quot;:&quot;6902c266c625b1244df0ad0ea8cd50e8334d3f43a0fadabf3c508d7b3fa62171&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:55cf4c7e9f0393046bff1c8c1c795d21be71fb521640b552bca82ec940866464</id>
+    <title>[변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;49c94e1c45ba0449e2463d64daed081309549569d00cf87dbcbc442a7bf068bd&quot;,&quot;before&quot;:&quot;0bb70f6954a2e786e65847b3f5e5c599b295a867828cf0119b485a9bea70bce5&quot;,&quot;chain_hash&quot;:&quot;55cf4c7e9f0393046bff1c8c1c795d21be71fb521640b552bca82ec940866464&quot;,&quot;content_hash&quot;:&quot;4ad1dd02362180bef0f86e1e460115f7fb31bbe723f0286f48c3c9a1d8a070ec&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:consent-census:1307bef9f3515dc42d985c3947d7d9f73ee70c6ba0877d4d85a6ba006f9ee31e</id>
+    <title>[변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:651008,&quot;before&quot;:644677,&quot;chain_hash&quot;:&quot;1307bef9f3515dc42d985c3947d7d9f73ee70c6ba0877d4d85a6ba006f9ee31e&quot;,&quot;content_hash&quot;:&quot;a192a7471346aed3a284f8e30295ae7ea1fd6a1f444414c6952a6447a5ce8e24&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:consent-census:4773476f7cc453c3ea6e24c048a42a6380f3d026015c7ca5872264cdbcefd79c</id>
     <title>[변경] probe:nature.com:robots-txt · status</title>
@@ -304,54 +353,5 @@
     <updated>2026-12-25T00:34:44.763Z</updated>
     <link href="https://nature.com/robots.txt"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;blocked&quot;,&quot;chain_hash&quot;:&quot;0fa23992bafa32de69f86194b17f38d79a8ae235ce2f5a79ac4346e79c83e0bc&quot;,&quot;content_hash&quot;:&quot;b968a47062040b5a7d3ef900053809ad3c43edf4b8bc51bed9385bd2579db168&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Bytespider&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:691d753f5cd0f734bd00bad90af4410bbf1fce80a245b42aae7cba915ba6ce05</id>
-    <title>[변경] probe:nature.com:robots-txt · bot:Applebot-Extended</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;blocked&quot;,&quot;chain_hash&quot;:&quot;691d753f5cd0f734bd00bad90af4410bbf1fce80a245b42aae7cba915ba6ce05&quot;,&quot;content_hash&quot;:&quot;9d9d90ea1b090b267fcbb568a3f43a35ef6e255f3d5fbdd06f0fc9abaec4537e&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Applebot-Extended&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:e631e65c04c501f8df141757b25940864aa48de85648dff40d1cba611e474662</id>
-    <title>[변경] probe:nature.com:robots-txt · bot:Amazonbot</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;blocked&quot;,&quot;chain_hash&quot;:&quot;e631e65c04c501f8df141757b25940864aa48de85648dff40d1cba611e474662&quot;,&quot;content_hash&quot;:&quot;4dafb6e1fd63bda8b800e66c24666be5fb5afc8854dfce3d7ac5b80b333fb9bf&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:a075f88e18a8471a961b76da088ad7e3a7793e7ea008c83a3ede25e49583b411</id>
-    <title>[변경] probe:nature.com:robots-txt · body_sha256</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;542ab5d887e3f7171534cae96934bf64b7a1ad4226be398169aa9ca006da4521&quot;,&quot;chain_hash&quot;:&quot;a075f88e18a8471a961b76da088ad7e3a7793e7ea008c83a3ede25e49583b411&quot;,&quot;content_hash&quot;:&quot;ef9ee4877fe9f65480e29fb423d507d9a7b386acd0ae29924ac93ba67f563b74&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:89c3653ebc1fcc0267f657da941edf50938481a33271cc7d975a7c861fe55c2d</id>
-    <title>[변경] probe:nature.com:robots-txt · body_bytes</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:2780,&quot;chain_hash&quot;:&quot;89c3653ebc1fcc0267f657da941edf50938481a33271cc7d975a7c861fe55c2d&quot;,&quot;content_hash&quot;:&quot;cf6854cec80361c8e68c0fc48bcc2c6e261bb2b4db1b2ae9e36c20b1095b5c44&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:6c6ad1109c1821aea2741cd764f5d4aa051097119f92eef73d3f3c6f47f71421</id>
-    <title>[변경] probe:nature.com:robots-txt · body</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;User-agent: *\nSitemap: https://www.nature.com/sitemap.xml\nSitemap: https://www.nature.com/subjects/sitemap.xml\nSitemap: https://www.nature.com/naturecareers/sitemapindex.xml\nSitemap: https://www.nature.com/latest-news/sitemap.xml\nSitemap: https://www.nature.com/sitemap-subjects-index.xml\nDisallow: /search\nDisallow: */1000$\nDisallow: /*/*/*/pf/\nDisallow: /*.otmi$\nDisallow: /*/*/*/*/otmi/\nDisallow: /*/*/*/*/fp/\nDisallow: /protocolexchange/labgroups/\nDisallow: /naturecareers/jobs/search\nDisallow: /webcasts/*\nDisallow: /*draft=*\nDisallow: /*foxtrotcallback=*\nDisallow: /*origin=*\nDisallow: /my-account\nDisallow: /*proof=t%2Btarget%3D\\*\nDisallow: /*proof=*\nDisallow: /*/figures\nDisallow: /*/tables\nDisallow: /*/schemes\nDisallow: /*/structures\nDisallow: /*/metrics\nDisallow: /*/save-research\nDisallow: /*/saved-research\nDisallow: /saved-research\nDisallow: /platform/contextual\nDisallow: /articles/*.ris\nDisallow: /nature-index/article-api/\nDisallow: /nature-index/articles/saudi-arabia\nDisallow: /nature-index/articles/saudi-arabia-altmetric\nDisallow: /nature-index/city-maps/\nDisallow: /nature-index/country-outputs-api/\nDisallow: /nature-index/country-suggestion\nDisallow: /nature-index/country-suggestion/news-archive\nDisallow: /nature-index/global-city-map/data\nDisallow: /nature-index/institution-outputs-api/\nDisallow: /nature-index/institution-suggestion\nDisallow: /nature-index/institution-suggestion/news-archive\nDisallow: /naturecareers/session-img/\nDisallow: /naturecareers/jobsrss/\nDisallow: /nature-index/annual-tables/export/\nDisallow: /nature-index/country-outputs/export/\nDisallow: /nature-index/country-territory-research-output/export\nDisallow: /nature-index/institution-outputs/export/\nDisallow: /nature-index/institution-research-output/export\nDisallow: /nature-index/news/archive/search/by-country\nDisallow: /nature-index/news/archive/search/by-institution\nDisallow: /nature-index/annual-tables/2021/academic-normalized\nDisallow: */platform/disqus*\nDisallow: */cas-redirect/*\nUser-Agent: Amazonbot\nDisallow: /\nUser-Agent: anthropic-ai\nDisallow: /\nUser-Agent: Applebot-Extended\nDisallow: /\nUser-Agent: Bytespider\nDisallow: /\nUser-Agent: CCBot\nDisallow: /\nUser-Agent: ClaudeBot\nDisallow: /\nUser-Agent: FacebookBot\nDisallow: /\nUser-Agent: GPTBot\nDisallow: /\nUser-Agent: Google-Extended\nDisallow: /\nUser-Agent: GoogleOther\nDisallow: /\nUser-Agent: PerplexityBot\nDisallow: /\nUser-Agent: YouBot\nDisallow: /\nUser-Agent: meta-externalagent\nDisallow: /\nUser-Agent: ImagesiftBot\nDisallow: /\nUser-Agent: cohere-ai\nDisallow: /\nUser-Agent: Diffbot\nDisallow: /\nUser-Agent: FriendlyCrawler\nDisallow: /\nUser-Agent: img2dataset\nDisallow: /\nUser-Agent: omgili\nDisallow: /\nUser-Agent: omgilibot\nDisallow: /\nUser-Agent: Claude-Web\nDisallow: /\nUser-Agent: ChatGPT-User\nDisallow: /\n&quot;,&quot;chain_hash&quot;:&quot;6c6ad1109c1821aea2741cd764f5d4aa051097119f92eef73d3f3c6f47f71421&quot;,&quot;content_hash&quot;:&quot;3c8c82aaefd6d4dcbd75a7c11329d325ffccd9ef1d7e798f42ece68b70ec504b&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:d99b38bba30bc061014d1727124bf41cd99dcb802b907000f8d80f0883c782fd</id>
-    <title>[변경] probe:nature.com:llms-txt · status</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:503,&quot;before&quot;:200,&quot;chain_hash&quot;:&quot;d99b38bba30bc061014d1727124bf41cd99dcb802b907000f8d80f0883c782fd&quot;,&quot;content_hash&quot;:&quot;dcd6ccd69aa04cac0745a23b0004546ebd42211a187210ff47ddb89ddefdd059&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:consent-census:75b25d57139555902c5a3b57e22144e59e184f09c49f4aeefb0a10f610de26af</id>
-    <title>[변경] probe:nature.com:llms-txt · content_type</title>
-    <updated>2026-12-25T00:34:44.763Z</updated>
-    <link href="https://nature.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:&quot;text/html; charset=utf-8&quot;,&quot;chain_hash&quot;:&quot;75b25d57139555902c5a3b57e22144e59e184f09c49f4aeefb0a10f610de26af&quot;,&quot;content_hash&quot;:&quot;39b05fa74eb8971e7f598ef5a040c8108b0c416c9056089b9b3a0a96f1f7ff15&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-25T00:34:44.763Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
   </entry>
 </feed>

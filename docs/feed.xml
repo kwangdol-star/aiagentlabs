@@ -3,9 +3,65 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-30T02:21:41.469Z</updated>
+  <updated>2026-12-31T01:20:35.920Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:1307bef9f3515dc42d985c3947d7d9f73ee70c6ba0877d4d85a6ba006f9ee31e</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:651008,&quot;before&quot;:644677,&quot;chain_hash&quot;:&quot;1307bef9f3515dc42d985c3947d7d9f73ee70c6ba0877d4d85a6ba006f9ee31e&quot;,&quot;content_hash&quot;:&quot;a192a7471346aed3a284f8e30295ae7ea1fd6a1f444414c6952a6447a5ce8e24&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:55cf4c7e9f0393046bff1c8c1c795d21be71fb521640b552bca82ec940866464</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://daum.net/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;49c94e1c45ba0449e2463d64daed081309549569d00cf87dbcbc442a7bf068bd&quot;,&quot;before&quot;:&quot;0bb70f6954a2e786e65847b3f5e5c599b295a867828cf0119b485a9bea70bce5&quot;,&quot;chain_hash&quot;:&quot;55cf4c7e9f0393046bff1c8c1c795d21be71fb521640b552bca82ec940866464&quot;,&quot;content_hash&quot;:&quot;4ad1dd02362180bef0f86e1e460115f7fb31bbe723f0286f48c3c9a1d8a070ec&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:b8e6a4d067211506d30c8c8b02c7ca73b47ff072e865fb8be092622750d8018d</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · body</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;&lt;!DOCTYPE html&gt;\n&lt;html lang=\&quot;en\&quot;&gt;\n  &lt;head&gt;\n    &lt;meta\n      http-equiv=\&quot;Content-Security-Policy\&quot;\n      content=\&quot;default-src &apos;self&apos;; img-src &apos;self&apos; data:; media-src &apos;self&apos; data:; object-src &apos;none&apos;; style-src &apos;self&apos; &apos;sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ=&apos;; script-src &apos;self&apos; &apos;sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=&apos;;\&quot;\n    /&gt;\n    &lt;link\n      href=\&quot;/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\&quot;\n      rel=\&quot;preload\&quot;\n      as=\&quot;font\&quot;\n      type=\&quot;font/woff2\&quot;\n      crossorigin\n    /&gt;\n    &lt;link href=\&quot;/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\&quot; rel=\&quot;stylesheet\&quot; /&gt;\n    &lt;meta name=\&quot;viewport\&quot; content=\&quot;width=device-width, initial-scale=1\&quot; /&gt;\n    &lt;title&gt;Client Challenge&lt;/title&gt;\n    &lt;style&gt;\n      #loading-error {\n        font-size: 16px;\n        font-family: &apos;Inter&apos;, sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    &lt;/style&gt;\n  &lt;/head&gt;\n  &lt;body&gt;\n    &lt;noscript&gt;\n      &lt;div class=\&quot;noscript-container\&quot;&gt;\n        &lt;div class=\&quot;noscript-content\&quot;&gt;\n          &lt;img\n            src=\&quot;/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\&quot;\n            alt=\&quot;\&quot;\n            role=\&quot;presentation\&quot;\n            class=\&quot;error-icon\&quot;\n          /&gt;\n          &lt;span class=\&quot;noscript-span\&quot;\n            &gt;JavaScript is disabled in your browser.&lt;/span\n          &gt;\n          &lt;p&gt;Please enable JavaScript to proceed.&lt;/p&gt;\n        &lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/noscript&gt;\n    &lt;div id=\&quot;loading-error\&quot; role=\&quot;alert\&quot; aria-live=\&quot;polite\&quot;&gt;\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    &lt;/div&gt;\n    &lt;script&gt;\n      function loadScript(src) {\n        return new Promise((resolve, reject) =&gt; {\n          const script = document.createElement(&apos;script&apos;);\n          script.onload = resolve;\n          script.onerror = (event) =&gt; {\n            console.error(&apos;Script load error event:&apos;, event);\n            document.getElementById(&apos;loading-error&apos;).style.display = &apos;block&apos;;\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript(&apos;/_fs-ch-1T1wmsGaOgGaSxcX/errors.js&apos;)\n        .then(() =&gt; {\n          const script = document.createElement(&apos;script&apos;);\n          script.src = &apos;/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true&apos;;\n          script.onerror = (event) =&gt; {\n            console.error(&apos;Script load error event:&apos;, event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) =&gt; {\n          console.error(error);\n        });\n    &lt;/script&gt;\n  &lt;/body&gt;\n&lt;/html&gt;\n&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;b8e6a4d067211506d30c8c8b02c7ca73b47ff072e865fb8be092622750d8018d&quot;,&quot;content_hash&quot;:&quot;6902c266c625b1244df0ad0ea8cd50e8334d3f43a0fadabf3c508d7b3fa62171&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:074d8b6323edfb74498a2790c0e6a22d826fa7cbb5061ea032cccbf7b960ff46</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · body_bytes</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:3038,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;074d8b6323edfb74498a2790c0e6a22d826fa7cbb5061ea032cccbf7b960ff46&quot;,&quot;content_hash&quot;:&quot;8fadaebddeb9420c5189d60144894f0165316960f829c5c4874ebb432d891c58&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:06f8af3cc25085306ec14f192aa771945e0b104e686b04349e40ae64e91a48b3</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · body_sha256</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;06f8af3cc25085306ec14f192aa771945e0b104e686b04349e40ae64e91a48b3&quot;,&quot;content_hash&quot;:&quot;be27abff1a9a129d1e6e7f2465a01b994f8d5ce12d5082f677d07e148a71b5fa&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:c9bf15c22a384ecdd1e009f210045e265921458bd3d2fe4762145e3e18a32517</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · content_type</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:&quot;text/html; charset=utf-8&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;c9bf15c22a384ecdd1e009f210045e265921458bd3d2fe4762145e3e18a32517&quot;,&quot;content_hash&quot;:&quot;265681079de88b2fa3b30d872a6c38ae6a8b7f4f16becb7b95d37b03bb7738cc&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;content_type&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:consent-census:78a1e6d3aebc912c991e2ac96761b48850838e23844e450676b55749b740a67d</id>
+    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · status</title>
+    <updated>2026-12-31T01:20:35.920Z</updated>
+    <category term="consent-census"/>
+    <link href="https://nature.com/llms.txt"/>
+    <content type="text">{&quot;after&quot;:200,&quot;before&quot;:404,&quot;chain_hash&quot;:&quot;78a1e6d3aebc912c991e2ac96761b48850838e23844e450676b55749b740a67d&quot;,&quot;content_hash&quot;:&quot;049e572a2d23d243ef76afd550aad0f5aa6e2c4e34a7720af74b608b59ec23e3&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:26c070b12b1dc7fd37786eb461162d072924a8dea4fca90fc9c73d474bc33d0b</id>
     <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:together-ai:5217063007</title>
@@ -165,62 +221,6 @@
     <category term="ai-jobs-ledger"/>
     <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;United States&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Geo Core Account Executive- Sports&quot;},&quot;chain_hash&quot;:&quot;b8979112ae7bfaaa243f8ebdd095443ac76103511bf51f7b9a3225c02ff178c4&quot;,&quot;content_hash&quot;:&quot;49afda57805cfad537239c60a2a049c7ed0b885468ba7d5f48a254f34e2e6545&quot;,&quot;entity_id&quot;:&quot;job:databricks:8977380002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:d3bde46a801a6dd76c24faece2989294bffdd208fe3c409c29f617e35761baed</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://daum.net/llms.txt"/>
-    <content type="text">{&quot;after&quot;:644677,&quot;before&quot;:642367,&quot;chain_hash&quot;:&quot;d3bde46a801a6dd76c24faece2989294bffdd208fe3c409c29f617e35761baed&quot;,&quot;content_hash&quot;:&quot;401ede8ccdaa6eb761a316b0ae1757908e2c315b611e4dd7fb9b584a2384645b&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:2702d73ee88619169ccc69b22718e00f0ee4b08537c0879a4718c69778fb04d3</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_sha256</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://daum.net/llms.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;0bb70f6954a2e786e65847b3f5e5c599b295a867828cf0119b485a9bea70bce5&quot;,&quot;before&quot;:&quot;18051cd689735eb9fd8e2f9cab9dcafe8c0bc7f7337477bfc985668561e4283e&quot;,&quot;chain_hash&quot;:&quot;2702d73ee88619169ccc69b22718e00f0ee4b08537c0879a4718c69778fb04d3&quot;,&quot;content_hash&quot;:&quot;2e24cb53f260e20f5d3ba30de631a5fd459513125aa206da12f4c1e690e50b2a&quot;,&quot;entity_id&quot;:&quot;probe:daum.net:llms-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://daum.net/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:e02886d663a7405ad830a29c9a7406dad78c9c0e91554ab5f0cbaf6d24461b8a</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:llms-txt · status</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/llms.txt"/>
-    <content type="text">{&quot;after&quot;:404,&quot;before&quot;:503,&quot;chain_hash&quot;:&quot;e02886d663a7405ad830a29c9a7406dad78c9c0e91554ab5f0cbaf6d24461b8a&quot;,&quot;content_hash&quot;:&quot;0106e3438a1a3bec33cda43864f9819dddc42be6409270445ab73c36496e362c&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:1068dc269d5f430d3de4c0152eec76eab053a8dcba2b8286b338ff2a17390045</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:robots-txt · body</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;User-agent: *\nSitemap: https://www.nature.com/sitemap.xml\nSitemap: https://www.nature.com/subjects/sitemap.xml\nSitemap: https://www.nature.com/naturecareers/sitemapindex.xml\nSitemap: https://www.nature.com/latest-news/sitemap.xml\nSitemap: https://www.nature.com/sitemap-subjects-index.xml\nDisallow: /search\nDisallow: */1000$\nDisallow: /*/*/*/pf/\nDisallow: /*.otmi$\nDisallow: /*/*/*/*/otmi/\nDisallow: /*/*/*/*/fp/\nDisallow: /protocolexchange/labgroups/\nDisallow: /naturecareers/jobs/search\nDisallow: /webcasts/*\nDisallow: /*draft=*\nDisallow: /*foxtrotcallback=*\nDisallow: /*origin=*\nDisallow: /my-account\nDisallow: /*proof=t%2Btarget%3D\\*\nDisallow: /*proof=*\nDisallow: /*/figures\nDisallow: /*/tables\nDisallow: /*/schemes\nDisallow: /*/structures\nDisallow: /*/metrics\nDisallow: /*/save-research\nDisallow: /*/saved-research\nDisallow: /saved-research\nDisallow: /platform/contextual\nDisallow: /articles/*.ris\nDisallow: /nature-index/article-api/\nDisallow: /nature-index/articles/saudi-arabia\nDisallow: /nature-index/articles/saudi-arabia-altmetric\nDisallow: /nature-index/city-maps/\nDisallow: /nature-index/country-outputs-api/\nDisallow: /nature-index/country-suggestion\nDisallow: /nature-index/country-suggestion/news-archive\nDisallow: /nature-index/global-city-map/data\nDisallow: /nature-index/institution-outputs-api/\nDisallow: /nature-index/institution-suggestion\nDisallow: /nature-index/institution-suggestion/news-archive\nDisallow: /naturecareers/session-img/\nDisallow: /naturecareers/jobsrss/\nDisallow: /nature-index/annual-tables/export/\nDisallow: /nature-index/country-outputs/export/\nDisallow: /nature-index/country-territory-research-output/export\nDisallow: /nature-index/institution-outputs/export/\nDisallow: /nature-index/institution-research-output/export\nDisallow: /nature-index/news/archive/search/by-country\nDisallow: /nature-index/news/archive/search/by-institution\nDisallow: /nature-index/annual-tables/2021/academic-normalized\nDisallow: */platform/disqus*\nDisallow: */cas-redirect/*\nUser-Agent: Amazonbot\nDisallow: /\nUser-Agent: anthropic-ai\nDisallow: /\nUser-Agent: Applebot-Extended\nDisallow: /\nUser-Agent: Bytespider\nDisallow: /\nUser-Agent: CCBot\nDisallow: /\nUser-Agent: ClaudeBot\nDisallow: /\nUser-Agent: FacebookBot\nDisallow: /\nUser-Agent: GPTBot\nDisallow: /\nUser-Agent: Google-Extended\nDisallow: /\nUser-Agent: GoogleOther\nDisallow: /\nUser-Agent: PerplexityBot\nDisallow: /\nUser-Agent: YouBot\nDisallow: /\nUser-Agent: meta-externalagent\nDisallow: /\nUser-Agent: ImagesiftBot\nDisallow: /\nUser-Agent: cohere-ai\nDisallow: /\nUser-Agent: Diffbot\nDisallow: /\nUser-Agent: FriendlyCrawler\nDisallow: /\nUser-Agent: img2dataset\nDisallow: /\nUser-Agent: omgili\nDisallow: /\nUser-Agent: omgilibot\nDisallow: /\nUser-Agent: Claude-Web\nDisallow: /\nUser-Agent: ChatGPT-User\nDisallow: /\n&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1068dc269d5f430d3de4c0152eec76eab053a8dcba2b8286b338ff2a17390045&quot;,&quot;content_hash&quot;:&quot;6fb420584f0d3af957c733d479171cfb2ed54a253f16b818634fa6e1b40f9f68&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:bbdeedef2fd426ef41ebba31db3bcf2bca8016a78606d4a6376e78ac8adfe6a8</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:robots-txt · body_bytes</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:2780,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;bbdeedef2fd426ef41ebba31db3bcf2bca8016a78606d4a6376e78ac8adfe6a8&quot;,&quot;content_hash&quot;:&quot;5938ed5b78def675c88bdfa3f4fc61258aa4e00dd0e771cf110a433e9d894c77&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body_bytes&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:af1a773032d7452824095af582b749e208a9627a0a332b7795ab03685c696c5d</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:robots-txt · body_sha256</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;542ab5d887e3f7171534cae96934bf64b7a1ad4226be398169aa9ca006da4521&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;af1a773032d7452824095af582b749e208a9627a0a332b7795ab03685c696c5d&quot;,&quot;content_hash&quot;:&quot;27ace9bd48f8b08ed0d8860c834fa307c4b8488564b5d03a97733e3612091742&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;body_sha256&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:consent-census:2dfa402509cfaabf65854ab0efabb5793f95b7aeac209d065f99cec2378ad7be</id>
-    <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:nature.com:robots-txt · bot:Amazonbot</title>
-    <updated>2026-12-30T01:36:08.297Z</updated>
-    <category term="consent-census"/>
-    <link href="https://nature.com/robots.txt"/>
-    <content type="text">{&quot;after&quot;:&quot;blocked&quot;,&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;2dfa402509cfaabf65854ab0efabb5793f95b7aeac209d065f99cec2378ad7be&quot;,&quot;content_hash&quot;:&quot;6135dda755b3665feb09112d4da6172fdef32c4a92e7567659f47d37d91fd006&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:robots-txt&quot;,&quot;field&quot;:&quot;bot:Amazonbot&quot;,&quot;observed_at&quot;:&quot;2026-12-30T01:36:08.297Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/robots.txt&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:7a69b7f1f0e4da74efc219f823d1f5cea1f500714da08ab8e0e1bc226ccb90e7</id>
