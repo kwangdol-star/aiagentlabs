@@ -3,9 +3,73 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2026-12-31T01:20:35.920Z</updated>
+  <updated>2026-12-31T02:02:56.545Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:65ebacc5165c11fad71d480b9cefe66713f9ea18776328180953705be54c1be0</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:databricks:8637779002</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Mumbai, India&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Solutions Architect&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;65ebacc5165c11fad71d480b9cefe66713f9ea18776328180953705be54c1be0&quot;,&quot;content_hash&quot;:&quot;8f90b095775fdde543fffab8e40f6aa0310e150df3bef7a83633bf070992bf30&quot;,&quot;entity_id&quot;:&quot;job:databricks:8637779002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:c46cb7d80e2c13773d4951f5aaac4e3acaaf74381c3931bdaddd1553cae9a3bd</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [변경] job:databricks:8975456002 · title</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:&quot;AI FDE (Forward Deployed Engineer) - New Grad (2027)&quot;,&quot;before&quot;:&quot;AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)&quot;,&quot;chain_hash&quot;:&quot;c46cb7d80e2c13773d4951f5aaac4e3acaaf74381c3931bdaddd1553cae9a3bd&quot;,&quot;content_hash&quot;:&quot;7bb4ac0ef9c2034b7683e49dd8161af833cebb1db573f526771100d02bc37409&quot;,&quot;entity_id&quot;:&quot;job:databricks:8975456002&quot;,&quot;field&quot;:&quot;title&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:95f8b73b147f28021b387bd8c6d1f70a0a43b4c748e72ade567e4f9696b15ef6</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:scale-ai:4748288005</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"/>
+    <content type="text">{&quot;after&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;scale-ai&quot;,&quot;location&quot;:&quot;Mexico City, MX&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Global Procurement Analyst&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;95f8b73b147f28021b387bd8c6d1f70a0a43b4c748e72ade567e4f9696b15ef6&quot;,&quot;content_hash&quot;:&quot;267b5870abcf723208a0f42f7ba172ed6a47cec094a85738f4f1272d3b86cb37&quot;,&quot;entity_id&quot;:&quot;job:scale-ai:4748288005&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/scaleai/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:113b0fcc5accb8813e0e1c70eb92023e4c95edd7bd94a17b30738cff337c5eb6</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:cohere:bdcdc6d1-2379-40fe-bfb6-d61768043b37</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://api.ashbyhq.com/posting-api/job-board/cohere"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;cohere&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Senior Account Executive &quot;},&quot;chain_hash&quot;:&quot;113b0fcc5accb8813e0e1c70eb92023e4c95edd7bd94a17b30738cff337c5eb6&quot;,&quot;content_hash&quot;:&quot;494f02cd8d0947748c18a7e08ac55b22ff29d17cd7e2a6b35a7bc31e8248611e&quot;,&quot;entity_id&quot;:&quot;job:cohere:bdcdc6d1-2379-40fe-bfb6-d61768043b37&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/cohere&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:10f174bf7092cbce7dd6400e96d3bd3597a4f7d704169a6de52a7c1c1ec730f0</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8503068002</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Remote - India&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Manager - FDE (Forward Deployed Engineering)&quot;},&quot;chain_hash&quot;:&quot;10f174bf7092cbce7dd6400e96d3bd3597a4f7d704169a6de52a7c1c1ec730f0&quot;,&quot;content_hash&quot;:&quot;d839105b3f0cc61cdb3c7fdbeda44baebca3167e3e631f3c89539caf48977629&quot;,&quot;entity_id&quot;:&quot;job:databricks:8503068002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:9a7899e92bed88544e0bcdc4a0f3895d957f900cf6198eeed4f106cb384b7cc7</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8885045002</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Munich, Germany; Zürich, Switzerland&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Sr. Engagement Manager, FDE&quot;},&quot;chain_hash&quot;:&quot;9a7899e92bed88544e0bcdc4a0f3895d957f900cf6198eeed4f106cb384b7cc7&quot;,&quot;content_hash&quot;:&quot;e8ad0443b75d963ebe5ef995ce80c101aef81aabacaa9c20c7ab95501e2f05bf&quot;,&quot;entity_id&quot;:&quot;job:databricks:8885045002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:636d2a005e93e8e28f4530641d6db84ab72ac8a1e248ad58838d7d1aa1f88bf4</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8966755002</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Paris, France&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Startup Hunter Account Executive&quot;},&quot;chain_hash&quot;:&quot;636d2a005e93e8e28f4530641d6db84ab72ac8a1e248ad58838d7d1aa1f88bf4&quot;,&quot;content_hash&quot;:&quot;af2b79259fb9e7ba424f055b06ab48e307de317b95c4f2deda0d490e6e186df1&quot;,&quot;entity_id&quot;:&quot;job:databricks:8966755002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:9372e2916af647c098e214b0757a113917399de85bc0d5b4bfebb7ffb4d36b87</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:elevenlabs:f090d901-2305-4e72-b09d-32b7e2e0ca49</title>
+    <updated>2026-12-31T02:02:56.545Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://api.ashbyhq.com/posting-api/job-board/elevenlabs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;elevenlabs&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Strategic Account Executive - Germany&quot;},&quot;chain_hash&quot;:&quot;9372e2916af647c098e214b0757a113917399de85bc0d5b4bfebb7ffb4d36b87&quot;,&quot;content_hash&quot;:&quot;4299a5a8cbb364097798d5fbf662d8c7bfdb8be8caa02063b01277e30d9aa8f6&quot;,&quot;entity_id&quot;:&quot;job:elevenlabs:f090d901-2305-4e72-b09d-32b7e2e0ca49&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/elevenlabs&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:1307bef9f3515dc42d985c3947d7d9f73ee70c6ba0877d4d85a6ba006f9ee31e</id>
     <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:daum.net:llms-txt · body_bytes</title>
@@ -61,70 +125,6 @@
     <category term="consent-census"/>
     <link href="https://nature.com/llms.txt"/>
     <content type="text">{&quot;after&quot;:200,&quot;before&quot;:404,&quot;chain_hash&quot;:&quot;78a1e6d3aebc912c991e2ac96761b48850838e23844e450676b55749b740a67d&quot;,&quot;content_hash&quot;:&quot;049e572a2d23d243ef76afd550aad0f5aa6e2c4e34a7720af74b608b59ec23e3&quot;,&quot;entity_id&quot;:&quot;probe:nature.com:llms-txt&quot;,&quot;field&quot;:&quot;status&quot;,&quot;observed_at&quot;:&quot;2026-12-31T01:20:35.920Z&quot;,&quot;source_url&quot;:&quot;https://nature.com/llms.txt&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:26c070b12b1dc7fd37786eb461162d072924a8dea4fca90fc9c73d474bc33d0b</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:together-ai:5217063007</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/togetherai/jobs"/>
-    <content type="text">{&quot;after&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;together-ai&quot;,&quot;location&quot;:&quot;India&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Senior Software Engineer — Infra Agent Systems Remote India&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;26c070b12b1dc7fd37786eb461162d072924a8dea4fca90fc9c73d474bc33d0b&quot;,&quot;content_hash&quot;:&quot;ac738ae5aa9fefb894a2898a9c5ce8cd250b4e6205736eed154b43e26dfee15c&quot;,&quot;entity_id&quot;:&quot;job:together-ai:5217063007&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/togetherai/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:5b3d509c1b869a36f9cb6f3615b4c03a8b7143456a96a1211070ba402419b65d</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:anthropic:5357933008</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;anthropic&quot;,&quot;location&quot;:&quot;San Francisco, CA | Seattle, WA&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Procurement Operations Business Partner, R&amp;D Operations&quot;},&quot;chain_hash&quot;:&quot;5b3d509c1b869a36f9cb6f3615b4c03a8b7143456a96a1211070ba402419b65d&quot;,&quot;content_hash&quot;:&quot;ebb63496113c9f491638f4d25f1ba73b25968ef71ec0276b0167b7b287485618&quot;,&quot;entity_id&quot;:&quot;job:anthropic:5357933008&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/anthropic/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:b78bcbca5325be28320e53e957aba54a2b050317869e1d61ab5c404e69b2e78a</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:anthropic:5471962008</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;anthropic&quot;,&quot;location&quot;:&quot;San Francisco, CA | New York City, NY&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Recruiter, Communications&quot;},&quot;chain_hash&quot;:&quot;b78bcbca5325be28320e53e957aba54a2b050317869e1d61ab5c404e69b2e78a&quot;,&quot;content_hash&quot;:&quot;ccd3b4760313ceab9dee2c0937ef0f238311c54cbcd1874282133c5a89aa1f85&quot;,&quot;entity_id&quot;:&quot;job:anthropic:5471962008&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/anthropic/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:7c49a1390f0c14a0488be8aef1d263af5e42a4b1387971bafd9291d8a95820cc</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:cohere:bb10d507-b8ca-4c48-a137-333b710b6908</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://api.ashbyhq.com/posting-api/job-board/cohere"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;cohere&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Finance Systems Senior Analyst&quot;},&quot;chain_hash&quot;:&quot;7c49a1390f0c14a0488be8aef1d263af5e42a4b1387971bafd9291d8a95820cc&quot;,&quot;content_hash&quot;:&quot;fbb127dffaa8c89ad0f066f00fb451758cadec4711ce366ffc5fde94c0ffde11&quot;,&quot;entity_id&quot;:&quot;job:cohere:bb10d507-b8ca-4c48-a137-333b710b6908&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/cohere&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:38796bc32dbba1c735a1d68dff03abab17ccd8786d7e451cc93e0c57478d68fc</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8353246002</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Munich, Germany&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Strategic Core Account Executive - Insurance, m/f/d&quot;},&quot;chain_hash&quot;:&quot;38796bc32dbba1c735a1d68dff03abab17ccd8786d7e451cc93e0c57478d68fc&quot;,&quot;content_hash&quot;:&quot;f7489fe06744671346de41f1479e2be62bb9f3d22e12ab6f37f3276664e1623e&quot;,&quot;entity_id&quot;:&quot;job:databricks:8353246002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:04fff7c49473f7f8448d58420bd2d92beb28c3f2bf036ca5e054f13b3329c39e</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8431459002</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;New Jersey; New York; Remote - Georgia; Remote - New York; Remote - Texas&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Strategic Core Account Executive - Telco &quot;},&quot;chain_hash&quot;:&quot;04fff7c49473f7f8448d58420bd2d92beb28c3f2bf036ca5e054f13b3329c39e&quot;,&quot;content_hash&quot;:&quot;7283d6d991d2e23eb52f7cbdd0907ab6d3f5ab4a33b03aa04adebe61e57172bd&quot;,&quot;entity_id&quot;:&quot;job:databricks:8431459002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:e81ee83d1d645232a81b54cdf9726f64a556f612dd94d6920362403f4dc87c8d</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8536434002</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Finland&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Named Core Account Executive, Finland&quot;},&quot;chain_hash&quot;:&quot;e81ee83d1d645232a81b54cdf9726f64a556f612dd94d6920362403f4dc87c8d&quot;,&quot;content_hash&quot;:&quot;334821cd21b1659fe6911acc211fc46e9aa460f9e9e92afb2420b0e0d2c2b65b&quot;,&quot;entity_id&quot;:&quot;job:databricks:8536434002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:fde02b70b97931a24bcf4707d95832952d32922cff2f1d6f13519fdbe3145c3a</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8630913002</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Amsterdam, Netherlands&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Enterprise Account Executive, Benelux&quot;},&quot;chain_hash&quot;:&quot;fde02b70b97931a24bcf4707d95832952d32922cff2f1d6f13519fdbe3145c3a&quot;,&quot;content_hash&quot;:&quot;a45e00320af89e51d04bd9a42514d31deb5599a9b3b2dc317a2ea686b9d3e3ef&quot;,&quot;entity_id&quot;:&quot;job:databricks:8630913002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:5c68bbecf5501e700796de7994452b605c08f7024ab769d23b70c6a5eb9e24ec</id>
