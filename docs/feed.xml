@@ -3,9 +3,25 @@
   <id>urn:chronicle:aggregate:kwangdol-star/aiagentlabs</id>
   <title>Chronicle — 통합 인텔리전스 피드</title>
   <subtitle>전 소스 최근 변경·소멸·신규 통합 스트림</subtitle>
-  <updated>2027-01-02T01:34:15.254Z</updated>
+  <updated>2027-01-02T02:18:37.714Z</updated>
   <author><name>chronicle</name></author>
   <link rel="self" href="https://kwangdol-star.github.io/aiagentlabs/feed.xml"/>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:1e81ae61d2c2d9a8e6d4122bb5b35523939f452ecc093047532d4f1091b4b4d9</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [신규] job:anthropic:5505693008</title>
+    <updated>2027-01-02T02:18:37.714Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"/>
+    <content type="text">{&quot;after&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;anthropic&quot;,&quot;location&quot;:&quot;San Francisco, CA&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Finance &amp; Strategy, GTM AMER Sales&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1e81ae61d2c2d9a8e6d4122bb5b35523939f452ecc093047532d4f1091b4b4d9&quot;,&quot;content_hash&quot;:&quot;fb3c5db9ec15027a8b4ddce241326135e61bd783f52e079201eeaad3fbeec1d6&quot;,&quot;entity_id&quot;:&quot;job:anthropic:5505693008&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2027-01-02T02:18:37.714Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/anthropic/jobs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:agg:ai-jobs-ledger:1ee3558e5cf05b03615a464e564506262f4ba5ccfacf507946e6280aa2fcafa1</id>
+    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840</title>
+    <updated>2027-01-02T02:18:37.714Z</updated>
+    <category term="ai-jobs-ledger"/>
+    <link href="https://api.ashbyhq.com/posting-api/job-board/elevenlabs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;elevenlabs&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Account Executive - Enterprise - Financial Services&quot;},&quot;chain_hash&quot;:&quot;1ee3558e5cf05b03615a464e564506262f4ba5ccfacf507946e6280aa2fcafa1&quot;,&quot;content_hash&quot;:&quot;a24c6b7201d0cc3053f1cc088152ff2593673facb812b50dacb858f22842a472&quot;,&quot;entity_id&quot;:&quot;job:elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2027-01-02T02:18:37.714Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/elevenlabs&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:agg:consent-census:8eb1fb978de10f41ab250c2aa0836cd9b4dff9256a918d1d71097e2407f245b1</id>
     <title>[Agent-Web 동의 센서스 — robots.txt·llms.txt] [변경] probe:substack.com:llms-txt · body_sha256</title>
@@ -453,22 +469,6 @@
     <category term="ai-jobs-ledger"/>
     <link href="https://api.ashbyhq.com/posting-api/job-board/elevenlabs"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;elevenlabs&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Strategic Account Executive - Germany&quot;},&quot;chain_hash&quot;:&quot;9372e2916af647c098e214b0757a113917399de85bc0d5b4bfebb7ffb4d36b87&quot;,&quot;content_hash&quot;:&quot;4299a5a8cbb364097798d5fbf662d8c7bfdb8be8caa02063b01277e30d9aa8f6&quot;,&quot;entity_id&quot;:&quot;job:elevenlabs:f090d901-2305-4e72-b09d-32b7e2e0ca49&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-31T02:02:56.545Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/elevenlabs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:48126939434bd573b03dd74089f74d41fcecdda60aff1c9ab3fbe7567fa8ae4d</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8934786002</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Stockholm, Sweden&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Solutions Architect&quot;},&quot;chain_hash&quot;:&quot;48126939434bd573b03dd74089f74d41fcecdda60aff1c9ab3fbe7567fa8ae4d&quot;,&quot;content_hash&quot;:&quot;b234ac273a37bd5038c2596b95153629e4286ad47bee4034098c704a3e4d5af1&quot;,&quot;entity_id&quot;:&quot;job:databricks:8934786002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:agg:ai-jobs-ledger:36824dad9d8c023055ca5254817d19de4b03ee1a8c92d36ffe437cff26848293</id>
-    <title>[AI 랩 채용 원장 — 직무·팀·지역 (글로벌)] [삭제] job:databricks:8937973002</title>
-    <updated>2026-12-30T02:21:41.469Z</updated>
-    <category term="ai-jobs-ledger"/>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Los Angeles, California; United States&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Named Core Account Executive- Media&quot;},&quot;chain_hash&quot;:&quot;36824dad9d8c023055ca5254817d19de4b03ee1a8c92d36ffe437cff26848293&quot;,&quot;content_hash&quot;:&quot;948dbcad7daee9c4f3f4c0461be546ecdd1857bb1b4009055b21ad113434112e&quot;,&quot;entity_id&quot;:&quot;job:databricks:8937973002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-30T02:21:41.469Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
   </entry>
   <entry>
     <id>urn:chronicle:agg:ai-jobs-ledger:a92dbfa36eb098b84b62366053512592deedee8b96f2064165a70fd60efd2048</id>

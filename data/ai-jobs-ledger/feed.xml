@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:chronicle:ai-jobs-ledger</id>
   <title>AI 랩 채용 원장 — 직무·팀·지역 (글로벌)</title>
-  <updated>2027-01-01T02:15:11.841Z</updated>
+  <updated>2027-01-02T02:18:37.714Z</updated>
   <author><name>chronicle</name></author>
+  <entry>
+    <id>urn:chronicle:ai-jobs-ledger:1ee3558e5cf05b03615a464e564506262f4ba5ccfacf507946e6280aa2fcafa1</id>
+    <title>[삭제] job:elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840</title>
+    <updated>2027-01-02T02:18:37.714Z</updated>
+    <link href="https://api.ashbyhq.com/posting-api/job-board/elevenlabs"/>
+    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:&quot;FullTime&quot;,&quot;lab&quot;:&quot;elevenlabs&quot;,&quot;location&quot;:null,&quot;provider&quot;:&quot;ashby&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Account Executive - Enterprise - Financial Services&quot;},&quot;chain_hash&quot;:&quot;1ee3558e5cf05b03615a464e564506262f4ba5ccfacf507946e6280aa2fcafa1&quot;,&quot;content_hash&quot;:&quot;a24c6b7201d0cc3053f1cc088152ff2593673facb812b50dacb858f22842a472&quot;,&quot;entity_id&quot;:&quot;job:elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2027-01-02T02:18:37.714Z&quot;,&quot;source_url&quot;:&quot;https://api.ashbyhq.com/posting-api/job-board/elevenlabs&quot;}</content>
+  </entry>
+  <entry>
+    <id>urn:chronicle:ai-jobs-ledger:1e81ae61d2c2d9a8e6d4122bb5b35523939f452ecc093047532d4f1091b4b4d9</id>
+    <title>[신규] job:anthropic:5505693008</title>
+    <updated>2027-01-02T02:18:37.714Z</updated>
+    <link href="https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"/>
+    <content type="text">{&quot;after&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;anthropic&quot;,&quot;location&quot;:&quot;San Francisco, CA&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Finance &amp; Strategy, GTM AMER Sales&quot;},&quot;before&quot;:null,&quot;chain_hash&quot;:&quot;1e81ae61d2c2d9a8e6d4122bb5b35523939f452ecc093047532d4f1091b4b4d9&quot;,&quot;content_hash&quot;:&quot;fb3c5db9ec15027a8b4ddce241326135e61bd783f52e079201eeaad3fbeec1d6&quot;,&quot;entity_id&quot;:&quot;job:anthropic:5505693008&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2027-01-02T02:18:37.714Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/anthropic/jobs&quot;}</content>
+  </entry>
   <entry>
     <id>urn:chronicle:ai-jobs-ledger:fb49b7c5d8ccdf48d7ae0c09209fb86fccfe0ec16965a74905c312aa3f2831c5</id>
     <title>[삭제] job:elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90</title>
@@ -339,19 +353,5 @@
     <updated>2026-12-29T04:06:02.495Z</updated>
     <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
     <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Calgary, Canada; Montréal, Canada; Toronto, Canada&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Emerging Enterprise Core Account Executive&quot;},&quot;chain_hash&quot;:&quot;4da95bf71bc42f919b6aff70a8f5e42fadd0d7765f39e03bdc473f51d26bd56b&quot;,&quot;content_hash&quot;:&quot;d35bba6478eb1360f64087d84b552ea56dcb63ecbcf67732e93315d8aa0ed1fd&quot;,&quot;entity_id&quot;:&quot;job:databricks:8906591002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-29T04:06:02.495Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-jobs-ledger:59a8e186f42a0ea8575959319581116129129cde051792564c383ac3c3465961</id>
-    <title>[삭제] job:databricks:8870720002</title>
-    <updated>2026-12-29T04:06:02.495Z</updated>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;Northeast - United States&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;Strategic Enterprise Account Executive, Life Sciences&quot;},&quot;chain_hash&quot;:&quot;59a8e186f42a0ea8575959319581116129129cde051792564c383ac3c3465961&quot;,&quot;content_hash&quot;:&quot;c8c9c68dfcf47f9742d45bf5ff8114d324f7a541b172e97180d3d3c8fb95096f&quot;,&quot;entity_id&quot;:&quot;job:databricks:8870720002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-29T04:06:02.495Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
-  </entry>
-  <entry>
-    <id>urn:chronicle:ai-jobs-ledger:b0f7b81c77d46e24fa8389408cd76d204f0ce7a743f09d2aad21f8b23eaddeef</id>
-    <title>[삭제] job:databricks:8824179002</title>
-    <updated>2026-12-29T04:06:02.495Z</updated>
-    <link href="https://boards-api.greenhouse.io/v1/boards/databricks/jobs"/>
-    <content type="text">{&quot;after&quot;:null,&quot;before&quot;:{&quot;employment_type&quot;:null,&quot;lab&quot;:&quot;databricks&quot;,&quot;location&quot;:&quot;United States&quot;,&quot;provider&quot;:&quot;greenhouse&quot;,&quot;team&quot;:null,&quot;title&quot;:&quot;GTM Product Enablement Lead&quot;},&quot;chain_hash&quot;:&quot;b0f7b81c77d46e24fa8389408cd76d204f0ce7a743f09d2aad21f8b23eaddeef&quot;,&quot;content_hash&quot;:&quot;2a4a297f48e2c901e8c5d230ecb00bece319069972b058c8f9038a8dff4c4a30&quot;,&quot;entity_id&quot;:&quot;job:databricks:8824179002&quot;,&quot;field&quot;:&quot;__record__&quot;,&quot;observed_at&quot;:&quot;2026-12-29T04:06:02.495Z&quot;,&quot;source_url&quot;:&quot;https://boards-api.greenhouse.io/v1/boards/databricks/jobs&quot;}</content>
   </entry>
 </feed>
